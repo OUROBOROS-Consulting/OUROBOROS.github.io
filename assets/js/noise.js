@@ -1,5 +1,5 @@
 const displacementMap = document.getElementById('hero-displacement-map');
-const heroArtwork = document.querySelectorAll('.c-page-hero__icon, .c-page-hero__logo');
+const heroArtwork = document.querySelectorAll('.c-hero__icon, .c-hero__image');
 const glitchNoise = document.getElementById('hero-glitch-noise');
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 

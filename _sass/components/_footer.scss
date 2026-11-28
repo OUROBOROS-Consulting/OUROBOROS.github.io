@@ -78,7 +78,7 @@
 }
 
 .c-footer__availability .c-hours {
-  border-radius: var(--site-radius-md);
+  border-radius: var(--md-sys-shape-md);
   background-color: var(--site-card-surface);
 }
 
@@ -92,7 +92,7 @@
   // height: var(--site-nav-control-size);
   padding: var(--md-sys-spacing-sm) var(--md-sys-spacing-sm);
   border: var(--site-border-width) solid transparent;
-  border-radius: var(--site-radius-none);
+  border-radius: var(--md-sys-shape-none);
   background: var(--p-color-black);
   border-color: var(--p-color-white);
   font-size: var(--site-nav-icon-size);
@@ -119,7 +119,7 @@
 .c-footer__availability .c-hours {
   padding: var(--md-sys-spacing-md);
   border: var(--site-border-width) solid var(--p-color-white);
-  border-radius: var(--site-radius-none);
+  border-radius: var(--md-sys-shape-none);
   color: var(--p-color-white);
 }
 

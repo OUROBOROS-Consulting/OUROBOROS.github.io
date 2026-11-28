@@ -84,7 +84,7 @@ main {
   min-height: 100vh;
 }
 
-a:not(:where(.c-btn, .btn, .btn-sovereign, .c-banner, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:link, :visited) {
+a:not(:where(.c-btn, .c-banner, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:link, :visited) {
   color: var(--md-sys-color-primary);
 }
 
@@ -106,7 +106,7 @@ a.skip-link:hover {
   box-shadow: 0 0 0 2px var(--p-ember-gold-bright-1);
 }
 
-a:not(:where(.c-btn, .btn, .btn-sovereign, .c-banner, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:hover, :focus-visible) {
+a:not(:where(.c-btn, .c-banner, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:hover, :focus-visible) {
   color: var(--p-color-white);
   outline: var(--site-focus-ring-width-thin) solid var(--site-focus-ring-color);
 }
@@ -155,21 +155,4 @@ a:not(:where(.c-btn, .btn, .btn-sovereign, .c-banner, .skip-link, .c-nav__link, 
   .progress-bar-horizontal {
     transition: none;
   }
-}
-
-.c-nav__dropdown-menu,
-.c-nav__search-input,
-.c-hours,
-.carousel-btn,
-.carousel-dot {
-  --md-sys-color-surface: var(--site-card-surface);
-  --md-sys-color-surface-variant: var(--site-card-surface);
-  --md-sys-color-on-surface: var(--p-color-ink-palantir-light);
-  --md-sys-color-on-surface-variant: var(--p-color-ink-palantir-light);
-  --md-sys-color-text-primary: var(--p-color-ink-palantir-light);
-  --md-sys-color-text-secondary: var(--p-color-ink-palantir-light);
-  --md-sys-color-text-tertiary: var(--p-color-ink-palantir-light);
-  --md-sys-color-outline: color-mix(in srgb, var(--p-color-ink-palantir-light) 28%, transparent);
-  color: var(--p-color-ink-palantir-light);
-  background-color: var(--site-card-surface);
 }

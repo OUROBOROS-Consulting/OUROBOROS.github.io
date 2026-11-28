@@ -35,38 +35,23 @@
   --md-sys-motion-easing-standard-accelerate-y0: 0;
   --md-sys-motion-easing-standard-accelerate-x1: 1;
   --md-sys-motion-easing-standard-accelerate-y1: 1;
-  /* Duration 1000ms */
-  --md-sys-motion-duration-1000: 1000ms;
-  /* Duration 900ms */
-  --md-sys-motion-duration-900: 900ms;
-  /* Duration 800ms */
-  --md-sys-motion-duration-800: 800ms;
-  /* Duration 700ms */
-  --md-sys-motion-duration-700: 700ms;
-  /* Duration 600ms */
-  --md-sys-motion-duration-600: 600ms;
-  /* Duration 550ms */
-  --md-sys-motion-duration-550: 550ms;
-  /* Duration 500ms */
-  --md-sys-motion-duration-500: 500ms;
-  /* Duration 450ms */
-  --md-sys-motion-duration-450: 450ms;
-  /* Duration 400ms */
-  --md-sys-motion-duration-400: 400ms;
-  /* Duration 350ms */
-  --md-sys-motion-duration-350: 350ms;
-  /* Duration 300ms */
-  --md-sys-motion-duration-300: 300ms;
-  /* Duration 250ms */
-  --md-sys-motion-duration-250: 250ms;
-  /* Duration 200ms */
-  --md-sys-motion-duration-200: 200ms;
-  /* Duration 150ms */
-  --md-sys-motion-duration-150: 150ms;
-  /* Duration 100ms */
-  --md-sys-motion-duration-100: 100ms;
-  /* Duration 50ms */
-  --md-sys-motion-duration-50: 50ms;
+  /* Duration */
+  --md-sys-motion-duration-extra-long4: 1000ms;
+  --md-sys-motion-duration-extra-long3: 900ms;
+  --md-sys-motion-duration-extra-long2: 800ms;
+  --md-sys-motion-duration-extra-long1: 700ms;
+  --md-sys-motion-duration-long4: 600ms;
+  --md-sys-motion-duration-long3: 550ms;
+  --md-sys-motion-duration-long2: 500ms;
+  --md-sys-motion-duration-long1: 450ms;
+  --md-sys-motion-duration-medium4: 400ms;
+  --md-sys-motion-duration-medium3: 350ms;
+  --md-sys-motion-duration-medium2: 300ms;
+  --md-sys-motion-duration-medium1: 250ms;
+  --md-sys-motion-duration-short4: 200ms;
+  --md-sys-motion-duration-short3: 150ms;
+  --md-sys-motion-duration-short2: 100ms;
+  --md-sys-motion-duration-short1: 50ms;
   /* Standard easing (in and out) */
   --md-sys-motion-easing-standard-x0: 0.20000000298023224;
   --md-sys-motion-easing-standard-y0: 0;
@@ -87,67 +72,67 @@
 }
 
 .duration-50 {
-  transition-duration: var(--md-sys-motion-duration-50);
+  transition-duration: var(--md-sys-motion-duration-short1);
 }
 
 .duration-100 {
-  transition-duration: var(--md-sys-motion-duration-100);
+  transition-duration: var(--md-sys-motion-duration-short2);
 }
 
 .duration-150 {
-  transition-duration: var(--md-sys-motion-duration-150);
+  transition-duration: var(--md-sys-motion-duration-short3);
 }
 
 .duration-200 {
-  transition-duration: var(--md-sys-motion-duration-200);
+  transition-duration: var(--md-sys-motion-duration-short4);
 }
 
 .duration-250 {
-  transition-duration: var(--md-sys-motion-duration-250);
+  transition-duration: var(--md-sys-motion-duration-medium1);
 }
 
 .duration-300 {
-  transition-duration: var(--md-sys-motion-duration-300);
+  transition-duration: var(--md-sys-motion-duration-medium2);
 }
 
 .duration-350 {
-  transition-duration: var(--md-sys-motion-duration-350);
+  transition-duration: var(--md-sys-motion-duration-medium3);
 }
 
 .duration-400 {
-  transition-duration: var(--md-sys-motion-duration-400);
+  transition-duration: var(--md-sys-motion-duration-medium4);
 }
 
 .duration-450 {
-  transition-duration: var(--md-sys-motion-duration-450);
+  transition-duration: var(--md-sys-motion-duration-long1);
 }
 
 .duration-500 {
-  transition-duration: var(--md-sys-motion-duration-500);
+  transition-duration: var(--md-sys-motion-duration-long2);
 }
 
 .duration-550 {
-  transition-duration: var(--md-sys-motion-duration-550);
+  transition-duration: var(--md-sys-motion-duration-long3);
 }
 
 .duration-600 {
-  transition-duration: var(--md-sys-motion-duration-600);
+  transition-duration: var(--md-sys-motion-duration-long4);
 }
 
 .duration-700 {
-  transition-duration: var(--md-sys-motion-duration-700);
+  transition-duration: var(--md-sys-motion-duration-extra-long1);
 }
 
 .duration-800 {
-  transition-duration: var(--md-sys-motion-duration-800);
+  transition-duration: var(--md-sys-motion-duration-extra-long2);
 }
 
 .duration-900 {
-  transition-duration: var(--md-sys-motion-duration-900);
+  transition-duration: var(--md-sys-motion-duration-extra-long3);
 }
 
 .duration-1000 {
-  transition-duration: var(--md-sys-motion-duration-1000);
+  transition-duration: var(--md-sys-motion-duration-extra-long4);
 }
 
 .easing-standard {

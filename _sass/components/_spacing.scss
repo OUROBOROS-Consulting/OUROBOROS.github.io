@@ -8,9 +8,17 @@
   // gap: var(--md-sys-spacing-md); /* Default gap */
 }
 
-.c-stack--sm { gap: var(--md-sys-spacing-sm); }
-.c-stack--lg { gap: var(--md-sys-spacing-lg); }
-.c-stack--xl { gap: var(--md-sys-spacing-xl); }
+.c-stack--sm {
+  gap: var(--md-sys-spacing-sm);
+}
+
+.c-stack--lg {
+  gap: var(--md-sys-spacing-lg);
+}
+
+.c-stack--xl {
+  gap: var(--md-sys-spacing-xl);
+}
 
 /* Horizontal Spacing (The 'Group' Organism) */
 .c-group {
@@ -19,8 +27,13 @@
   gap: var(--md-sys-spacing-sm);
 }
 
-.c-group--md { gap: var(--md-sys-spacing-md); }
-.c-group--lg { gap: var(--md-sys-spacing-lg); }
+.c-group--md {
+  gap: var(--md-sys-spacing-md);
+}
+
+.c-group--lg {
+  gap: var(--md-sys-spacing-lg);
+}
 
 /* Section Rhythm (The 'Section' Organism) */
 .c-section {
@@ -50,7 +63,7 @@
   > .c-container > .c-stack:first-child {
     --md-sys-color-text-primary: var(--p-color-white);
     --md-sys-color-text-secondary: var(--p-forensic-100);
-    --md-sys-color-text-tertiary: var(--p-ember-gold-bright-600);
+    --md-sys-color-text-tertiary: var(--p-ember-gold-600);
     position: relative;
     isolation: isolate;
     margin-bottom: var(--md-sys-spacing-xl);

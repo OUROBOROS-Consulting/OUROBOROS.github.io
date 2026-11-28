@@ -1,6 +1,7 @@
 // ── Hero Organism (M3 Semantic / Fibonacci) ─────────────────────────────────
 // Responsibility: Layout and arrangement of brand identity and primary copy.
 // Fibonacci ratio: 1.618 (golden ratio) - used for proportions
+//
 
 .c-hero {
   position: relative;
@@ -8,7 +9,7 @@
   box-sizing: border-box;
   display: grid;
   grid-template-columns: 1fr 1fr; // Fibonacci: content gets 1.618x the space
-  grid-template-areas: "content image" "content image" "content image";
+  grid-template-areas: "content image" "content image" "content image"; /* Unified across page types */
   align-content: center;
   align-items: center;
   column-gap: clamp(2rem, 5vw, 5rem);
@@ -28,6 +29,13 @@
   flex-direction: column;
   gap: var(--md-sys-spacing-md);
   max-width: 65ch;
+}
+
+/* For the inner pages non-home layout */
+.c-hero__content-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--md-sys-spacing-md);
 }
 
 .c-hero__subtitle {
@@ -74,9 +82,17 @@
   border-radius: var(--site-card-radius);
 }
 
-// ── Hero Icon (phosphor icons) ──────────────────────────────────────────────
-// Used on inner pages when no hero_image is provided
+/* Back button for page hero */
+.c-hero__back {
+  margin-bottom: var(--md-sys-spacing-sm);
+}
 
+/* Identity/Eyebrow for inner pages */
+.c-hero__eyebrow {
+  margin: 0;
+}
+
+/* Icon fallback for inner pages */
 .c-hero__icon {
   font-size: clamp(6rem, 15vw, 10rem);
   color: #fff;
@@ -85,68 +101,6 @@
   aspect-ratio: 1 / 1;
   place-self: center;
   line-height: 1;
-}
-
-@media (max-width: 48rem) {
-  .c-hero {
-    grid-template-columns: 1fr;
-    grid-template-areas: "image" "content";
-    column-gap: 0;
-    row-gap: var(--md-sys-spacing-md);
-    min-height: auto;
-    padding: 3.5rem 1.25rem 6rem;
-  }
-
-  .c-hero__content {
-    align-items: center;
-    text-align: center;
-  }
-
-  .c-hero__image {
-    width: min(100%, 20rem);
-    aspect-ratio: 16 / 9;
-  }
-
-  .c-hero__icon {
-    font-size: clamp(4rem, 12vw, 6rem);
-  }
-
-  .c-hero__title {
-    font-size: clamp(2.25rem, 10vw, 3.5rem);
-  }
-  
-  .c-hero__copy {
-    font-size: var(--md-sys-typescale-body-medium-size);
-    text-align: center;
-  }
-  
-  .c-hero__buttons {
-    justify-content: center;
-  }
-
-// ── Image Filter Effects ───────────────────────────────────────────────────
-// Displacement filter applied to hero images for subtle visual interest
-
-.c-hero__image::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
-  opacity: 0.8;
-  pointer-events: none;
-  z-index: 1;
-  mix-blend-mode: overlay;
-}
-
-.c-hero__image img {
-  filter: contrast(1.05) saturate(1.1);
-}
-
-.c-hero__image.c-page-hero__logo::before {
-  opacity: 0.3;
-}
-
-// ── Mobile ──────────────────────────────────────────────────────────────────
 }
 
 // ── Page Hero Variant (full-width) ──────────────────────────────────────────
@@ -162,7 +116,7 @@
   margin-inline: auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  grid-template-areas: "content image" "content image" "content image";
+  grid-template-areas: "content image" "content image" "content image"; /* Unified across page types */
   align-items: center;
   gap: clamp(3rem, 6vw, 6rem);
   background-color: black;
@@ -188,61 +142,7 @@
   z-index: 2;
 }
 
-// ── Page Hero Content ───────────────────────────────────────────────────────
-
-.c-hero--page .c-hero__content {
-  grid-area: content;
-  display: flex;
-  flex-direction: column;
-  gap: var(--md-sys-spacing-md);
-  max-width: 65ch;
-}
-
-.c-hero--page .c-hero__subtitle {
-  margin: 0;
-  font-size: clamp(1.1rem, 2.7vw, 1.5rem);
-  font-weight: 600;
-  color: var(--md-sys-color-primary);
-}
-
-.c-hero--page .c-hero__title {
-  margin: 0;
-  font-size: clamp(2.6rem, 6.2vw, 5rem);
-  line-height: 0.92;
-  letter-spacing: -0.035em;
-  text-align: left;
-  font-weight: 900;
-}
-
-.c-hero--page .c-hero__copy {
-  font-size: clamp(1.05rem, 2.1vw, 1.15rem);
-  line-height: 1.65;
-  color: var(--md-sys-color-text-secondary);
-  font-weight: 400;
-}
-
-.c-hero--page .c-hero__buttons {
-  display: flex;
-  gap: var(--md-sys-spacing-md);
-  flex-wrap: wrap;
-}
-
-.c-hero--page .c-hero__image {
-  grid-area: image;
-  place-self: center;
-  width: min(130%, 66rem);
-  aspect-ratio: 1 / 1;
-}
-
-.c-hero--page .c-hero__image img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: var(--site-card-radius);
-}
-
-// Page hero identity variant (right-aligned header)
+// Page hero identity variant (right-aligned header) or special styling via variants if needed
 
 .c-hero--page .c-hero__identity {
   text-align: right;
@@ -263,7 +163,6 @@
 }
 
 // Art area fallback (phosphor icons)
-
 .c-hero--page .c-hero__art {
   width: min(100%, 66rem);
   aspect-ratio: 1 / 1;
@@ -283,21 +182,9 @@
   border-radius: var(--site-card-radius);
 }
 
-// Page hero icon (phosphor icons)
-
-.c-hero--page .c-hero__icon {
-  font-size: clamp(6rem, 15vw, 10rem);
-  color: #fff;
-  display: block;
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  place-self: center;
-}
-
-// Mobile breakpoints for page hero
-
+// Mobile breakpoints for both types of hero
 @media (max-width: 48rem) {
-  .c-hero--page {
+  .c-hero, .c-hero--page {
     grid-template-columns: 1fr;
     grid-template-areas: "image" "content";
     column-gap: 0;
@@ -305,34 +192,38 @@
     min-height: auto;
     padding: 3.5rem 1.25rem 6rem;
   }
-  
-  .c-hero--page .c-hero__content {
+
+  .c-hero__content, .c-hero--page .c-hero__content {
     align-items: center;
     text-align: center;
   }
-  
-  .c-hero--page .c-hero__image {
+
+  .c-hero__image, .c-hero--page .c-hero__image {
     width: min(100%, 20rem);
     aspect-ratio: 16 / 9;
   }
-  
-  .c-hero--page .c-hero__title {
+
+  .c-hero__icon {
+    font-size: clamp(4rem, 12vw, 6rem);
+  }
+
+  .c-hero__title {
     font-size: clamp(2.25rem, 10vw, 3.5rem);
   }
-  
-  .c-hero--page .c-hero__copy {
+
+  .c-hero__copy {
     font-size: var(--md-sys-typescale-body-medium-size);
     text-align: center;
   }
-  
-  .c-hero--page .c-hero__buttons {
+
+  .c-hero__buttons, .c-hero--page .c-hero__buttons, 
+  .c-hero--page .c-hero__actions {
     justify-content: center;
   }
 }
 
-// Image filter effects for page hero
-
-.c-hero--page .c-hero__image::before {
+// Image filter effects (shared)
+.c-hero__image::before {
   content: '';
   position: absolute;
   inset: 0;
@@ -343,10 +234,12 @@
   mix-blend-mode: overlay;
 }
 
-.c-hero--page .c-hero__image img {
+.c-hero__image img {
   filter: contrast(1.05) saturate(1.1);
 }
 
+/* Special Logo handling for inner pages if needed */
+.c-hero__image.c-page-hero__logo::before, 
 .c-hero--page .c-hero__image.c-page-hero__logo::before {
   opacity: 0.3;
 }

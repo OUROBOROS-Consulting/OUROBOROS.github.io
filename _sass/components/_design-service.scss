@@ -2,7 +2,7 @@
    DESIGN SERVICE BANNER — Typewriter Effect
    ═══════════════════════════════════════════════════════════════════════ */
 
-.design-service-hero .c-page-hero__content > p {
+.design-service-hero .c-hero__content-body > p {
   position: relative;
   overflow: hidden;
   white-space: nowrap;
@@ -40,7 +40,7 @@
 
 /* Desktop: full typewriter effect */
 @media (min-width: 48rem) {
-  .design-service-hero .c-page-hero__content > p {
+  .design-service-hero .c-hero__content-body > p {
     overflow: hidden;
     border-right: 2px solid var(--md-sys-color-primary);
   }
@@ -48,7 +48,7 @@
 
 /* Mobile: fade in instead of typewriter for better readability */
 @media (max-width: 47.98rem) {
-  .design-service-hero .c-page-hero__content > p {
+  .design-service-hero .c-hero__content-body > p {
     overflow: visible;
     border-right: none;
     animation: fade-in 0.6s ease-out;
@@ -76,7 +76,7 @@
     animation: none;
   }
   
-  .design-service-hero .c-page-hero__content > p {
+  .design-service-hero .c-hero__content-body > p {
     border-right: none;
     animation: fade-in 0.3s ease-out;
   }

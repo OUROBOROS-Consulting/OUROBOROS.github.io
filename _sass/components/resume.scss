@@ -14,7 +14,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: var(--md-sys-spacing-xs);
-  padding: var(--p-spacing-4) 0;
+  padding: var(--md-sys-spacing-xs) 0;
 }
 
 .badge {
@@ -23,7 +23,7 @@
   align-items: center;
   background-color: var(--md-sys-color-primary);
   color: var(--md-sys-color-on-primary);
-  padding: var(--p-spacing-8) var(--p-spacing-12);
+  padding: var(--md-sys-spacing-sm) var(--md-sys-spacing-md);
   border-radius: var(--md-sys-shape-full);
   font-size: var(--p-font-body-medium);
   cursor: default;
@@ -61,7 +61,7 @@ h2 {
   margin-top: calc(var(--md-sys-spacing-xl));
   margin-bottom: var(--md-sys-spacing-sm);
 
-  padding-bottom: var(--p-spacing-4);
+  padding-bottom: var(--md-sys-spacing-xs);
   border-bottom: 1px solid rgba(var(--md-sys-color-primary), 0.2);
 }
 

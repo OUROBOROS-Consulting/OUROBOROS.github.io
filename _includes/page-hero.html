@@ -15,103 +15,104 @@
 {% assign hero_icon = 'ph-sparkle' %}
 {% endif %}
 {% endunless %}
+
 {% if include.home == 'true' %}
-  <section id="hero" class="c-section">
-    <div class="c-container">
-      <div class="c-hero">
-        <div class="c-hero__content">
-          <p class="c-hero__subtitle">{{ page.eyebrow | default: site.subtitle | default: 'OUROBOROS Consulting' }}</p>
-          <h1 class="c-hero__title">{{ page.name_line1 | default: page.title | default: site.title | default: 'The Agent
-            That Bridges Design and Engineering' }}</h1>
-          <p class="c-hero__copy">{{ page.tagline_1 | default: page.tagline_2 | default: site.copy | default: 'We fight
-            the Sea of Sameness. Custom automation and high-concept web design for professionals who need accountability,
-            not AI hallucinations.' }}</p>
-          <div class="c-hero__buttons">
-            {% if page.cta_url %}
-            <a href="{{ page.cta_url | relative_url }}" class="c-btn c-btn--primary">{{ page.cta_label | default: 'Request
-              a call' }}</a>
-            {% endif %}
-            {% if page.cta2_url %}
-            <a href="{{ page.cta2_url | relative_url }}" class="c-btn c-btn--secondary">{{ page.cta2_label | default:
-              'View our approach' }}</a>
-            {% endif %}
-          </div>
-        </div>
-        <div class="c-hero__image">
-          <img src="assets/images/ASCII-Hero.jpg" alt="" />
-        </div>
-      </div>
-    </div>
-  </section>
-{% endif %}
-{% unless include.home == 'true' %}
 <section id="hero" class="c-section">
   <div class="c-container">
     <div class="c-hero">
       <div class="c-hero__content">
-        {% if include.category or page.category or page.eyebrow %}
-        <p class="c-hero__subtitle">{{ include.category | default: page.category | default: page.eyebrow | default: include.category_default }}</p>
-        {% endif %}
+        <p class="c-hero__subtitle">{{ page.eyebrow | default: site.subtitle | default: 'OUROBOROS Consulting' }}</p>
+        <h1 class="c-hero__title">{{ page.name_line1 | default: page.title | default: site.title | default: 'The Agent\n          That Bridges Design and Engineering' }}</h1>
+        <p class="c-hero__copy">{{ page.tagline_1 | default: page.tagline_2 | default: site.copy | default: 'We fight\n          the Sea of Sameness. Custom automation and high-concept web design for professionals who need accountability,\n          not AI hallucinations.' }}</p>
 
-        <h1 class="c-hero__title">
-          {{ include.title | default: page.title }}
-        </h1>
-
-        {% if page.tagline %}
-        <p class="c-hero__copy">{{ page.tagline | markdownify }}</p>
-        {% endif %}
-
-        {% if include.lede or page.lede %}
-        <p class="c-hero__copy">{{ include.lede | default: page.lede }}</p>
-        {% endif %}
-
-        <!-- Tags -->
-        {% if page.tags %}
-        <div class="c-hero__tags">
-          {% for tag in page.tags %}
-          <span class="label-medium">{{ tag }}</span>
-          {% endfor %}
-        </div>
-        {% endif %}
-
-        <!-- CTA Buttons -->
-        {% if include.cta_mode == 'service' %}
+        <!-- Hero Buttons -->
         <div class="c-hero__buttons">
-          <a href="{{ page.cta_url | default: '/intake' | relative_url }}" class="c-btn c-btn--primary">
-            {{ include.cta_label | default: page.cta_label | default: 'Get in Touch' }}
-            {% if page.cta_icon %}<i class="{{ page.cta_icon }} ms-1" aria-hidden="true"></i>{% else %}<i
-              class="ph-fill ph-arrow-right ms-1" aria-hidden="true"></i>{% endif %}
-          </a>
-          {% if page.price %}
-          <p class="body-medium">{{ page.price }}</p>
+          {% if page.cta_url %}
+          <a href="{{ page.cta_url | relative_url }}" class="c-btn c-btn--primary">{{ page.cta_label | default: 'Request\n            a call' }}</a>
+          {% endif %}
+          {% if page.cta2_url %}
+          <a href="{{ page.cta2_url | relative_url }}" class="c-btn c-btn--secondary">{{ page.cta2_label | default:\n            'View our approach' }}</a>
           {% endif %}
         </div>
-        {% endif %}
-
-        {% if include.cta_mode == 'psa' %}
-        <div class="c-hero__buttons">
-          <a href="{{ page.pdf | relative_url }}" download class="c-btn c-btn--primary">Download PDF</a>
-          {% if page.date %}
-          <p class="label-medium">{{ page.date | date: "%B %Y" }}</p>
-          {% endif %}
-        </div>
-        {% endif %}
-
-        {% assign cta_text = include.cta_text | default: page.cta_text %}
-        {% if cta_text %}
-        <div class="c-hero__buttons">
-          <p class="body-medium">{{ cta_text }}</p>
-        </div>
-        {% endif %}
       </div>
+
+      <!-- Hero Art -->
       <div class="c-hero__image">
-        {% if page.hero_image %}
-        <img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_image_alt | escape }}" fetchpriority="high">
-        {% else %}
-        <i class="ph-fill {{ hero_icon }} c-hero__icon" aria-hidden="true"></i>
-        {% endif %}
+        <img src="assets/images/ASCII-Hero.jpg" alt="" />
       </div>
     </div>
   </div>
 </section>
-{% endunless %}
+{% else %}
+<section id="page-hero" class="c-section c-hero c-hero--page">
+  <div class="c-hero__content">
+    {% if page.back_url %}
+    <div class="c-hero__back">
+      <a href="{{ page.back_url | relative_url }}" class="label-medium">
+        <i class="ph ph-arrow-left ms-1" aria-hidden="true"></i> Back
+      </a>
+    </div>
+    {% endif %}
+
+    <!-- Hero Identity -->
+    <div class="c-hero__identity">
+      {% if page.eyebrow or include.category or page.category %}
+      <p class="label-medium c-hero__eyebrow">{{ page.eyebrow | default: include.category | default:\n        page.category }}</p>
+      {% endif %}
+      <h1 class="c-hero__title">{{ include.title | default: page.title }}</h1>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="c-hero__content-body">
+      {% if page.tagline or page.lede or include.lede %}
+      <p class="body-large c-hero__copy">
+        {{ page.tagline | default: include.lede | default: page.lede | markdownify }}
+      </p>
+      {% endif %}
+
+      {% if page.tags %}
+      <div class="c-hero__tags mt-3">
+        {% for tag in page.tags %}
+        <span class="label-small">{{ tag }}</span>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      {% comment %} CTA Buttons {% endcomment %}
+      {% if include.cta_mode == 'service' %}
+      <div class="c-hero__actions mt-4">
+        <a href="{{ page.cta_url | default: '/intake' | relative_url }}" class="c-btn c-btn--primary">
+          {{ include.cta_label | default: page.cta_label | default: 'Get in Touch' }}
+          {% if page.cta_icon %}<i class="{{ page.cta_icon }} ms-1" aria-hidden="true">{% else %}<i\n            class="ph-fill ph-arrow-right ms-1" aria-hidden="true">{% endif %}
+        </a>
+        {% if page.price %}
+        <p class="body-small ms-2 d-inline-block">{{ page.price }}</p>
+        {% endif %}
+      </div>
+      {% elsif include.cta_mode == 'psa' %}
+      <div class="c-hero__actions mt-4">
+        <a href="{{ page.pdf | relative_url }}" download class="c-btn c-btn--primary">Download PDF</a>
+        {% if page.date %}
+        <p class="label-small ms-2 d-inline-block">{{ page.date | date: "%B %Y" }}</p>
+        {% endif %}
+      </div>
+      {% elsif include.cta_text or page.cta_text %}
+      <div class="c-hero__actions mt-4">
+        <p class="body-small">{{ include.cta_text | default: page.cta_text }}</p>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+
+  <!-- Hero Art -->
+  <div class="c-hero__image">
+    {% if page.hero_image %}
+    <div class="c-hero__art--image">
+      <img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_image_alt | escape }}"\n        class="c-hero__image" fetchpriority="high">
+    </div>
+    {% else %}
+    <i class="ph-fill {{ hero_icon }} c-hero__icon" aria-hidden="true"></i>
+    {% endif %}
+  </div>
+</section>
+{% endif %}

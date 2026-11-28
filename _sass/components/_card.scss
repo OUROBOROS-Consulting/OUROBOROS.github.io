@@ -8,7 +8,7 @@
   padding: var(--site-card-padding-comfortable);
   border-radius: var(--site-card-radius);
   background-color: var(--site-card-surface);
-  color: var(--p-color-ink-palantir-light);
+  color: var(--md-sys-color-on-surface);
   border: var(--site-border-width) solid var(--md-sys-color-outline);
   transition:
     background-color var(--site-motion-interaction-duration) var(--site-motion-easing-standard),
@@ -324,20 +324,6 @@
   line-height: 1.6;
 }
 
-.c-card--related__link {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--md-sys-spacing-xs);
-  margin-top: auto;
-  padding-top: var(--md-sys-spacing-md);
-  color: var(--md-sys-color-primary);
-  font-family: var(--font-mono);
-  font-size: var(--md-sys-typescale-label-small-size);
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
 /* Date styling for all card types */
 .rc-date {
   margin: 0;
@@ -366,7 +352,7 @@
   border: var(--site-border-width) solid var(--md-sys-color-outline);
   border-radius: var(--site-card-radius);
   background-color: var(--site-card-surface);
-  color: var(--p-color-ink-palantir-light);
+  color: var(--md-sys-color-on-surface);
   padding: var(--site-card-padding-comfortable);
   transition:
     background-color var(--site-motion-interaction-duration) var(--site-motion-easing-standard),
@@ -375,7 +361,7 @@
 
 .bib-card:is(a[href], [role="button"]):hover {
   transform: translateY(calc(-1 * var(--site-card-hover-distance)));
-  border-color: var(--p-color-ink-palantir-light);
+  border-color: var(--md-sys-color-outline);
 }
 
 .bib-title {
@@ -394,7 +380,6 @@
   align-self: flex-start;
   margin-top: auto;
   padding-top: var(--md-sys-spacing-md);
-  color: var(--md-sys-color-primary);
 }
 
 /* Team card */
@@ -463,7 +448,7 @@
   border: var(--site-border-width) solid var(--md-sys-color-outline);
   border-radius: var(--site-card-radius);
   background-color: var(--site-card-surface);
-  color: var(--p-color-ink-palantir-light);
+  color: var(--md-sys-color-on-surface);
 }
 
 .audience-card__front,
@@ -495,7 +480,7 @@
 
 .audience-card__desc {
   margin: 0;
-  color: var(--p-color-ink-palantir-light);
+  color: var(--md-sys-color-on-surface-variant);
   text-align: center;
 }
 
@@ -513,7 +498,7 @@
   border: var(--site-border-width) solid var(--md-sys-color-outline);
   border-radius: var(--site-card-radius);
   background-color: var(--site-card-surface);
-  color: var(--p-color-ink-palantir-light);
+  color: var(--md-sys-color-on-surface);
   padding: var(--site-card-padding-comfortable);
   display: flex;
   flex-direction: column;
@@ -524,7 +509,7 @@
 
 .feed-item:is(a[href], [role="button"]):hover {
   transform: translateY(calc(-1 * var(--site-card-hover-distance)));
-  border-color: var(--p-color-ink-palantir-light);
+  border-color: var(--md-sys-color-outline);
 }
 
 .feed-date {
