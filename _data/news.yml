@@ -2,12 +2,17 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-11-27
+generated: 2026-11-28
 sections:
   - id: ai
     title: "Artificial intelligence"
     blurb: "What the systems can actually do, who is deploying them, and what that costs the people on the receiving end."
     items:
+      - title: "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe"
+        url: "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+        source: "The Guardian"
+        date: 2026-11-28
+        summary: "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for..."
       - title: "‘It’s not helping’: calls for guardrails and regulations as AI use rises at US retailers"
         url: "https://www.theguardian.com/us-news/2026/nov/27/ai-retailer-consumer-guardrails"
         source: "The Guardian"
@@ -33,11 +38,6 @@ sections:
         source: "The Guardian"
         date: 2026-11-26
         summary: "Exclusive: Investigation finds at least 25 cases affected by AI-generated witness statements, fictitious case law and nonexistent statutes Undisclosed AI use has affected more than two dozen court cases this year..."
-      - title: "New York bans AI toys, including those using internet to talk to children"
-        url: "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys"
-        source: "The Guardian"
-        date: 2026-11-25
-        summary: "The state attorney general says she would ‘not hesitate to enforce’ the five-year ban signed by Governor Kathy Hochul The New York governor, Kathy Hochul , signed legislation on Wednesday that places a five-year ban on..."
       - title: "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced."
         url: "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
         source: "Ars Technica"
