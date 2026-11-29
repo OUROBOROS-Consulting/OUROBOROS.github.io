@@ -45,7 +45,7 @@
   color: var(--sem-color-text-primary);
   font-family: var(--font-serif);
   font-size: clamp(2.5rem, 5vw, 4.5rem);
-  font-weight: var(--md-ref-typeface-weight-regular);
+  font-weight: var(--md-sys-typeface-weight-regular);
   line-height: 1.02;
   letter-spacing: -0.025em;
 }
@@ -169,7 +169,7 @@
   color: var(--sem-color-text-primary);
   font-family: var(--font-serif);
   font-size: clamp(1.4rem, 2.2vw, 1.8rem);
-  font-weight: var(--md-ref-typeface-weight-regular);
+  font-weight: var(--md-sys-typeface-weight-regular);
   line-height: 1.2;
 }
 
@@ -195,13 +195,13 @@
   color: var(--sem-color-on-surface);
   font-family: var(--font-utility);
   font-size: var(--sem-typescale-body-medium-size);
-  font-weight: var(--md-ref-typeface-weight-medium);
+  font-weight: var(--md-sys-typeface-weight-medium);
   line-height: 1.5;
 }
 
 .service-fieldset > legend.intake-hint {
   margin-bottom: var(--sem-spacing-md);
-  font-weight: var(--md-ref-typeface-weight-regular);
+  font-weight: var(--md-sys-typeface-weight-regular);
 }
 
 .service-cards {
@@ -298,7 +298,7 @@
 .field-group > label {
   font-family: var(--font-utility);
   font-size: var(--sem-typescale-body-small-size);
-  font-weight: var(--md-ref-typeface-weight-medium);
+  font-weight: var(--md-sys-typeface-weight-medium);
   line-height: 1.45;
 }
 
@@ -306,7 +306,7 @@
   margin-left: 0.35em;
   color: var(--sem-color-on-surface-variant);
   font-size: var(--sem-typescale-label-small-size);
-  font-weight: var(--md-ref-typeface-weight-regular);
+  font-weight: var(--md-sys-typeface-weight-regular);
 }
 
 .intake-body input[type="text"],
@@ -324,7 +324,7 @@
   color: var(--sem-color-on-background);
   font-family: var(--font-mono);
   font-size: 1rem;
-  font-weight: var(--md-ref-typeface-weight-regular);
+  font-weight: var(--md-sys-typeface-weight-regular);
   line-height: 1.5;
 }
 

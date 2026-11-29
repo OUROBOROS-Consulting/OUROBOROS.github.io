@@ -11,8 +11,6 @@
   --font-mono: 'Kode Mono', monospace;
   --font-serif: 'Spectral', Georgia, serif;
   --body: var(--font-sans);
-  --md-ref-typeface-plain: var(--font-sans);
-  --md-ref-typeface-brand: var(--font-heading);
 }
 
 
@@ -138,11 +136,11 @@ a:not(:where(.c-btn, .c-banner, .skip-link, .c-nav__link, .c-nav__dropdown-link,
   max-width: none;
   margin-inline: calc(50% - 50vw);
   padding: var(--sem-spacing-lg);
-  border: var(--site-border-width-emphasis) solid var(--sem-color-primary);
+  border: var(--sem-border-width-emphasis) solid var(--sem-color-primary);
   color: var(--sem-color-on-surface);
   background-color: var(--sem-color-surface);
   background-image:
-    linear-gradient(var(--site-marble-overlay-strong), var(--site-marble-overlay-strong)),
+    linear-gradient(var(--sem-marble-overlay-strong), var(--sem-marble-overlay-strong)),
     url("../images/Marble.png");
   background-size: cover, 720px 720px;
   background-position: center, center;

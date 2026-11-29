@@ -47,9 +47,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-label-small-size-unit: 2px;
   --sem-typescale-label-small-size: 14px;
   /* Label Small font weight */
-  --sem-typescale-label-small-weight: var(--md-ref-typeface-weight-medium);
+  --sem-typescale-label-small-weight: var(--md-sys-typeface-weight-medium);
   /* Label Small font name */
-  --sem-typescale-label-small-font: var(--md-ref-typeface-plain);
+  --sem-typescale-label-small-font: var(--md-sys-typeface-plain);
   /* Label Medium */
   --sem-typescale-label-medium-axis-value: unset;
   --sem-typescale-label-medium-font-style: unset;
@@ -69,9 +69,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-label-medium-size-unit: 2px;
   --sem-typescale-label-medium-size: 16px;
   /* Label Medium font weight */
-  --sem-typescale-label-medium-weight: var(--md-ref-typeface-weight-medium);
+  --sem-typescale-label-medium-weight: var(--md-sys-typeface-weight-medium);
   /* Label Medium font name */
-  --sem-typescale-label-medium-font: var(--md-ref-typeface-plain);
+  --sem-typescale-label-medium-font: var(--md-sys-typeface-plain);
   /* Label Large */
   --sem-typescale-label-large-text-transform: unset;
   --sem-typescale-label-large-axis-value: unset;
@@ -90,9 +90,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-label-large-size-unit: 2px;
   --sem-typescale-label-large-size: 16px;
   /* Label Large font weight */
-  --sem-typescale-label-large-weight: var(--md-ref-typeface-weight-medium);
+  --sem-typescale-label-large-weight: var(--md-sys-typeface-weight-medium);
   /* Label Large font name */
-  --sem-typescale-label-large-font: var(--md-ref-typeface-plain);
+  --sem-typescale-label-large-font: var(--md-sys-typeface-plain);
   /* Body Small */
   --sem-typescale-body-small-text-transform: unset;
   --sem-typescale-body-small-axis-value: unset;
@@ -111,9 +111,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-body-small-size-unit: 2px;
   --sem-typescale-body-small-size: 12px;
   /* Body Small font weight */
-  --sem-typescale-body-small-weight: var(--md-ref-typeface-weight-regular);
+  --sem-typescale-body-small-weight: var(--md-sys-typeface-weight-regular);
   /* Body Small font name */
-  --sem-typescale-body-small-font: var(--md-ref-typeface-plain);
+  --sem-typescale-body-small-font: var(--md-sys-typeface-plain);
   /* Body Medium */
   --sem-typescale-body-medium-text-transform: unset;
   --sem-typescale-body-medium-axis-value: unset;
@@ -132,9 +132,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-body-medium-size-unit: 2px;
   --sem-typescale-body-medium-size: 14px;
   /* Body Medium font weight */
-  --sem-typescale-body-medium-weight: var(--md-ref-typeface-weight-regular);
+  --sem-typescale-body-medium-weight: var(--md-sys-typeface-weight-regular);
   /* Body Medium font name */
-  --sem-typescale-body-medium-font: var(--md-ref-typeface-plain);
+  --sem-typescale-body-medium-font: var(--md-sys-typeface-plain);
   /* Body Large */
   --sem-typescale-body-large-text-transform: unset;
   --sem-typescale-body-large-axis-value: unset;
@@ -153,9 +153,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-body-large-size-unit: 2px;
   --sem-typescale-body-large-size: 16px;
   /* Body Large font weight */
-  --sem-typescale-body-large-weight: var(--md-ref-typeface-weight-regular);
+  --sem-typescale-body-large-weight: var(--md-sys-typeface-weight-regular);
   /* Body Large font name */
-  --sem-typescale-body-large-font: var(--md-ref-typeface-plain);
+  --sem-typescale-body-large-font: var(--md-sys-typeface-plain);
   /* Title Small */
   --sem-typescale-title-small-text-transform: unset;
   --sem-typescale-title-small-axis-value: unset;
@@ -174,9 +174,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-title-small-size-unit: 2px;
   --sem-typescale-title-small-size: 14px;
   /* Title Small font weight */
-  --sem-typescale-title-small-weight: var(--md-ref-typeface-weight-medium);
+  --sem-typescale-title-small-weight: var(--md-sys-typeface-weight-medium);
   /* Title Small font name */
-  --sem-typescale-title-small-font: var(--md-ref-typeface-plain);
+  --sem-typescale-title-small-font: var(--md-sys-typeface-plain);
   /* Title Medium */
   --sem-typescale-title-medium-text-transform: unset;
   --sem-typescale-title-medium-axis-value: unset;
@@ -195,9 +195,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-title-medium-size-unit: 2px;
   --sem-typescale-title-medium-size: 16px;
   /* Title Medium font weight */
-  --sem-typescale-title-medium-weight: var(--md-ref-typeface-weight-medium);
+  --sem-typescale-title-medium-weight: var(--md-sys-typeface-weight-medium);
   /* Title Medium font name */
-  --sem-typescale-title-medium-font: var(--md-ref-typeface-plain);
+  --sem-typescale-title-medium-font: var(--md-sys-typeface-plain);
   /* Title Large */
   --sem-typescale-title-large-text-transform: unset;
   --sem-typescale-title-large-axis-value: unset;
@@ -216,9 +216,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-title-large-size-unit: 2px;
   --sem-typescale-title-large-size: 22px;
   /* Title Large font weight */
-  --sem-typescale-title-large-weight: var(--md-ref-typeface-weight-regular);
+  --sem-typescale-title-large-weight: var(--md-sys-typeface-weight-regular);
   /* Title Large font name */
-  --sem-typescale-title-large-font: var(--md-ref-typeface-brand);
+  --sem-typescale-title-large-font: var(--md-sys-typeface-brand);
   /* Headline Small */
   --sem-typescale-headline-small-text-transform: unset;
   --sem-typescale-headline-small-axis-value: unset;
@@ -237,9 +237,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-headline-small-size-unit: 2px;
   --sem-typescale-headline-small-size: 24px;
   /* Headline Small font weight */
-  --sem-typescale-headline-small-weight: var(--md-ref-typeface-weight-regular);
+  --sem-typescale-headline-small-weight: var(--md-sys-typeface-weight-regular);
   /* Headline Small font name */
-  --sem-typescale-headline-small-font: var(--md-ref-typeface-brand);
+  --sem-typescale-headline-small-font: var(--md-sys-typeface-brand);
   /* Headline Medium */
   --sem-typescale-headline-medium-text-transform: unset;
   --sem-typescale-headline-medium-axis-value: unset;
@@ -258,9 +258,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-headline-medium-size-unit: 2px;
   --sem-typescale-headline-medium-size: 28px;
   /* Headline Medium font weight */
-  --sem-typescale-headline-medium-weight: var(--md-ref-typeface-weight-regular);
+  --sem-typescale-headline-medium-weight: var(--md-sys-typeface-weight-regular);
   /* Headline Medium font name */
-  --sem-typescale-headline-medium-font: var(--md-ref-typeface-brand);
+  --sem-typescale-headline-medium-font: var(--md-sys-typeface-brand);
   /* Headline Large */
   --sem-typescale-headline-large-text-transform: unset;
   --sem-typescale-headline-large-axis-value: unset;
@@ -279,9 +279,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-headline-large-size-unit: 2px;
   --sem-typescale-headline-large-size: 32px;
   /* Headline Large font name */
-  --sem-typescale-headline-large-font: var(--md-ref-typeface-brand);
+  --sem-typescale-headline-large-font: var(--md-sys-typeface-brand);
   /* Headline Large font weight */
-  --sem-typescale-headline-large-weight: var(--md-ref-typeface-weight-regular);
+  --sem-typescale-headline-large-weight: var(--md-sys-typeface-weight-regular);
   /* Display Small */
   --sem-typescale-display-small-text-transform: unset;
   --sem-typescale-display-small-axis-value: unset;
@@ -300,9 +300,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-display-small-size-unit: 2px;
   --sem-typescale-display-small-size: 36px;
   /* Display Small font weight */
-  --sem-typescale-display-small-weight: var(--md-ref-typeface-weight-regular);
+  --sem-typescale-display-small-weight: var(--md-sys-typeface-weight-regular);
   /* Display Small font name */
-  --sem-typescale-display-small-font: var(--md-ref-typeface-brand);
+  --sem-typescale-display-small-font: var(--md-sys-typeface-brand);
   /* Display Medium */
   --sem-typescale-display-medium-text-transform: unset;
   --sem-typescale-display-medium-axis-value: unset;
@@ -321,9 +321,9 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-display-medium-size-unit: 2px;
   --sem-typescale-display-medium-size: 45px;
   /* Display Medium font weight */
-  --sem-typescale-display-medium-weight: var(--md-ref-typeface-weight-regular);
+  --sem-typescale-display-medium-weight: var(--md-sys-typeface-weight-regular);
   /* Display Medium font name */
-  --sem-typescale-display-medium-font: var(--md-ref-typeface-brand);
+  --sem-typescale-display-medium-font: var(--md-sys-typeface-brand);
   /* Display Large */
   --sem-typescale-display-large-text-transform: unset;
   --sem-typescale-display-large-axis-value: unset;
@@ -342,17 +342,17 @@ $font-mono: 'Kode Mono', monospace;
   --sem-typescale-display-large-size-unit: 2px;
   --sem-typescale-display-large-size: 100px;
   /* Display Large font weight */
-  --sem-typescale-display-large-weight: var(--md-ref-typeface-weight-regular);
+  --sem-typescale-display-large-weight: var(--md-sys-typeface-weight-regular);
   /* Display Large font name */
-  --sem-typescale-display-large-font: var(--md-ref-typeface-brand);
+  --sem-typescale-display-large-font: var(--md-sys-typeface-brand);
   /* Plain typeface */
-  --md-ref-typeface-plain: Roboto;
+  --md-sys-typeface-plain: Roboto;
   /* Brand typeface */
-  --md-ref-typeface-brand: Roboto;
+  --md-sys-typeface-brand: Roboto;
   /* Bold weight */
-  --md-ref-typeface-weight-bold: 700;
+  --md-sys-typeface-weight-bold: 700;
   /* Medium weight */
-  --md-ref-typeface-weight-medium: 500;
+  --md-sys-typeface-weight-medium: 500;
   /* Regular weight */
-  --md-ref-typeface-weight-regular: 400;
+  --md-sys-typeface-weight-regular: 400;
 }

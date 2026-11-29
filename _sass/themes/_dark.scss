@@ -22,11 +22,11 @@
   /* Surface tint color */
   --sem-color-surface-tint-color: var(--sem-color-primary);
   /* On error container */
-  --sem-color-on-error-container: var(--md-ref-palette-error80);
+  --sem-color-on-error-container: var(--md-sys-palette-error80);
   /* On error */
-  --sem-color-on-error: var(--md-ref-palette-error20);
+  --sem-color-on-error: var(--md-sys-palette-error20);
   /* Error container */
-  --sem-color-error-container: var(--md-ref-palette-error30);
+  --sem-color-error-container: var(--md-sys-palette-error30);
   /* On tertiary container */
   --sem-color-on-tertiary-container: var(--p-forensic-100);
   /* On tertiary */
@@ -36,9 +36,9 @@
   /* Tertiary */
   --sem-color-tertiary: var(--p-ember-amber-500);
   /* Shadow */
-  --sem-color-shadow: var(--md-ref-palette-neutral0);
+  --sem-color-shadow: var(--md-sys-palette-neutral0);
   /* Error */
-  --sem-color-error: var(--md-ref-palette-error80);
+  --sem-color-error: var(--md-sys-palette-error80);
   /* Outline */
   --sem-color-outline: var(--p-forensic-500);
   /* On background */

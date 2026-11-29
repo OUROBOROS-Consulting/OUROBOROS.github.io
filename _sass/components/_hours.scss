@@ -9,7 +9,7 @@
   font-size: var(--sem-typescale-label-small-size);
 
   .c-hours__label {
-    font-weight: var(--md-ref-typeface-weight-medium);
+    font-weight: var(--md-sys-typeface-weight-medium);
     color: var(--sem-color-on-surface-variant);
   }
 }
@@ -35,7 +35,7 @@
   }
 
   &__label {
-    font-weight: var(--md-ref-typeface-weight-bold);
+    font-weight: var(--md-sys-typeface-weight-bold);
     font-size: var(--sem-typescale-title-small-size);
   }
 
