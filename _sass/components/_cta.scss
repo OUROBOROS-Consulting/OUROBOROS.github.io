@@ -1,20 +1,14 @@
 .c-cta {
   box-sizing: border-box;
   padding: var(--md-sys-spacing-xl) var(--md-sys-spacing-xl);
-  --md-sys-color-surface: var(--p-color-black);
-  --md-sys-color-on-surface: var(--p-color-white);
-  --md-sys-color-on-surface-variant: var(--p-color-white);
-  --md-sys-color-text-primary: var(--p-color-white);
-  --md-sys-color-text-secondary: var(--p-color-white);
-  --md-sys-color-text-tertiary: var(--p-color-white);
   color: var(--p-color-white);
-  background-color: var(--p-color-black);
+  background-color: var(--p-color-ink-dark);
 }
 
 #cta {
   position: relative;
   isolation: isolate;
-  background-color: var(--p-color-black);
+  background-color: var(--p-color-ink-dark);
   background-size: cover, cover;
   background-position: center, center;
   background-repeat: no-repeat;
@@ -29,7 +23,7 @@
   background-position: center;
   background-size: cover;
   content: "";
-  opacity: 0.6;
+  opacity: 0.7;
   mix-blend-mode: screen;
   pointer-events: none;
 }
@@ -51,16 +45,16 @@
     margin-bottom: 0;
   }
 
-  >p {
+  > p {
     max-width: 62ch;
   }
 
-  >.rc-tag-chip {
+  > .rc-tag-chip {
     margin: 0 0 var(--md-sys-spacing-xs);
     font-family: var(--font-mono);
   }
 
-  >h2 {
+  > h2 {
     margin: 0 0 var(--md-sys-spacing-sm);
     font-weight: 900;
   }

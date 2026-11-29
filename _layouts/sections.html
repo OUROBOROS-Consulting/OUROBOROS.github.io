@@ -128,7 +128,7 @@ layout: default
           {% for pl in _playlists %}
           <div class="playlist-carousel-slide" role="group"
             aria-label="Playlist {{ forloop.index }} of {{ _playlists.size }}">
-            <div class="c-card c-card--formula">
+            <div class="c-card">
               <div class="c-card-formula__interior playlist-card">
 
                 <!-- data-src (not src) → lazy-loaded by playlist-carousel.js -->
@@ -217,7 +217,7 @@ layout: default
 
            body: "Single plain-text paragraph."  (simpler fallback)
       ─────────────────────────────────────────────────────────────────── -->
-      <div class="c-card c-card--formula">
+      <div class="c-card">
         <div class="c-card-formula__interior">
           {% if section.body_paragraphs %}
           <!-- Each list item becomes its own Markdown-rendered block -->

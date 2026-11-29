@@ -1,9 +1,3 @@
-.c-section--paper {
-  color: var(--p-void-900);
-  background-color: var(--p-forensic-100);
-  border-bottom-color: color-mix(in srgb, var(--p-forensic-700) 28%, transparent);
-}
-
 .c-section--paper > .c-container > .c-stack:first-child {
   margin-bottom: var(--md-sys-spacing-xl);
   padding: var(--md-sys-spacing-xl) 0 0;
@@ -74,12 +68,6 @@
     .c-card--framed,
     .c-card--callout,
     .c-card--formula,
-    .c-card-formula,
-    .card,
-    .card--framed,
-    .card--callout,
-    .card--formula,
-    .related-card,
     .audience-card,
     .values-card,
     .card-link,
@@ -131,7 +119,7 @@
 }
 
 .c-section--marble > .c-container > .c-stack:first-child {
-  --md-sys-color-surface: var(--p-color-black);
+  --md-sys-color-surface: var(--p-color-ink-dark);
   --md-sys-color-on-surface: var(--p-color-white);
   --md-sys-color-on-surface-variant: var(--p-color-white);
   --md-sys-color-text-primary: var(--p-color-white);
@@ -146,15 +134,10 @@
   color: var(--md-sys-color-on-surface-variant);
 }
 
-.c-section--marble {
-  width: auto;
-  margin-inline: calc(50% - 50vw);
-  background-image: none;
-}
 
 .c-section--marble > .c-container > .c-stack:first-child::before {
   border: 0;
-  background-color: var(--p-color-black);
+  background-color: var(--p-color-ink-dark);
   background-image: none;
 }
 

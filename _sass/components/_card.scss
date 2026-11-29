@@ -13,27 +13,6 @@
   transition:
     background-color var(--site-motion-interaction-duration) var(--site-motion-easing-standard),
     border-color var(--site-motion-interaction-duration) var(--site-motion-easing-standard);
-
-  &--elevated {
-    box-shadow: var(--site-card-elevation);
-  }
-
-  &--subtle {
-    border: none;
-  }
-
-  &__header {
-    margin-bottom: var(--md-sys-spacing-lg);
-  }
-
-  &__body {
-    flex-grow: 1;
-  }
-
-  &__footer {
-    margin-top: auto;
-    padding-top: var(--md-sys-spacing-lg);
-  }
 }
 
 /* Card title and value */
@@ -52,12 +31,6 @@
 
 .c-card-action {
   margin-top: auto;
-}
-
-/* Disabled state */
-.c-card--disabled {
-  opacity: var(--site-state-disabled-opacity);
-  cursor: not-allowed;
 }
 
 /* Grid layouts */
@@ -110,78 +83,6 @@
   gap: var(--md-sys-spacing-lg);
 }
 
-.c-card--team__header {
-  margin-bottom: var(--md-sys-spacing-lg);
-}
-
-.c-card--team__bio {
-  flex-grow: 1;
-}
-
-.c-card--team__footer {
-  margin-top: auto;
-  padding-top: var(--md-sys-spacing-lg);
-}
-
-.c-card--team__links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--md-sys-spacing-sm);
-  margin-top: auto;
-  padding-top: var(--md-sys-spacing-lg);
-}
-
-/* Formula card */
-.c-card--formula {
-  min-width: 0;
-  border: var(--site-border-width) solid var(--md-sys-color-outline);
-  background-color: var(--site-card-surface);
-  padding: var(--site-card-padding-comfortable);
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  gap: var(--md-sys-spacing-lg);
-
-  &__interior {
-    display: flex;
-    flex-direction: column;
-    gap: var(--md-sys-spacing-lg);
-  }
-
-  &__title {
-    margin: 0;
-    font-weight: 900;
-    color: var(--md-sys-color-on-surface);
-  }
-
-  &__item {
-    display: flex;
-    align-items: baseline;
-    gap: var(--md-sys-spacing-md);
-  }
-
-  &__marker {
-    color: var(--md-sys-color-primary);
-    font-size: var(--md-sys-typescale-body-medium-size);
-  }
-
-  &__content {
-    display: flex;
-    flex-direction: column;
-  }
-
-  &__desc {
-    margin: 0;
-    color: var(--md-sys-color-on-surface-variant);
-    font-size: var(--md-sys-typescale-body-small-size);
-    line-height: 1.6;
-  }
-}
-
-.c-card-formula {
-  @extend .c-card--formula;
-}
-
 /* Framed card */
 .c-card--framed {
   min-width: 0;
@@ -191,24 +92,6 @@
   display: flex;
   flex-direction: column;
   gap: var(--md-sys-spacing-lg);
-}
-
-.c-card--framed__tag {
-  color: var(--md-sys-color-primary);
-  font-family: var(--font-mono);
-  font-size: var(--md-sys-typescale-label-small-size);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  margin: 0;
-}
-
-.c-card--framed__title {
-  margin: var(--md-sys-spacing-sm) 0;
-  color: var(--md-sys-color-on-surface);
-  font-family: var(--font-serif);
-  font-size: var(--site-card-title-size);
-  line-height: var(--site-card-title-line-height);
-  font-weight: 900;
 }
 
 .c-card--framed__desc {
@@ -301,24 +184,6 @@
   gap: var(--md-sys-spacing-md);
 }
 
-.c-card--related__tag {
-  color: var(--md-sys-color-primary);
-  font-family: var(--font-mono);
-  font-size: var(--md-sys-typescale-label-small-size);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  margin: 0;
-}
-
-.c-card--related__title {
-  margin: var(--md-sys-spacing-sm) 0;
-  color: var(--md-sys-color-on-surface);
-  font-family: var(--font-serif);
-  font-size: var(--site-card-title-size);
-  line-height: var(--site-card-title-line-height);
-  font-weight: 900;
-}
-
 .c-card--related__desc {
   color: var(--md-sys-color-on-surface-variant);
   line-height: 1.6;
@@ -332,19 +197,6 @@
 }
 
 /* Link styling for all card types */
-.card-link {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--md-sys-spacing-xs);
-  margin-top: auto;
-  padding-top: var(--md-sys-spacing-md);
-  color: var(--md-sys-color-primary);
-  font-family: var(--font-mono);
-  font-size: var(--md-sys-typescale-label-small-size);
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
 
 /* BibTeX card */
 .bib-card {

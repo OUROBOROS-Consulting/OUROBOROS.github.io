@@ -22,7 +22,7 @@
 
   /* ── Text / Ink ───────────────────────────────────────────────────── */
   --p-color-ink-light: #FFFFFF;
-  --p-color-ink-dark: #1D1B20;
+  --p-color-ink-dark: #000000;
   --p-color-ink-palantir-dark: #191B1C;
   --p-color-ink-palantir-light: #E8E6E3;
   --p-color-text-gray: #8e8e8e;
@@ -43,7 +43,6 @@
   --p-void-300: #677A99;
   --p-void-200: #7D91B2;
   --p-void-100: #93A7CB;
-  --p-void-50:  #A9BEE4;
 
   /* ── Forensic Palette (UI) ────────────────────────────────────────── */
   --p-forensic-100: #F5F5F5;
@@ -64,4 +63,5 @@
   --p-ember-gold-400: #DDCBA3;
   --p-ember-gold-300: #F2E5CC;
   --p-ember-gold-200: #FFF4E6;
+  --p-ember-gold-100: #F6F0E5;
 }

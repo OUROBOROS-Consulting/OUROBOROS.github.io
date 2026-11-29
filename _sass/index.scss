@@ -13,14 +13,13 @@
 @forward "layouts/intake";
 @forward "layouts/article";
 @forward "layouts/sections";
+@forward "layouts/design-portfolio";
 
 @forward "components/banner";
 @forward "components/button";
 @forward "components/card";
-@forward "components/card-formula";
 @forward "components/carousel";
 @forward "components/cta";
-@forward "components/divider";
 @forward "components/footer";
 @forward "components/flow";
 @forward "components/hero";
@@ -29,4 +28,4 @@
 
 @forward "components/layout";
 @forward "components/nav";
-@forward "components/spacing";
+@forward "components/grids";

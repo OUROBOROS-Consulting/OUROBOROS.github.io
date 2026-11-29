@@ -5,7 +5,7 @@
      Example:
      {% include decorative-image.html src="image.jpg" class="decorative-bg" loading="lazy" %}
 -->
-<img class="{{ include.class }}{% if include.loading %} loading="lazy"{% endif %}" 
-     src="{{ include.src | relative_url }}" 
-     alt="" 
+<img class="{{ include.class }}{% if include.loading %} loading='lazy'{% endif %}"
+     src="{{ include.src | relative_url }}"
+     alt=""
      aria-hidden="true">

@@ -7,13 +7,13 @@ description: "Private AI engineer and AI privacy consultant. Local LLMs, AI gove
 # Hero
 name_line1: Do you know what your AI system is doing with your data right now?
 name_line2:
-eyebrow: Private AI ⎈ AI Privacy ⎈ Data Audits
+eyebrow: PRIVACY BY DESIGN | CHANGE WITHOUT DISRUPTION
 tagline_1: >
   Most teams don't know where their data goes once it hits AI. I build private AI that keeps it inside your walls, so you get AI's speed without the leak.
 tagline_2: >
   Locally hosted AI, agentic workflows, and data audits for organizations that handle confidential information.
 
-cta_label: How I Keep AI Private
+cta_label: Why go local?
 cta_icon: ph ph-fill ph-arrow-fat-line-right
 cta_url: /services/technology/#automation
 cta2_label: Book a call

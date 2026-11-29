@@ -26,7 +26,7 @@
   --md-sys-shadow-2: var(--p-shadow-level-2);
   --md-sys-shadow-3: var(--p-shadow-level-3);
 
-  /* ── Card System ────────────────────────────────────────────────────────── */
+  /* ── Card System ───────────────────────────────────────────────────────── */
   --site-card-surface: var(--p-color-ink-palantir-dark);
   --site-card-surface-light: var(--p-color-surface-light-1);
   --site-card-surface-dark: var(--p-color-surface-dark-1);
@@ -36,7 +36,7 @@
   --site-card-elevation: var(--md-sys-shadow-2);
   --site-card-hover-distance: var(--md-sys-spacing-sm);
 
-  /* ── Focus & Interaction ────────────────────────────────────────────────── */
+  /* ── Focus & Interaction ───────────────────────────────────────────────── */
   --site-focus-ring-width: var(--md-sys-spacing-sm);
   --site-focus-ring-width-thin: var(--md-sys-spacing-xs);
   --site-focus-ring-offset: var(--md-sys-spacing-sm);
@@ -44,18 +44,18 @@
   --site-button-min-height: 2.75rem;
   --site-button-press-scale: 0.97;
 
-  /* ── Brand Colors ───────────────────────────────────────────────────────── */
-  --site-action-surface: var(--p-ember-gold-600);
+  /* ── Brand Colors ──────────────────────────────────────────────────────── */
+  --site-action-surface: var(--p-ember-gold-400);
   --site-action-surface-hover: var(--p-ember-gold-700);
   --site-action-surface-active: var(--p-ember-gold-800);
   --site-action-text: var(--p-void-900);
   --site-action-text-light: var(--p-void-100);
 
-  /* ── Error Colors ───────────────────────────────────────────────────────── */
+  /* ── Error Colors ──────────────────────────────────────────────────────── */
   --site-error-surface: var(--p-color-error-light);
   --site-error-text: var(--p-color-on-error-dark);
 
-  /* ── Layout ──────────────────────────────────────────────────────────────── */
+  /* ── Layout ────────────────────────────────────────────────────────────── */
   --site-border-width: 1px;
   --site-border-width-emphasis: 0.25rem;
   --site-footer-content-max-width: 76rem;
@@ -73,7 +73,7 @@
   // Added logo size for nav (square logo, 120px)
   --site-nav-logo-size: 100px;
 
-  /* ── Typography References ───────────────────────────────────────────────── */
+  /* ── Typography References ─────────────────────────────────────────────── */
   // Note: Typography is handled by the typography module in _tokens.scss.
   // Do not redefine type values here. Reference only.
   // Added CSS custom property font sizes for legacy compatibility:
@@ -93,7 +93,7 @@
   // Added motion spacing for animations:
   --p-motion-entrance-offset: 10px;
 
-  /* ── Motion ──────────────────────────────────────────────────────────────── */
+  /* ── Motion ────────────────────────────────────────────────────────────── */
   --site-motion-interaction-duration: var(--md-sys-motion-duration-200);
   --site-motion-reduced-duration: var(--md-sys-motion-duration-50);
   --site-motion-easing-standard: cubic-bezier(var(--md-sys-motion-easing-standard-x0),

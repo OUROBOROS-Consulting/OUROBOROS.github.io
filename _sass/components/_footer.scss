@@ -9,7 +9,7 @@
   flex-direction: column;
   min-height: 100svh; // svh avoids mobile toolbar jump
   padding: var(--md-sys-spacing-xl) var(--md-sys-spacing-lg);
-  background-color: var(--p-color-black);
+  background-color: var(--p-color-ink-dark);
   border-top: 0.125rem solid var(--p-color-white);
 }
 
@@ -88,12 +88,10 @@
   box-sizing: border-box;
   display: inline-grid;
   place-items: center;
-  // width: var(--site-nav-control-size);
-  // height: var(--site-nav-control-size);
   padding: var(--md-sys-spacing-sm) var(--md-sys-spacing-sm);
   border: var(--site-border-width) solid transparent;
   border-radius: var(--md-sys-shape-none);
-  background: var(--p-color-black);
+  background: var(--p-color-ink-dark);
   border-color: var(--p-color-white);
   font-size: var(--site-nav-icon-size);
   line-height: 1;
@@ -105,9 +103,9 @@
     transform var(--site-motion-interaction-duration) var(--site-motion-easing-standard);
 
   &:hover {
-    border-color: var(--p-color-black);
+    border-color: var(--p-color-ink-dark);
     background-color: var(--p-color-white);
-    color: var(--p-color-black);
+    color: var(--p-color-ink-dark);
   }
 
   &:focus-visible {
@@ -160,7 +158,7 @@
 }
 
 .c-footer__social-link:hover i {
-  color: var(--p-color-black);
+  color: var(--p-color-ink-dark);
 }
 
 .c-footer__credits {
@@ -188,30 +186,6 @@
 }
 
 // Disclaimer Bar (The "Footer Sub-organism")
-.c-disclaimer-bar {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: var(--md-sys-spacing-md);
-  padding: var(--md-sys-spacing-lg);
-  background-color: var(--p-color-black);
-  border-top: 1px solid var(--site-action-surface);
-  font-size: var(--md-sys-typescale-body-small-size);
-}
-
-.c-disclaimer-bar__divider {
-  width: min(var(--site-footer-divider-width), 30%);
-  height: auto;
-}
-
-.c-disclaimer-bar__text {
-  font-family: var(--font-mono);
-  color: var(--p-color-white);
-  margin: 0;
-  max-width: 60ch;
-}
-
 .c-disclaimer-bar__links {
   display: flex;
   flex-wrap: wrap;
