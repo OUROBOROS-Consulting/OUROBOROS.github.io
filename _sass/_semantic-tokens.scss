@@ -7,40 +7,40 @@
 
 :root {
   /* ── Spacing ───────────────────────────────────────────────────────────── */
-  --md-sys-spacing-xs: var(--p-space-50);
-  --md-sys-spacing-sm: var(--p-space-100);
-  --md-sys-spacing-md: var(--p-space-200);
-  --md-sys-spacing-lg: var(--p-space-300);
-  --md-sys-spacing-xl: var(--p-space-400);
+  --sem-spacing-xs: var(--p-space-50);
+  --sem-spacing-sm: var(--p-space-100);
+  --sem-spacing-md: var(--p-space-200);
+  --sem-spacing-lg: var(--p-space-300);
+  --sem-spacing-xl: var(--p-space-400);
 
   /* ── Radius (Shape) ────────────────────────────────────────────────────── */
-  --md-sys-shape-none: var(--p-radius-0);
-  --md-sys-shape-sm: var(--p-radius-sm);
-  --md-sys-shape-md: var(--p-radius-md);
-  --md-sys-shape-lg: var(--p-radius-lg);
-  --md-sys-shape-xl: var(--p-radius-xl);
-  --md-sys-shape-full: var(--p-radius-full);
+  --sem-shape-none: var(--p-radius-0);
+  --sem-shape-sm: var(--p-radius-sm);
+  --sem-shape-md: var(--p-radius-md);
+  --sem-shape-lg: var(--p-radius-lg);
+  --sem-shape-xl: var(--p-radius-xl);
+  --sem-shape-full: var(--p-radius-full);
 
   /* ── Shadows (Elevation) ───────────────────────────────────────────────── */
-  --md-sys-shadow-1: var(--p-shadow-level-1);
-  --md-sys-shadow-2: var(--p-shadow-level-2);
-  --md-sys-shadow-3: var(--p-shadow-level-3);
+  --sem-shadow-1: var(--p-shadow-level-1);
+  --sem-shadow-2: var(--p-shadow-level-2);
+  --sem-shadow-3: var(--p-shadow-level-3);
 
   /* ── Card System ───────────────────────────────────────────────────────── */
   --site-card-surface: var(--p-color-ink-palantir-dark);
   --site-card-surface-light: var(--p-color-surface-light-1);
   --site-card-surface-dark: var(--p-color-surface-dark-1);
-  --site-card-radius: var(--md-sys-shape-none);
-  --site-card-padding-compact: var(--md-sys-spacing-md);
-  --site-card-padding-comfortable: var(--md-sys-spacing-lg);
-  --site-card-elevation: var(--md-sys-shadow-2);
-  --site-card-hover-distance: var(--md-sys-spacing-sm);
+  --site-card-radius: var(--sem-shape-none);
+  --site-card-padding-compact: var(--sem-spacing-md);
+  --site-card-padding-comfortable: var(--sem-spacing-lg);
+  --site-card-elevation: var(--sem-shadow-2);
+  --site-card-hover-distance: var(--sem-spacing-sm);
 
   /* ── Focus & Interaction ───────────────────────────────────────────────── */
-  --site-focus-ring-width: var(--md-sys-spacing-sm);
-  --site-focus-ring-width-thin: var(--md-sys-spacing-xs);
-  --site-focus-ring-offset: var(--md-sys-spacing-sm);
-  --site-focus-ring-color: var(--md-sys-color-primary);
+  --site-focus-ring-width: var(--sem-spacing-sm);
+  --site-focus-ring-width-thin: var(--sem-spacing-xs);
+  --site-focus-ring-offset: var(--sem-spacing-sm);
+  --site-focus-ring-color: var(--sem-color-primary);
   --site-button-min-height: 2.75rem;
   --site-button-press-scale: 0.97;
 
@@ -59,7 +59,7 @@
   --site-border-width: 1px;
   --site-border-width-emphasis: 0.25rem;
   --site-footer-content-max-width: 76rem;
-  --md-sys-color-outline: #CCCCCC;
+  --sem-color-outline: #CCCCCC;
 
   // Added button hover glow:
   --site-button-hover-glow: rgba(var(--p-ember-gold-600), 0.4);
@@ -94,19 +94,19 @@
   --p-motion-entrance-offset: 10px;
 
   /* ── Motion ────────────────────────────────────────────────────────────── */
-  --site-motion-interaction-duration: var(--md-sys-motion-duration-200);
-  --site-motion-reduced-duration: var(--md-sys-motion-duration-50);
-  --site-motion-easing-standard: cubic-bezier(var(--md-sys-motion-easing-standard-x0),
-      var(--md-sys-motion-easing-standard-y0),
-      var(--md-sys-motion-easing-standard-x1),
-      var(--md-sys-motion-easing-standard-y1));
+  --site-motion-interaction-duration: var(--sem-motion-duration-200);
+  --site-motion-reduced-duration: var(--sem-motion-duration-50);
+  --site-motion-easing-standard: cubic-bezier(var(--sem-motion-easing-standard-x0),
+      var(--sem-motion-easing-standard-y0),
+      var(--sem-motion-easing-standard-x1),
+      var(--sem-motion-easing-standard-y1));
 
   /* ── Legacy / Site-Wide ─────────────────────────────────────────────────── */
   --site-card-grid-min-width: 17rem;
   --site-resource-card-grid-min-width: 19rem;
   --site-card-flip-height: 15rem;
   --site-card-flip-perspective: 62.5rem;
-  --site-card-flip-duration: var(--md-sys-motion-duration-500);
+  --site-card-flip-duration: var(--sem-motion-duration-500);
   --site-marble-overlay-strong: color-mix(in srgb, var(--p-void-900) 84%, transparent);
   --site-nav-control-size: 3.25rem;
   --site-nav-icon-size: 1.75rem;
@@ -120,8 +120,8 @@
   --site-carousel-dot-size: 0.75rem;
   --site-carousel-content-max-width: 48rem;
   --site-state-disabled-opacity: 0.38;
-  --site-stat-value-size: var(--md-sys-typescale-display-small-size);
-  --site-card-title-size: var(--md-sys-typescale-title-large-size);
-  --site-card-title-line-height: var(--md-sys-typescale-title-large-line-height);
+  --site-stat-value-size: var(--sem-typescale-display-small-size);
+  --site-card-title-size: var(--sem-typescale-title-large-size);
+  --site-card-title-line-height: var(--sem-typescale-title-large-line-height);
   --site-safety-target-min-height: 2.75rem;
 }

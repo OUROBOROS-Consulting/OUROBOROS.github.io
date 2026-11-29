@@ -6,13 +6,13 @@
   width: 100%;
   max-width: 1440px;
   margin: 0 auto;
-  padding: 0 var(--md-sys-spacing-lg);
+  padding: 0 var(--sem-spacing-lg);
 }
 
 /* --- Sectioning --- */
 section {
-  padding: var(--md-sys-spacing-xl) 0;
-  border-bottom: 1px solid var(--md-sys-color-outline);
+  padding: var(--sem-spacing-xl) 0;
+  border-bottom: 1px solid var(--sem-color-outline);
 }
 
 /* Avoid double borders on last section */
@@ -23,7 +23,7 @@ section:last-of-type {
 /* --- Grid & Flex Utilities --- */
 .grid {
   display: grid;
-  gap: var(--md-sys-spacing-lg);
+  gap: var(--sem-spacing-lg);
 }
 
 .grid-2 {
@@ -36,26 +36,26 @@ section:last-of-type {
 
 /* --- Spacing Helpers --- */
 .stack > * + * {
-  margin-top: var(--md-sys-spacing-md);
+  margin-top: var(--sem-spacing-md);
 }
 
 .stack--lg > * + * {
-  margin-top: var(--md-sys-spacing-xl);
+  margin-top: var(--sem-spacing-xl);
 }
 
 /* --- Decorative Elements (The Scar/Circuit) --- */
 .divider-horizontal {
   height: 1px;
   width: 100%;
-  background: linear-gradient(to right, transparent, var(--md-sys-color-outline), transparent);
-  margin: var(--md-sys-spacing-xl) 0;
+  background: linear-gradient(to right, transparent, var(--sem-color-outline), transparent);
+  margin: var(--sem-spacing-xl) 0;
 }
 
 .rule-accent {
   height: 4px;
   width: 40px;
-  background: var(--md-sys-color-primary);
-  margin-bottom: var(--md-sys-spacing-sm);
+  background: var(--sem-color-primary);
+  margin-bottom: var(--sem-spacing-sm);
 }
 
 html.motion-enhanced .motion-reveal:not(.is-visible) {
@@ -76,6 +76,7 @@ html.motion-enhanced .motion-reveal.is-visible {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   html.motion-enhanced .motion-reveal,
   html.motion-enhanced .motion-reveal:not(.is-visible) {
     opacity: 1;

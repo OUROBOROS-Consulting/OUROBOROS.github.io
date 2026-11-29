@@ -1,12 +1,12 @@
 .private-ai-flow {
-  margin-block: var(--md-sys-spacing-xl);
+  margin-block: var(--sem-spacing-xl);
 }
 
 .private-ai-flow__steps {
   position: relative;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--md-sys-spacing-lg);
+  gap: var(--sem-spacing-lg);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -18,7 +18,7 @@
   right: 16.67%;
   left: 16.67%;
   height: 1px;
-  background-color: var(--md-sys-color-outline);
+  background-color: var(--sem-color-outline);
   content: "";
   transform: scaleX(0);
   transform-origin: left;
@@ -34,7 +34,7 @@
   z-index: 1;
   display: grid;
   justify-items: center;
-  gap: var(--md-sys-spacing-sm);
+  gap: var(--sem-spacing-sm);
   text-align: center;
 }
 
@@ -43,12 +43,12 @@
   width: 2rem;
   aspect-ratio: 1;
   place-items: center;
-  border: var(--site-border-width) solid var(--md-sys-color-primary);
-  border-radius: var(--md-sys-shape-full);
-  background-color: var(--md-sys-color-surface);
-  color: var(--md-sys-color-primary);
+  border: var(--site-border-width) solid var(--sem-color-primary);
+  border-radius: var(--sem-shape-full);
+  background-color: var(--sem-color-surface);
+  color: var(--sem-color-primary);
   font-family: var(--font-utility, monospace);
-  font-size: var(--md-sys-typescale-label-small-size);
+  font-size: var(--sem-typescale-label-small-size);
 }
 
 .private-ai-flow__step h3,
@@ -57,19 +57,19 @@
 }
 
 .private-ai-flow__step h3 {
-  font-size: var(--md-sys-typescale-title-medium-size);
+  font-size: var(--sem-typescale-title-medium-size);
   font-weight: 900;
 }
 
 .private-ai-flow__step p {
-  margin-top: var(--md-sys-spacing-xs);
-  color: var(--md-sys-color-on-surface-variant);
+  margin-top: var(--sem-spacing-xs);
+  color: var(--sem-color-on-surface-variant);
 }
 
 @media (max-width: 40rem) {
   .private-ai-flow__steps {
     grid-template-columns: minmax(0, 1fr);
-    gap: var(--md-sys-spacing-md);
+    gap: var(--sem-spacing-md);
   }
 
   .private-ai-flow__steps::before {
@@ -89,12 +89,13 @@
   .private-ai-flow__step {
     grid-template-columns: 2rem minmax(0, 1fr);
     justify-items: start;
-    gap: var(--md-sys-spacing-md);
+    gap: var(--sem-spacing-md);
     text-align: left;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .private-ai-flow__steps::before,
   .private-ai-flow.is-visible .private-ai-flow__steps::before {
     transform: none;

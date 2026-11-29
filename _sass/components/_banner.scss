@@ -5,8 +5,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: var(--md-sys-spacing-sm) var(--md-sys-spacing-md);
-  gap: var(--md-sys-spacing-sm);
+  padding: var(--sem-spacing-sm) var(--sem-spacing-md);
+  gap: var(--sem-spacing-sm);
   text-decoration: none;
   transition: background-color 0.2s ease;
   margin-top: 4rem;
@@ -24,11 +24,9 @@
       position: absolute;
       z-index: 0;
       inset: 0;
-      background: repeating-linear-gradient(
-        to bottom,
-        currentColor 0 1px,
-        transparent 1px 3px
-      );
+      background: repeating-linear-gradient(to bottom,
+          currentColor 0 1px,
+          transparent 1px 3px);
       content: "";
       opacity: 0.12;
       pointer-events: none;
@@ -59,5 +57,5 @@
 }
 
 .c-banner__arrow {
-  margin-left: var(--md-sys-spacing-xs);
+  margin-left: var(--sem-spacing-xs);
 }

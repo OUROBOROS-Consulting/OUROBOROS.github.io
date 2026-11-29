@@ -80,12 +80,12 @@ h2 {
 }
 
 main {
-  background-color: var(--md-sys-color-surface);
+  background-color: var(--sem-color-surface);
   min-height: 100vh;
 }
 
 a:not(:where(.c-btn, .c-banner, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:link, :visited) {
-  color: var(--md-sys-color-primary);
+  color: var(--sem-color-primary);
 }
 
 a.skip-link:focus,
@@ -133,16 +133,14 @@ a:not(:where(.c-btn, .c-banner, .skip-link, .c-nav__link, .c-nav__dropdown-link,
 }
 
 .page-body--banded .page-section-label {
-  --md-sys-color-surface: var(--p-void-900);
-  --md-sys-color-on-surface: var(--p-color-white);
   box-sizing: border-box;
   width: auto;
   max-width: none;
   margin-inline: calc(50% - 50vw);
-  padding: var(--md-sys-spacing-lg);
-  border: var(--site-border-width-emphasis) solid var(--md-sys-color-primary);
-  color: var(--md-sys-color-on-surface);
-  background-color: var(--md-sys-color-surface);
+  padding: var(--sem-spacing-lg);
+  border: var(--site-border-width-emphasis) solid var(--sem-color-primary);
+  color: var(--sem-color-on-surface);
+  background-color: var(--sem-color-surface);
   background-image:
     linear-gradient(var(--site-marble-overlay-strong), var(--site-marble-overlay-strong)),
     url("../images/Marble.png");

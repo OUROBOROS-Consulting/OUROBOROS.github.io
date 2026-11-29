@@ -5,54 +5,54 @@
 .c-stack {
   display: flex;
   flex-direction: column;
-  // gap: var(--md-sys-spacing-md); /* Default gap */
+  // gap: var(--sem-spacing-md); /* Default gap */
 }
 
 .c-stack--sm {
-  gap: var(--md-sys-spacing-sm);
+  gap: var(--sem-spacing-sm);
 }
 
 .c-stack--lg {
-  gap: var(--md-sys-spacing-lg);
+  gap: var(--sem-spacing-lg);
 }
 
 .c-stack--xl {
-  gap: var(--md-sys-spacing-xl);
+  gap: var(--sem-spacing-xl);
 }
 
 /* Horizontal Spacing (The 'Group' Organism) */
 .c-group {
   display: flex;
   align-items: center;
-  gap: var(--md-sys-spacing-sm);
+  gap: var(--sem-spacing-sm);
 }
 
 .c-group--md {
-  gap: var(--md-sys-spacing-md);
+  gap: var(--sem-spacing-md);
 }
 
 .c-group--lg {
-  gap: var(--md-sys-spacing-lg);
+  gap: var(--sem-spacing-lg);
 }
 
 /* Section Rhythm (The 'Section' Organism) */
 .c-section {
-  padding: var(--md-sys-spacing-xl) 0;
-  border-bottom: 1px solid var(--md-sys-color-outline);
+  padding: var(--sem-spacing-xl) 0;
+  border-bottom: 1px solid var(--sem-color-outline);
 
   &:last-of-type {
     border-bottom: none;
   }
 
   &--compact {
-    padding: var(--md-sys-spacing-lg) 0;
+    padding: var(--sem-spacing-lg) 0;
   }
 }
 
 /* Grid Utilities */
 .c-grid {
   display: grid;
-  gap: var(--md-sys-spacing-lg);
+  gap: var(--sem-spacing-lg);
 }
 
 .c-grid--2,
@@ -67,5 +67,5 @@
   // max-width: 1200px;
   min-width: 0;
   margin: 0 auto;
-  padding: 0 var(--md-sys-spacing-lg);
+  padding: 0 var(--sem-spacing-lg);
 }

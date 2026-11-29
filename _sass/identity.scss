@@ -1,19 +1,22 @@
-
 // 1. Authority (Manufacturing Consent) — overrides .text-s for headers
 h1,
 h2,
 h3,
 .authority {
   font-family: var(--font-serif, serif) !important;
-  color: var(--md-sys-color-text-primary);
+  color: var(--sem-color-text-primary);
   line-height: 0.95;
   font-weight: 900;
 }
 
 // 2. Utility (Syne / Body & UI)
-p, li, div, span, .text-s {
+p,
+li,
+div,
+span,
+.text-s {
   font-family: var(--font-sans, sans-serif);
-  color: var(--md-sys-color-text-secondary);
+  color: var(--sem-color-text-secondary);
 }
 
 // 2b. Tags and chips (mono)
@@ -23,14 +26,19 @@ p, li, div, span, .text-s {
 }
 
 // 3. Forensic (Spectral / Analytical Detail)
-.forensic, em, i, blockquote {
+.forensic,
+em,
+i,
+blockquote {
   font-family: var(--font-serif, serif);
-  color: var(--md-sys-color-text-tertiary);
+  color: var(--sem-color-text-tertiary);
 }
 
 // 4. Technical (Kode Mono / Notation & Code)
-code, kbd, samp {
+code,
+kbd,
+samp {
   font-family: var(--font-mono, monospace);
-  font-size: var(--md-sys-typescale-body-small-size);
-  color: var(--md-sys-color-text-tertiary);
+  font-size: var(--sem-typescale-body-small-size);
+  color: var(--sem-color-text-tertiary);
 }

@@ -18,64 +18,64 @@
 :root[data-theme="dark"] {
   color-scheme: dark;
   /* Surface tint */
-  --md-sys-color-surface-tint: var(--md-sys-color-primary);
+  --sem-color-surface-tint: var(--sem-color-primary);
   /* Surface tint color */
-  --md-sys-color-surface-tint-color: var(--md-sys-color-primary);
+  --sem-color-surface-tint-color: var(--sem-color-primary);
   /* On error container */
-  --md-sys-color-on-error-container: var(--md-ref-palette-error80);
+  --sem-color-on-error-container: var(--md-ref-palette-error80);
   /* On error */
-  --md-sys-color-on-error: var(--md-ref-palette-error20);
+  --sem-color-on-error: var(--md-ref-palette-error20);
   /* Error container */
-  --md-sys-color-error-container: var(--md-ref-palette-error30);
+  --sem-color-error-container: var(--md-ref-palette-error30);
   /* On tertiary container */
-  --md-sys-color-on-tertiary-container: var(--p-forensic-100);
+  --sem-color-on-tertiary-container: var(--p-forensic-100);
   /* On tertiary */
-  --md-sys-color-on-tertiary: var(--p-void-900);
+  --sem-color-on-tertiary: var(--p-void-900);
   /* Tertiary container */
-  --md-sys-color-tertiary-container: var(--p-ember-amber-900);
+  --sem-color-tertiary-container: var(--p-ember-amber-900);
   /* Tertiary */
-  --md-sys-color-tertiary: var(--p-ember-amber-500);
+  --sem-color-tertiary: var(--p-ember-amber-500);
   /* Shadow */
-  --md-sys-color-shadow: var(--md-ref-palette-neutral0);
+  --sem-color-shadow: var(--md-ref-palette-neutral0);
   /* Error */
-  --md-sys-color-error: var(--md-ref-palette-error80);
+  --sem-color-error: var(--md-ref-palette-error80);
   /* Outline */
-  --md-sys-color-outline: var(--p-forensic-500);
+  --sem-color-outline: var(--p-forensic-500);
   /* On background */
-  --md-sys-color-on-background: var(--p-forensic-100);
+  --sem-color-on-background: var(--p-forensic-100);
   /* Background */
-  --md-sys-color-background: var(--p-void-900);
+  --sem-color-background: var(--p-void-900);
   /* Inverse on surface */
-  --md-sys-color-inverse-on-surface: var(--p-forensic-700);
+  --sem-color-inverse-on-surface: var(--p-forensic-700);
   /* Inverse surface */
-  --md-sys-color-inverse-surface: var(--p-forensic-100);
+  --sem-color-inverse-surface: var(--p-forensic-100);
   /* On surface variant */
-  --md-sys-color-on-surface-variant: var(--p-forensic-200);
+  --sem-color-on-surface-variant: var(--p-forensic-200);
   /* On surface */
-  --md-sys-color-on-surface: var(--p-forensic-100);
+  --sem-color-on-surface: var(--p-forensic-100);
   /* Surface Variant */
-  --md-sys-color-surface-variant: var(--p-forensic-700);
+  --sem-color-surface-variant: var(--p-forensic-700);
   /* Surface */
-  --md-sys-color-surface: var(--p-void-900);
+  --sem-color-surface: var(--p-void-900);
   /* On secondary container */
-  --md-sys-color-on-secondary-container: var(--p-void-900);
+  --sem-color-on-secondary-container: var(--p-void-900);
   /* On secondary */
-  --md-sys-color-on-secondary: var(--p-void-900);
+  --sem-color-on-secondary: var(--p-void-900);
   /* Secondary container */
-  --md-sys-color-secondary-container: var(--p-ember-gold-800);
+  --sem-color-secondary-container: var(--p-ember-gold-800);
   /* Secondary */
-  --md-sys-color-secondary: var(--p-ember-gold-500);
+  --sem-color-secondary: var(--p-ember-gold-500);
   /* Inverse primary */
-  --md-sys-color-inverse-primary: var(--p-ember-gold-900);
+  --sem-color-inverse-primary: var(--p-ember-gold-900);
   /* On primary container */
-  --md-sys-color-on-primary-container: var(--p-void-900);
+  --sem-color-on-primary-container: var(--p-void-900);
   /* On primary */
-  --md-sys-color-on-primary: var(--p-void-900);
+  --sem-color-on-primary: var(--p-void-900);
   /* Primary container */
-  --md-sys-color-primary-container: var(--p-ember-gold-800);
+  --sem-color-primary-container: var(--p-ember-gold-800);
   /* Primary */
-  --md-sys-color-primary: var(--p-ember-gold-600);
-  --md-sys-color-text-primary: var(--p-color-ink-dark);
-  --md-sys-color-text-secondary: var(--p-color-ink-palantir-dark);
-  --md-sys-color-text-tertiary: var(--p-ember-gold-300);
+  --sem-color-primary: var(--p-ember-gold-600);
+  --sem-color-text-primary: var(--p-color-ink-dark);
+  --sem-color-text-secondary: var(--p-color-ink-palantir-dark);
+  --sem-color-text-tertiary: var(--p-ember-gold-300);
 }

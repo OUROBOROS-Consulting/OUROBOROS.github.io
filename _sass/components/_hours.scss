@@ -5,12 +5,12 @@
 .c-hours--compact {
   display: flex;
   align-items: center;
-  gap: var(--md-sys-spacing-sm);
-  font-size: var(--md-sys-typescale-label-small-size);
+  gap: var(--sem-spacing-sm);
+  font-size: var(--sem-typescale-label-small-size);
 
   .c-hours__label {
     font-weight: var(--md-ref-typeface-weight-medium);
-    color: var(--md-sys-color-on-surface-variant);
+    color: var(--sem-color-on-surface-variant);
   }
 }
 
@@ -18,8 +18,8 @@
 .c-hours {
   display: flex;
   flex-direction: column;
-  gap: var(--md-sys-spacing-md);
-  padding: var(--md-sys-spacing-md);
+  gap: var(--sem-spacing-md);
+  padding: var(--sem-spacing-md);
   border-radius: var(--site-card-radius);
   background-color: var(--site-card-surface);
   color: var(--p-color-ink-palantir-light);
@@ -29,19 +29,19 @@
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: baseline;
-    gap: var(--md-sys-spacing-xs) var(--md-sys-spacing-md);
-    border-bottom: 1px solid var(--md-sys-color-outline);
-    padding-bottom: var(--md-sys-spacing-xs);
+    gap: var(--sem-spacing-xs) var(--sem-spacing-md);
+    border-bottom: 1px solid var(--sem-color-outline);
+    padding-bottom: var(--sem-spacing-xs);
   }
 
   &__label {
     font-weight: var(--md-ref-typeface-weight-bold);
-    font-size: var(--md-sys-typescale-title-small-size);
+    font-size: var(--sem-typescale-title-small-size);
   }
 
   &__timezone {
     font-family: var(--font-mono);
-    font-size: var(--md-sys-typescale-label-small-size);
+    font-size: var(--sem-typescale-label-small-size);
     font-variant-numeric: tabular-nums;
     opacity: 0.8;
   }
@@ -49,7 +49,7 @@
   &__list {
     display: flex;
     flex-direction: column;
-    gap: var(--md-sys-spacing-xs);
+    gap: var(--sem-spacing-xs);
   }
 
   &__row {
@@ -69,10 +69,10 @@
   }
 
   &__footer {
-    margin-top: var(--md-sys-spacing-sm);
-    padding-top: var(--md-sys-spacing-sm);
-    border-top: 1px solid var(--md-sys-color-outline);
+    margin-top: var(--sem-spacing-sm);
+    padding-top: var(--sem-spacing-sm);
+    border-top: 1px solid var(--sem-color-outline);
     font-style: italic;
-    font-size: var(--md-sys-typescale-body-small-size);
+    font-size: var(--sem-typescale-body-small-size);
   }
 }

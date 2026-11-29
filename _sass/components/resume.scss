@@ -1,30 +1,30 @@
 .skill-group {
-  margin-bottom: var(--md-sys-spacing-xl);
+  margin-bottom: var(--sem-spacing-xl);
 }
 
 .skill-group h3 {
   /* // Use the secondary token color and a slightly bolder style */
-  color: var(--md-sys-color-secondary);
+  color: var(--sem-color-secondary);
   font-size: var(--p-font-headline-medium);
   font-weight: 900;
-  margin-bottom: var(--md-sys-spacing-sm);
+  margin-bottom: var(--sem-spacing-sm);
 }
 
 .badges {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--md-sys-spacing-xs);
-  padding: var(--md-sys-spacing-xs) 0;
+  gap: var(--sem-spacing-xs);
+  padding: var(--sem-spacing-xs) 0;
 }
 
 .badge {
   /* // Base token color and shape for the badge container */
   display: flex;
   align-items: center;
-  background-color: var(--md-sys-color-primary);
-  color: var(--md-sys-color-on-primary);
-  padding: var(--md-sys-spacing-sm) var(--md-sys-spacing-md);
-  border-radius: var(--md-sys-shape-full);
+  background-color: var(--sem-color-primary);
+  color: var(--sem-color-on-primary);
+  padding: var(--sem-spacing-sm) var(--sem-spacing-md);
+  border-radius: var(--sem-shape-full);
   font-size: var(--p-font-body-medium);
   cursor: default;
   /* Indicate these are descriptive tags */
@@ -32,7 +32,7 @@
   /* Hover effect for a polished, interactive feel (Tech Vibe) */
   &:hover {
     opacity: 0.9;
-    box-shadow: 0 4px 12px rgba(var(--md-sys-color-primary), 0.3);
+    box-shadow: 0 4px 12px rgba(var(--sem-color-primary), 0.3);
     transition: all 0.2s ease-out;
   }
 }
@@ -40,8 +40,8 @@
 /* Icon Handling (Ensuring icons align correctly) */
 .badge i {
   /* // Forcing the icon color to be part of the badge's text color for consistency */
-  color: var(--md-sys-color-on-primary);
-  margin-right: var(--md-sys-spacing-xs);
+  color: var(--sem-color-on-primary);
+  margin-right: var(--sem-spacing-xs);
 }
 
 
@@ -51,22 +51,22 @@
 
 header {
   /* // Make the header feel more like a branding component */
-  padding-bottom: calc(var(--md-sys-spacing-lg));
-  border-bottom: 2px solid var(--md-sys-color-outline);
+  padding-bottom: calc(var(--sem-spacing-lg));
+  border-bottom: 2px solid var(--sem-color-outline);
 }
 
 h2 {
   font-size: var(--p-font-display-medium);
   font-weight: 900;
-  margin-top: calc(var(--md-sys-spacing-xl));
-  margin-bottom: var(--md-sys-spacing-sm);
+  margin-top: calc(var(--sem-spacing-xl));
+  margin-bottom: var(--sem-spacing-sm);
 
-  padding-bottom: var(--md-sys-spacing-xs);
-  border-bottom: 1px solid rgba(var(--md-sys-color-primary), 0.2);
+  padding-bottom: var(--sem-spacing-xs);
+  border-bottom: 1px solid rgba(var(--sem-color-primary), 0.2);
 }
 
 /* Experience section items could also benefit from this professional touch */
 section p {
-  margin-top: var(--md-sys-spacing-xs);
+  margin-top: var(--sem-spacing-xs);
   line-height: 1.6;
 }

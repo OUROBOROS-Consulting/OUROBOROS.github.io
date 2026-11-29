@@ -7,7 +7,7 @@
   display: flex;
   align-items: stretch;
   width: 100%;
-  transition: transform var(--md-sys-motion-duration-450) var(--site-motion-easing-standard);
+  transition: transform var(--sem-motion-duration-450) var(--site-motion-easing-standard);
   will-change: transform;
 }
 
@@ -38,13 +38,13 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: var(--md-sys-spacing-sm);
+  gap: var(--sem-spacing-sm);
 }
 
 .carousel-count {
-  color: var(--md-sys-color-on-surface-variant);
+  color: var(--sem-color-on-surface-variant);
   font-family: var(--font-mono, monospace);
-  font-size: var(--md-sys-typescale-label-small-size);
+  font-size: var(--sem-typescale-label-small-size);
   white-space: nowrap;
 }
 
@@ -53,14 +53,14 @@
 .carousel-dot {
   display: inline-grid;
   place-items: center;
-  border: var(--site-border-width) solid var(--md-sys-color-outline);
-  background-color: var(--md-sys-color-surface-variant);
-  color: var(--md-sys-color-on-surface);
+  border: var(--site-border-width) solid var(--sem-color-outline);
+  background-color: var(--sem-color-surface-variant);
+  color: var(--sem-color-on-surface);
   cursor: pointer;
 
   &:hover {
     border-color: var(--p-color-ink-palantir-light);
-    color: var(--md-sys-color-primary);
+    color: var(--sem-color-primary);
   }
 
   &:focus-visible {
@@ -84,18 +84,19 @@
 
 .carousel-dot.active {
   border-color: var(--p-color-ink-palantir-light);
-  background: var(--md-sys-color-primary);
+  background: var(--sem-color-primary);
 }
 
 .carousel-dots {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: var(--md-sys-spacing-sm);
-  margin: var(--md-sys-spacing-md);
+  gap: var(--sem-spacing-sm);
+  margin: var(--sem-spacing-md);
 }
 
 @media (max-width: 48rem) {
+
   .carousel--testimonials .carousel-slide > .c-card,
   .carousel--testimonials .carousel-slide > .card--framed {
     aspect-ratio: auto;

@@ -1,6 +1,6 @@
 .c-cta {
   box-sizing: border-box;
-  padding: var(--md-sys-spacing-xl) var(--md-sys-spacing-xl);
+  padding: var(--sem-spacing-xl) var(--sem-spacing-xl);
   color: var(--p-color-white);
   background-color: var(--p-color-ink-dark);
 }
@@ -12,7 +12,7 @@
   background-size: cover, cover;
   background-position: center, center;
   background-repeat: no-repeat;
-  border: var(--site-border-width-emphasis) solid var(--md-sys-color-primary);
+  border: var(--site-border-width-emphasis) solid var(--sem-color-primary);
 }
 
 #cta::before {
@@ -32,8 +32,8 @@
   display: grid;
   grid-template-columns: 1fr;
   align-items: center;
-  padding: var(--md-sys-spacing-xl) var(--md-sys-spacing-xl);
-  gap: var(--md-sys-spacing-xl);
+  padding: var(--sem-spacing-xl) var(--sem-spacing-xl);
+  gap: var(--sem-spacing-xl);
   width: min(100%, var(--site-footer-content-max-width));
   margin-inline: auto;
 }
@@ -50,12 +50,12 @@
   }
 
   > .rc-tag-chip {
-    margin: 0 0 var(--md-sys-spacing-xs);
+    margin: 0 0 var(--sem-spacing-xs);
     font-family: var(--font-mono);
   }
 
   > h2 {
-    margin: 0 0 var(--md-sys-spacing-sm);
+    margin: 0 0 var(--sem-spacing-sm);
     font-weight: 900;
   }
 }
@@ -63,7 +63,7 @@
 
 @media (max-width: 42rem) {
   .c-cta__inner {
-    padding: var(--md-sys-spacing-lg);
-    gap: var(--md-sys-spacing-lg);
+    padding: var(--sem-spacing-lg);
+    gap: var(--sem-spacing-lg);
   }
 }

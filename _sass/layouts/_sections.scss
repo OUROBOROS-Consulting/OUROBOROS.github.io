@@ -1,6 +1,6 @@
 .c-section--paper > .c-container > .c-stack:first-child {
-  margin-bottom: var(--md-sys-spacing-xl);
-  padding: var(--md-sys-spacing-xl) 0 0;
+  margin-bottom: var(--sem-spacing-xl);
+  padding: var(--sem-spacing-xl) 0 0;
 }
 
 .c-section--paper > .c-container > .c-stack:first-child::before {
@@ -30,11 +30,11 @@
 }
 
 #main .c-section--paper .c-card :is(.technical, .text-t, .c-card-action, .rc-tag, .rc-date, .rc-tag-chip, .c-card-title, .card-link) {
-  color: var(--md-sys-color-on-surface);
+  color: var(--sem-color-on-surface);
 }
 
 #main .c-section--paper .c-card .c-card--related .c-card-title {
-  color: var(--md-sys-color-on-surface);
+  color: var(--sem-color-on-surface);
 }
 
 .c-section--paper .values-card__surface {
@@ -119,19 +119,19 @@
 }
 
 .c-section--marble > .c-container > .c-stack:first-child {
-  --md-sys-color-surface: var(--p-color-ink-dark);
-  --md-sys-color-on-surface: var(--p-color-white);
-  --md-sys-color-on-surface-variant: var(--p-color-white);
-  --md-sys-color-text-primary: var(--p-color-white);
-  --md-sys-color-text-secondary: var(--p-color-white);
-  --md-sys-color-text-tertiary: var(--p-color-white);
+  --sem-color-surface: var(--p-color-ink-dark);
+  --sem-color-on-surface: var(--p-color-white);
+  --sem-color-on-surface-variant: var(--p-color-white);
+  --sem-color-text-primary: var(--p-color-white);
+  --sem-color-text-secondary: var(--p-color-white);
+  --sem-color-text-tertiary: var(--p-color-white);
   padding: 0;
   border-block: 0;
   background-image: none;
 }
 
 .c-section--marble .forensic {
-  color: var(--md-sys-color-on-surface-variant);
+  color: var(--sem-color-on-surface-variant);
 }
 
 
@@ -143,11 +143,11 @@
 
 
 .page-body > :is(.page-section, .collection-section) {
-  padding-block: var(--md-sys-spacing-xl) 0;
+  padding-block: var(--sem-spacing-xl) 0;
 }
 
 .page-body > :is(.page-section, .collection-section):last-of-type {
-  padding-bottom: var(--md-sys-spacing-xl);
+  padding-bottom: var(--sem-spacing-xl);
 }
 
 .page-body .page-section-label + .c-card,
@@ -158,8 +158,8 @@
   .grid,
   .testimonials-grid,
   .values-grid) {
-  // margin-top: var(--md-sys-spacing-sm);
-  // margin-bottom: var(--md-sys-spacing-sm);
+  // margin-top: var(--sem-spacing-sm);
+  // margin-bottom: var(--sem-spacing-sm);
 }
 
 /* Make sections layout use article styling */
@@ -169,7 +169,7 @@
 }
 
 .c-article__body section.section {
-  padding: var(--md-sys-spacing-xl) 0;
+  padding: var(--sem-spacing-xl) 0;
 }
 
 .c-article__body section.section:first-of-type {
@@ -177,25 +177,25 @@
 }
 
 .c-article__body .section-label + .section-content {
-  padding-inline-start: var(--md-sys-spacing-xl);
+  padding-inline-start: var(--sem-spacing-xl);
 }
 
 .c-article__body .about-section .section-label + .section-content {
-  padding-inline-start: var(--md-sys-spacing-xl);
+  padding-inline-start: var(--sem-spacing-xl);
 }
 
 .c-article__body .pull-quote-section {
-  padding: var(--md-sys-spacing-xl) 0;
+  padding: var(--sem-spacing-xl) 0;
 }
 
 .c-article__body .links-section {
-  padding: var(--md-sys-spacing-xl) 0;
+  padding: var(--sem-spacing-xl) 0;
 }
 
 /* Keep label left-aligned, content full-width */
 .section-label {
   padding: 0;
-  margin: 0 0 var(--md-sys-spacing-sm) 0;
+  margin: 0 0 var(--sem-spacing-sm) 0;
 }
 
 .section-content {

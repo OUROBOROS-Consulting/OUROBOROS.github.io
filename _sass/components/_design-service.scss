@@ -7,7 +7,7 @@
   overflow: hidden;
   white-space: nowrap;
   letter-spacing: 0.05em;
-  border-right: 2px solid var(--md-sys-color-primary);
+  border-right: 2px solid var(--sem-color-primary);
   padding-right: 0.25em;
   margin-bottom: 0;
 }
@@ -19,30 +19,38 @@
   top: 0;
   white-space: nowrap;
   animation: typewriter 3s steps(0.15em, jump-start) forwards,
-             blink-caret 0.75s step-end infinite;
-  color: var(--md-sys-color-primary);
-  font-weight: var(--md-sys-typescale-body-large-weight);
+    blink-caret 0.75s step-end infinite;
+  color: var(--sem-color-primary);
+  font-weight: var(--sem-typescale-body-large-weight);
 }
 
 @keyframes typewriter {
   from {
     width: 0;
   }
+
   to {
     width: 100%;
   }
 }
 
 @keyframes blink-caret {
-  from, to { border-color: transparent; }
-  50% { border-color: var(--md-sys-color-primary); }
+
+  from,
+  to {
+    border-color: transparent;
+  }
+
+  50% {
+    border-color: var(--sem-color-primary);
+  }
 }
 
 /* Desktop: full typewriter effect */
 @media (min-width: 48rem) {
   .design-service-hero .c-hero__content-body > p {
     overflow: hidden;
-    border-right: 2px solid var(--md-sys-color-primary);
+    border-right: 2px solid var(--sem-color-primary);
   }
 }
 
@@ -64,6 +72,7 @@
     opacity: 0;
     transform: translateY(var(--p-motion-entrance-offset));
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -75,7 +84,7 @@
   .design-service-hero .c-page-hero__content > p::before {
     animation: none;
   }
-  
+
   .design-service-hero .c-hero__content-body > p {
     border-right: none;
     animation: fade-in 0.3s ease-out;

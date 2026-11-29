@@ -1,12 +1,10 @@
----
----
-.design-portfolio__section-copy {
+--- --- .design-portfolio__section-copy {
   max-width: 58ch;
 }
 
 .design-portfolio__grid,
 .design-portfolio__approach {
-  margin-top: var(--md-sys-spacing-xl);
+  margin-top: var(--sem-spacing-xl);
 }
 
 .design-portfolio__sample {
@@ -20,16 +18,16 @@
   aspect-ratio: 4 / 3;
   align-content: center;
   justify-items: center;
-  gap: var(--md-sys-spacing-sm);
-  border: var(--site-border-width) dashed var(--md-sys-color-outline);
-  background-color: var(--md-sys-color-surface-variant);
+  gap: var(--sem-spacing-sm);
+  border: var(--site-border-width) dashed var(--sem-color-outline);
+  background-color: var(--sem-color-surface-variant);
   text-align: center;
 }
 
 .design-portfolio__caption {
-  padding-top: var(--md-sys-spacing-md);
-  color: var(--md-sys-color-on-surface);
-  font-family: var(--md-sys-typescale-label-large-font);
+  padding-top: var(--sem-spacing-md);
+  color: var(--sem-color-on-surface);
+  font-family: var(--sem-typescale-label-large-font);
 }
 
 .design-portfolio__approach .c-card {

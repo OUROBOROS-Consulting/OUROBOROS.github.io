@@ -1,6 +1,6 @@
 .c-article__body :is(p, li, dd, blockquote),
 .post-body :is(p, li, dd, blockquote),
-.page-body> :is(p, ul, ol, blockquote) {
+.page-body > :is(p, ul, ol, blockquote) {
   font-size: 1.333rem;
   line-height: 1.6;
 }
@@ -11,13 +11,13 @@
   border-block: 1px solid var(--p-forensic-400);
 }
 
-.c-article__body .faq-item+.faq-item,
-.post-body .faq-item+.faq-item {
+.c-article__body .faq-item + .faq-item,
+.post-body .faq-item + .faq-item {
   border-top: 1px solid var(--p-forensic-400);
 }
 
-.c-article__body .faq-item>summary,
-.post-body .faq-item>summary {
+.c-article__body .faq-item > summary,
+.post-body .faq-item > summary {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
@@ -27,28 +27,28 @@
   cursor: pointer;
 }
 
-.c-article__body .faq-item>summary::-webkit-details-marker,
-.post-body .faq-item>summary::-webkit-details-marker {
+.c-article__body .faq-item > summary::-webkit-details-marker,
+.post-body .faq-item > summary::-webkit-details-marker {
   display: none;
 }
 
 .c-article__body .faq-toggle-icon,
 .post-body .faq-toggle-icon {
   flex: 0 0 auto;
-  color: var(--md-sys-color-primary);
+  color: var(--sem-color-primary);
   font-size: 1.25rem;
   line-height: 1;
 }
 
-.c-article__body .faq-item>summary h3,
-.post-body .faq-item>summary h3 {
+.c-article__body .faq-item > summary h3,
+.post-body .faq-item > summary h3 {
   margin: 0;
-  font-size: var(--md-sys-typescale-headline-small-size);
+  font-size: var(--sem-typescale-headline-small-size);
   font-weight: 900;
 }
 
-.c-article__body .faq-item>summary:focus-visible,
-.post-body .faq-item>summary:focus-visible,
+.c-article__body .faq-item > summary:focus-visible,
+.post-body .faq-item > summary:focus-visible,
 .c-article__body .faq-expand-all:focus-visible,
 .post-body .faq-expand-all:focus-visible {
   outline: var(--site-focus-ring-width-thin) solid var(--site-focus-ring-color);
@@ -60,20 +60,20 @@
   padding: 0 2.5rem 1rem 2.5rem;
 }
 
-.c-article__body .faq-answer> :first-child,
-.post-body .faq-answer> :first-child {
+.c-article__body .faq-answer > :first-child,
+.post-body .faq-answer > :first-child {
   margin-top: 0;
 }
 
 .c-article__body .faq-expand-all,
 .post-body .faq-expand-all {
   min-height: var(--site-button-min-height);
-  padding: var(--md-sys-spacing-sm) var(--md-sys-spacing-lg);
+  padding: var(--sem-spacing-sm) var(--sem-spacing-lg);
   border-radius: var(--p-radius-0);
   font-family: var(--font-mono);
   font-weight: var(--md-ref-typeface-weight-medium);
-  font-size: var(--md-sys-typescale-label-large-size);
-  line-height: var(--md-sys-typescale-label-large-line-height);
+  font-size: var(--sem-typescale-label-large-size);
+  line-height: var(--sem-typescale-label-large-line-height);
   text-decoration: none;
   cursor: pointer;
   transition: background-color var(--site-motion-interaction-duration) var(--site-motion-easing-standard);

@@ -14,7 +14,7 @@
   align-content: center;
   align-items: center;
   column-gap: clamp(2rem, 5vw, 5rem);
-  row-gap: var(--md-sys-spacing-xl);
+  row-gap: var(--sem-spacing-xl);
   width: min(100%, 123rem);
   min-height: 100vh;
   margin-inline: auto;
@@ -28,7 +28,7 @@
   grid-area: content;
   display: flex;
   flex-direction: column;
-  gap: var(--md-sys-spacing-md);
+  gap: var(--sem-spacing-md);
   max-width: 65ch;
 }
 
@@ -36,14 +36,14 @@
 .c-hero__content-body {
   display: flex;
   flex-direction: column;
-  gap: var(--md-sys-spacing-md);
+  gap: var(--sem-spacing-md);
 }
 
 .c-hero__subtitle {
   margin: 0;
   font-size: clamp(1.1rem, 2.7vw, 1.5rem);
   font-weight: 600;
-  color: var(--md-sys-color-primary);
+  color: var(--sem-color-primary);
 }
 
 .c-hero__title {
@@ -58,13 +58,13 @@
 .c-hero__copy {
   font-size: clamp(1.05rem, 2.1vw, 1.15rem);
   line-height: 1.65;
-  color: var(--md-sys-color-text-secondary);
+  color: var(--sem-color-text-secondary);
   font-weight: 400;
 }
 
 .c-hero__buttons {
   display: flex;
-  gap: var(--md-sys-spacing-md);
+  gap: var(--sem-spacing-md);
   flex-wrap: wrap;
 }
 
@@ -85,7 +85,7 @@
 
 /* Back button for page hero */
 .c-hero__back {
-  margin-bottom: var(--md-sys-spacing-sm);
+  margin-bottom: var(--sem-spacing-sm);
 }
 
 /* Identity/Eyebrow for inner pages */
@@ -96,7 +96,7 @@
 /* Icon fallback for inner pages */
 .c-hero__icon {
   font-size: clamp(6rem, 15vw, 10rem);
-  color: var(--md-sys-color-on-surface);
+  color: var(--sem-color-on-surface);
   display: block;
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -121,9 +121,9 @@
   /* Unified across page types */
   align-items: center;
   gap: clamp(3rem, 6vw, 6rem);
-  background-color: var(--md-sys-color-surface);
+  background-color: var(--sem-color-surface);
   border: 0;
-  border-bottom: var(--site-border-width) solid color-mix(in srgb, var(--md-sys-color-primary) 35%, transparent);
+  border-bottom: var(--site-border-width) solid color-mix(in srgb, var(--sem-color-primary) 35%, transparent);
   background-image: url("../images/Abstract.jpg");
   background-size: cover;
   background-position: center;
@@ -156,12 +156,12 @@
   letter-spacing: -0.015em;
   font-weight: 900;
   text-align: right;
-  color: var(--md-sys-color-on-surface);
+  color: var(--sem-color-on-surface);
 }
 
 .c-hero--page .c-hero__identity p {
   line-height: 1.6;
-  color: var(--md-sys-color-on-surface);
+  color: var(--sem-color-on-surface);
 }
 
 // Art area fallback (phosphor icons)
@@ -192,7 +192,7 @@
     grid-template-columns: 1fr;
     grid-template-areas: "image" "content";
     column-gap: 0;
-    row-gap: var(--md-sys-spacing-md);
+    row-gap: var(--sem-spacing-md);
     min-height: auto;
     padding: 3.5rem 1.25rem 6rem;
   }
@@ -218,7 +218,7 @@
   }
 
   .c-hero__copy {
-    font-size: var(--md-sys-typescale-body-medium-size);
+    font-size: var(--sem-typescale-body-medium-size);
     text-align: center;
   }
 
