@@ -7,20 +7,40 @@
       <div class="c-nav__mobile-header-row">
         <!-- Left: Action buttons -->
         <nav class="c-nav__mobile-actions-left">
-          <form id="nav-search-wrap" class="c-nav__search-wrap" action="{{ '/search/' | relative_url }}" method="get" role="search">
-            <input id="nav-search-input" class="c-nav__search-input" type="search" name="q" aria-label="Search site" placeholder="Search…" autocomplete="off" tabindex="-1">
+          <form id="nav-search-wrap" class="c-nav__search-wrap" action="{{ '/search/' | relative_url }}" method="get"
+            role="search">
+            <input id="nav-search-input" class="c-nav__search-input" type="search" name="q" aria-label="Search site"
+              placeholder="Search…" autocomplete="off" tabindex="-1">
+
+            <!-- Search Submit -->
             <button type="submit" class="c-nav__search-submit" aria-label="Submit search" tabindex="-1">
               <i class="ph-fill ph-arrow-right" aria-hidden="true"></i>
             </button>
-            <button type="button" class="c-nav__search-toggle" aria-label="Open search" aria-expanded="false" aria-controls="nav-search-input">
+
+            <!-- Search Toggle -->
+            <button type="button" class="c-nav__search-toggle" aria-label="Open search" aria-expanded="false"
+              aria-controls="nav-search-input">
               <i class="ph-fill ph-magnifying-glass" aria-hidden="true"></i>
             </button>
           </form>
+
+          <!-- Contact -->
           <a href="{{ '/intake' | relative_url }}" class="c-nav__action-item" aria-label="Contact" title="Contact">
             <i class="ph-fill ph-envelope" aria-hidden="true"></i>
           </a>
-          <button type="button" id="theme-toggle" class="c-nav__action-item c-nav__theme-btn" title="Toggle theme" aria-label="Toggle theme">
+
+          <!-- Theme Toggle -->
+          <button type="button" id="theme-toggle" class="c-nav__action-item c-nav__theme-btn" title="Toggle theme"
+            aria-label="Toggle theme">
             <i class="ph-fill ph-moon" aria-hidden="true"></i>
+          </button>
+
+          <!-- Download AI Hazards Assessment -->
+          <button type="button" class="c-nav__action-item" title="Download AI Hazards Assessment"
+            aria-label="Download AI Hazards Assessment">
+            <a href="{{ 'https://stamenos.gumroad.com/l/ai-hazards?wanted=true' }}">
+              <i class="ph-fill ph-download" aria-hidden="true"></i>
+            </a>
           </button>
         </nav>
 
@@ -30,7 +50,8 @@
         </a>
 
         <!-- Right: Hamburger -->
-        <button type="button" class="c-nav__mobile-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="c-nav__mobile-links">
+        <button type="button" class="c-nav__mobile-hamburger" aria-label="Open navigation menu" aria-expanded="false"
+          aria-controls="c-nav__mobile-links">
           <i class="ph-fill ph-list" aria-hidden="true"></i>
         </button>
       </div>
@@ -51,23 +72,23 @@
         <div class="c-nav__mobile-dropdown{% if item_is_active %} is-active{% endif %}">
           {% if item.children %}
           <div class="c-nav__mobile-dropdown-row" role="button" tabindex="0" aria-expanded="false">
-            <a href="{{ item.url | relative_url }}" class="c-nav__link" {% if page.url==item.url
-              %}aria-current="page" {% elsif item_is_active %}aria-current="location" {% endif %}>
+            <a href="{{ item.url | relative_url }}" class="c-nav__link" {% if page.url==item.url %}aria-current="page"
+              {% elsif item_is_active %}aria-current="location" {% endif %}>
               {{ item.title }}
             </a>
             <i class="ph ph-caret-down" aria-hidden="true"></i>
           </div>
           <div class="c-nav__mobile-dropdown-menu">
             {% for child in item.children %}
-            <a href="{{ child.url | relative_url }}" class="c-nav__mobile-dropdown-link" {% if
-              page.url==child.url %}aria-current="page" {% endif %}>
+            <a href="{{ child.url | relative_url }}" class="c-nav__mobile-dropdown-link" {% if page.url==child.url
+              %}aria-current="page" {% endif %}>
               {{ child.title }}
             </a>
             {% endfor %}
           </div>
           {% else %}
-          <a href="{{ item.url | relative_url }}" class="c-nav__mobile-link" {% if
-            page.url==item.url %}aria-current="page" {% endif %}>
+          <a href="{{ item.url | relative_url }}" class="c-nav__mobile-link" {% if page.url==item.url
+            %}aria-current="page" {% endif %}>
             {{ item.title }}
           </a>
           {% endif %}
@@ -76,39 +97,47 @@
       </div>
     </div>
 
-        <!-- Actions: Search, Contact, News, Theme -->
-        <div class="c-nav__actions-container">
-          <div class="c-nav__actions">
-            <form id="nav-search-wrap" class="c-nav__search-wrap" action="{{ '/search/' | relative_url }}" method="get"
-              role="search">
-              <input id="nav-search-input" class="c-nav__search-input" type="search" name="q" aria-label="Search site"
-                placeholder="Search…" autocomplete="off" tabindex="-1">
-              <button type="submit" class="c-nav__search-submit" aria-label="Submit search" tabindex="-1">
-                <i class="ph-fill ph-arrow-right" aria-hidden="true"></i>
-              </button>
-
-              <button type="button" class="c-nav__search-toggle" aria-label="Open search" aria-expanded="false"
-                aria-controls="nav-search-input">
-                <i class="ph-fill ph-magnifying-glass" aria-hidden="true"></i>
-              </button>
-            </form>
-
-            <a href="{{ '/intake' | relative_url }}" class="c-nav__action-item" aria-label="Contact" title="Contact">
-              <i class="ph ph-fill ph-envelope" aria-hidden="true"></i>
-            </a>
-
-            <button type="button" id="theme-toggle" class="c-nav__action-item c-nav__theme-btn" title="Toggle theme"
-              aria-label="Toggle theme">
-              <i class="ph ph-fill ph-moon" aria-hidden="true"></i>
-            </button>
-          </div>
-
-          <!-- Mobile menu toggle -->
-          <button type="button" class="c-nav__hamburger" aria-label="Open navigation menu" aria-expanded="false"
-            aria-controls="c-nav__mobile-links">
-            <i class="ph-fill ph-list" aria-hidden="true"></i>
+    <!-- Actions: Search, Contact, News, Theme -->
+    <div class="c-nav__actions-container">
+      <div class="c-nav__actions">
+        <form id="nav-search-wrap" class="c-nav__search-wrap" action="{{ '/search/' | relative_url }}" method="get"
+          role="search">
+          <input id="nav-search-input" class="c-nav__search-input" type="search" name="q" aria-label="Search site"
+            placeholder="Search…" autocomplete="off" tabindex="-1">
+          <button type="submit" class="c-nav__search-submit" aria-label="Submit search" tabindex="-1">
+            <i class="ph-fill ph-arrow-right" aria-hidden="true"></i>
           </button>
-        </div>
+
+          <button type="button" class="c-nav__search-toggle" aria-label="Open search" aria-expanded="false"
+            aria-controls="nav-search-input">
+            <i class="ph-fill ph-magnifying-glass" aria-hidden="true"></i>
+          </button>
+        </form>
+
+        <a href="{{ '/intake' | relative_url }}" class="c-nav__action-item" aria-label="Contact" title="Contact">
+          <i class="ph ph-fill ph-envelope" aria-hidden="true"></i>
+        </a>
+
+        <button type="button" id="theme-toggle" class="c-nav__action-item c-nav__theme-btn" title="Toggle theme"
+          aria-label="Toggle theme">
+          <i class="ph ph-fill ph-moon" aria-hidden="true"></i>
+        </button>
+
+        <!-- Download AI Hazards Assessment -->
+        <button type="button" class="c-nav__action-item" title="Download AI Hazards Assessment"
+          aria-label="Download AI Hazards Assessment">
+          <a href="{{ 'https://stamenos.gumroad.com/l/ai-hazards?wanted=true' }}">
+            <i class="ph-fill ph-download" aria-hidden="true"></i>
+          </a>
+        </button>
+      </div>
+
+      <!-- Mobile menu toggle -->
+      <button type="button" class="c-nav__hamburger" aria-label="Open navigation menu" aria-expanded="false"
+        aria-controls="c-nav__mobile-links">
+        <i class="ph-fill ph-list" aria-hidden="true"></i>
+      </button>
+    </div>
     <div class="c-nav__main-nav">
       <!-- Left links (first 2) -->
       <div class="c-nav__links c-nav__links--left">
@@ -127,24 +156,23 @@
           <div class="c-nav__dropdown{% if item_is_active %} is-active{% endif %}">
             {% if item.children %}
             <div class="c-nav__dropdown-row">
-              <a href="{{ item.url | relative_url }}" class="c-nav__link" {% if page.url==item.url
-                %}aria-current="page" {% elsif item_is_active %}aria-current="location" {% endif %}>
+              <a href="{{ item.url | relative_url }}" class="c-nav__link" {% if page.url==item.url %}aria-current="page"
+                {% elsif item_is_active %}aria-current="location" {% endif %}>
                 {{ item.title }}
               </a>
             </div>
             <div class="c-nav__dropdown-menu" id="nav-dropdown-menu-{{ forloop.index }}">
               {% for child in item.children %}
               <a href="{{ child.url | relative_url }}"
-                class="c-nav__dropdown-link{% if item_is_active %} is-active{% endif %}" {% if
-                page.url==child.url %}aria-current="page" {% elsif item_is_active
-                %}aria-current="location" {% endif %}>
+                class="c-nav__dropdown-link{% if item_is_active %} is-active{% endif %}" {% if page.url==child.url
+                %}aria-current="page" {% elsif item_is_active %}aria-current="location" {% endif %}>
                 {{ child.title }}
               </a>
               {% endfor %}
             </div>
             {% else %}
-            <a href="{{ item.url | relative_url }}" class="c-nav__link" {% if page.url==item.url
-              %}aria-current="page" {% elsif item_is_active %}aria-current="location" {% endif %}>
+            <a href="{{ item.url | relative_url }}" class="c-nav__link" {% if page.url==item.url %}aria-current="page"
+              {% elsif item_is_active %}aria-current="location" {% endif %}>
               {{ item.title }}
             </a>
             {% endif %}
@@ -155,8 +183,7 @@
 
       <!-- Logo in center -->
       <a class="c-nav__logo" href="{{ '/' | relative_url }}">
-        <img src="{{ '/assets/images/logo.svg' | relative_url }}" alt="ouroborOS"
-          class="c-nav__logo-mark">
+        <img src="{{ '/assets/images/logo.svg' | relative_url }}" alt="ouroborOS" class="c-nav__logo-mark">
       </a>
 
       <!-- Right links (last 2) -->
@@ -178,24 +205,23 @@
         <div class="c-nav__dropdown{% if item_is_active %} is-active{% endif %}">
           {% if item.children %}
           <div class="c-nav__dropdown-row">
-            <a href="{{ item.url | relative_url }}" class="c-nav__link" {% if page.url==item.url
-              %}aria-current="page" {% elsif item_is_active %}aria-current="location" {% endif %}>
+            <a href="{{ item.url | relative_url }}" class="c-nav__link" {% if page.url==item.url %}aria-current="page"
+              {% elsif item_is_active %}aria-current="location" {% endif %}>
               {{ item.title }}
             </a>
           </div>
           <div class="c-nav__dropdown-menu" id="nav-dropdown-menu-{{ forloop.index }}">
             {% for child in item.children %}
             <a href="{{ child.url | relative_url }}"
-              class="c-nav__dropdown-link{% if item_is_active %} is-active{% endif %}" {% if
-              page.url==child.url %}aria-current="page" {% elsif item_is_active
-              %}aria-current="location" {% endif %}>
+              class="c-nav__dropdown-link{% if item_is_active %} is-active{% endif %}" {% if page.url==child.url
+              %}aria-current="page" {% elsif item_is_active %}aria-current="location" {% endif %}>
               {{ child.title }}
             </a>
             {% endfor %}
           </div>
           {% else %}
-          <a href="{{ item.url | relative_url }}" class="c-nav__link" {% if page.url==item.url
-            %}aria-current="page" {% elsif item_is_active %}aria-current="location" {% endif %}>
+          <a href="{{ item.url | relative_url }}" class="c-nav__link" {% if page.url==item.url %}aria-current="page" {%
+            elsif item_is_active %}aria-current="location" {% endif %}>
             {{ item.title }}
           </a>
           {% endif %}
