@@ -2,37 +2,47 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-11-29
+generated: 2026-11-30
 sections:
   - id: ai
     title: "Artificial intelligence"
     blurb: "What the systems can actually do, who is deploying them, and what that costs the people on the receiving end."
     items:
-      - title: "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe"
-        url: "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+      - title: "UK's Burnham confirms AI enabled hack on government - video"
+        url: "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video"
         source: "The Guardian"
-        date: 2026-11-28
-        summary: "Exclusive: AI may have cracked decades-old maths problems that underpin encryption at banks and government agencies AI companies are sitting on “bombshell” revelations that could disrupt a cornerstone of security for..."
-      - title: "‘It’s not helping’: calls for guardrails and regulations as AI use rises at US retailers"
-        url: "https://www.theguardian.com/us-news/2026/nov/27/ai-retailer-consumer-guardrails"
+        date: 2026-11-30
+        summary: "The UK's prime minister Andy Burnham confirmed on Monday that a hack on the Department for Work and Pensions’ IT systems was enabled by AI. Burnham said it was time to draw a 'line in the sand' to ensure humans stay in..."
+      - title: "Burnham calls for global action on AI to avoid ‘significant harm’"
+        url: "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm"
         source: "The Guardian"
-        date: 2026-11-27
-        summary: "Labor leaders and advocates urge protections for workers and consumers as AI use becomes more commonplace As millions of Americans begin holiday shopping this Black Friday, consumers and workers alike are already seeing..."
-      - title: "Natural England objected to a datacentre. Weeks later ministers threatened to abolish the agency"
-        url: "https://www.theguardian.com/environment/2026/nov/27/natural-england-objected-datacentre-ministers-abolish-bristol"
+        date: 2026-11-30
+        summary: "PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checks AI is reaching a tipping point where it could soon create “significant harm”, the prime minister has..."
+      - title: "Anthropic to announce it has cracked advanced data protection encryption"
+        url: "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
         source: "The Guardian"
-        date: 2026-11-27
-        summary: "Body urged Bristol city council to reject plan because of risk to nearby protected wildlife and habitats Natural England objected to the building of a large AI datacentre near Bristol weeks before the government..."
-      - title: "Can Elon Musk really put AI datacentres in space? - The Latest"
-        url: "https://www.theguardian.com/news/video/2026/nov/26/can-elon-musk-really-put-ai-datacentres-in-space-the-latest"
+        date: 2026-11-30
+        summary: "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic’s encryption breakthrough and how will it affect data security? Anthropic will announce it has discovered a way..."
+      - title: "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
+        url: "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+        source: "Ars Technica"
+        date: 2026-11-30
+        summary: "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
+      - title: "DWP hack was enabled by AI, Andy Burnham tells MPs"
+        url: "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
         source: "The Guardian"
-        date: 2026-11-26
-        summary: "The Trump administration has approved Elon Musk’s plan to create datacentres in space. US federal regulators have authorised the launch of one million Starmind orbital satellites, which are built by Musk’s SpaceX, to..."
-      - title: "I’m an AI leader at a tech giant. Our industry has stopped taking safety seriously | Anonymous"
-        url: "https://www.theguardian.com/commentisfree/2026/nov/26/ai-leader-tech-giant-trust-safeguarding-privacy-profit"
+        date: 2026-11-30
+        summary: "PM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud A hack that has crippled parts of the Department for Work and Pensions’ IT systems was enabled by AI, the..."
+      - title: "Burnham must change AI strategy to protect British people and jobs, says Kendall"
+        url: "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall"
         source: "The Guardian"
-        date: 2026-11-26
-        summary: "We’re developing the most powerful tech in history – but trust, safeguarding and privacy are being sidelined in favour of huge profit I’m a senior AI leader at one of the world’s biggest tech companies, and the products..."
+        date: 2026-11-30
+        summary: "Exclusive: Labour ex-technology secretary says government needs to invest more in UK start-ups and have AI minister in every department Andy Burnham’s government “risks falling behind” on AI with major consequences for..."
+      - title: "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes"
+        url: "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"
+        source: "The Guardian"
+        date: 2026-11-30
+        summary: "Actors sign open letter seeking ‘personality rights’ to protect an individual’s voice and likeness Cate Blanchett, Kate Winslet and Ian McKellen are among actors urging the government to bring in “personality rights” to..."
       - title: "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced."
         url: "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
         source: "Ars Technica"
@@ -48,11 +58,6 @@ sections:
         source: "Ars Technica"
         date: 2026-11-18
         summary: "Erratic Muse outputs sharing random bank, bitcoin balances aren’t real, Meta says."
-      - title: "Building trustworthy AI by fencing it in, not predicting it"
-        url: "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/"
-        source: "MIT Technology Review"
-        date: 2026-11-16
-        summary: "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send messages; the other..."
   - id: coercive-control
     title: "Coercive control and technology-facilitated abuse"
     blurb: "Surveillance inside relationships, stalkerware, and the safety practice built around both."
@@ -121,6 +126,11 @@ sections:
     title: "Institutional accountability"
     blurb: "Reporting on what institutions do to the people who depend on them, and on the records that prove it."
     items:
+      - title: "‘Electrophoresis porn’: Images from erectile dysfunction study appear in 23 unrelated papers"
+        url: "https://retractionwatch.com/2026/11/30/electrophoresis-porn-images-from-erectile-dysfunction-study-appear-in-23-unrelated-papers/"
+        source: "Retraction Watch"
+        date: 2026-11-30
+        summary: "The Journal of Cellular Biochemistry has retracted a 2019 study on erectile dysfunction in diabetic rats for using images that appear in “many different articles by different author groups.” And 19 of those 23 different..."
       - title: "‘Shameless cheating’: Near-identical version of handwriting essay published years later"
         url: "https://retractionwatch.com/2026/11/27/shameless-cheating-near-identical-version-of-handwriting-essay-published-years-later/"
         source: "Retraction Watch"
@@ -156,30 +166,15 @@ sections:
         source: "ProPublica"
         date: 2026-11-20
         summary: "The post A Texas Police Department Got $100K After a Single Immigration Arrest. It Stands to Earn Much More. appeared first on ProPublica ."
-      - title: "Publisher retracts editorial by education journal’s editors for fake references"
-        url: "https://retractionwatch.com/2026/11/19/journal-further-higher-education-taylor-francis-retraction-editors-fake-references/"
-        source: "Retraction Watch"
-        date: 2026-11-19
-        summary: "Taylor & Francis has retracted an article in one of its journals after its editors were unable to explain how multiple fake references and citation errors ended up in an editorial. In May, the Journal of Further and..."
   - id: privacy
     title: "Privacy and surveillance"
     blurb: "Data brokers, monitoring, and the law that does or does not restrain them."
     items:
-      - title: "NetChoice Destined to Lose New Lawsuits Against Vermont Age-Appropriate Design Code, New York SAFE for Kids"
-        url: "https://epic.org/netchoice-destined-to-lose-new-lawsuits-against-vermont-age-appropriate-design-code-new-york-safe-for-kids/"
-        source: "EPIC"
-        date: 2026-11-25
-        summary: "The new suits recycle many of NetChoice’s tired old litigation tactics and depend on a slew of arguments the Supreme Court and other federal courts have repeatedly rejected."
-      - title: "EPIC Sues ODNI for FISC Opinion Describing “Major Compliance Problems” With Section 702"
-        url: "https://epic.org/epic-sues-odni-for-fisc-opinion-describing-major-compliance-problems-with-section-702/"
-        source: "EPIC"
-        date: 2026-11-25
-        summary: "The FISC order is the only legal document keeping the surveillance program alive, and the administration and certain members of Congress feel a new pressure to reauthorize this intrusive surveillance authority as the..."
-      - title: "EPIC Calls on State Department to Abandon Plans to Repurpose Passport Data for Voter Verification"
-        url: "https://epic.org/epic-calls-on-state-department-to-abandon-plans-to-repurpose-passport-data-for-voter-verification/"
-        source: "EPIC"
-        date: 2026-11-25
-        summary: "On Monday, EPIC submitted comments to the U.S. State Department to oppose the proposed sharing of data held in the Passport Services Records to various government agencies and some unspecified non-profit organizations..."
+      - title: "So You’ve Heard About Flock. Now What? 🤔"
+        url: "https://www.eff.org/deeplinks/2026/11/so-youve-heard-about-flock-now-what"
+        source: "EFF Deeplinks"
+        date: 2026-11-30
+        summary: "Automated license plate readers (ALPRs) are quietly turning public roads into surveillance checkpoints. Every passing car gets photographed, logged, and stored in order to build a record of where the driving public goes..."
       - title: "EFF to Congress: Mass Surveillance Is Too Important to Shove into Must-Pass Bill"
         url: "https://www.eff.org/deeplinks/2026/11/eff-congress-mass-surveillance-too-important-shove-must-pass-bill"
         source: "EFF Deeplinks"
@@ -200,6 +195,16 @@ sections:
         source: "EPIC"
         date: 2026-11-19
         summary: "The redacted report explores SS7 vulnerabilities, a telecommunication protocol known to have significant security weaknesses."
+      - title: "CISA Report Obtained by EPIC Confirms Critical Vulnerabilities in U.S. Telecommunication Networks"
+        url: "https://epic.org/cisa-report-obtained-by-epic-confirms-critical-vulnerabilities-in-u-s-telecommunication-networks/"
+        source: "EPIC"
+        date: 2026-11-19
+        summary: "Today, EPIC released a report obtained through a Freedom of Information Act (FOIA) lawsuit that the Cybersecurity and Infrastructure Security Agency (CISA) tried to keep from the American public."
+      - title: "DAME Magazine: How Data Brokers Are Putting Stalking Victims in Danger"
+        url: "https://epic.org/dame-magazine-how-data-brokers-are-putting-stalking-victims-in-danger/"
+        source: "EPIC"
+        date: 2026-11-18
+        summary: "“Data brokers frequently claim that they’re doing nothing wrong since the data they aggregate and sell is public information. Many privacy experts disagree.” “’Data brokers shouldn’t be able to use the excuse that they..."
       - title: "Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes"
         url: "https://www.eff.org/deeplinks/2026/11/surveillance-isnt-safety-comic-about-organizing-against-surveillance"
         source: "EFF Deeplinks"
