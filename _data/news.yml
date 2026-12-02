@@ -2,47 +2,47 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-11-30
+generated: 2026-12-02
 sections:
   - id: ai
     title: "Artificial intelligence"
     blurb: "What the systems can actually do, who is deploying them, and what that costs the people on the receiving end."
     items:
-      - title: "UK's Burnham confirms AI enabled hack on government - video"
-        url: "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video"
+      - title: "US parents sue Google to ‘eliminate’ Gemini AI technology from schools"
+        url: "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
         source: "The Guardian"
-        date: 2026-11-30
-        summary: "The UK's prime minister Andy Burnham confirmed on Monday that a hack on the Department for Work and Pensions’ IT systems was enabled by AI. Burnham said it was time to draw a 'line in the sand' to ensure humans stay in..."
-      - title: "Burnham calls for global action on AI to avoid ‘significant harm’"
-        url: "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm"
+        date: 2026-12-02
+        summary: "Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence tools into..."
+      - title: "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says"
+        url: "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority"
         source: "The Guardian"
-        date: 2026-11-30
-        summary: "PM says UK’s G20 presidency should be ‘a line in the sand’, as Anthropic delays its next model for security checks AI is reaching a tipping point where it could soon create “significant harm”, the prime minister has..."
-      - title: "Anthropic to announce it has cracked advanced data protection encryption"
-        url: "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+        date: 2026-12-01
+        summary: "Nikhil Rathi says financial sector could be at risk because public authorities and banks have delayed building proper defences The boss of the UK’s financial regulator has likened the growing threat from cyber-attacks..."
+      - title: "Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns"
+        url: "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs"
         source: "The Guardian"
-        date: 2026-11-30
-        summary: "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic’s encryption breakthrough and how will it affect data security? Anthropic will announce it has discovered a way..."
+        date: 2026-12-01
+        summary: "AI advances in math and cryptography challenge what humans thought was possible, while a new Whitney exhibition explores the history of internet art This was originally published in TechScape, a newsletter about how..."
+      - title: "California’s consumer czar Rohit Chopra is coming for the chatbots"
+        url: "https://www.theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai"
+        source: "The Guardian"
+        date: 2026-12-01
+        summary: "Former CFPB chief discusses his new role as the state’s top consumer regulator, oversight of AI and why consumers feel powerless against corporations Rohit Chopra knows a thing or two about fighting for consumers. As..."
+      - title: "AI experts to be embedded around England to link up public services"
+        url: "https://www.theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services"
+        source: "The Guardian"
+        date: 2026-12-01
+        summary: "Government hands five towns £2.5m to share data more quickly and better protect vulnerable people AI data scientists will be embedded around the country to design tools to join up health, housing and welfare services in..."
+      - title: "Canada warns some public websites may go offline after detecting AI enabled cyber attack"
+        url: "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+        source: "The Guardian"
+        date: 2026-12-01
+        summary: "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its..."
       - title: "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
         url: "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
         source: "Ars Technica"
         date: 2026-11-30
         summary: "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
-      - title: "DWP hack was enabled by AI, Andy Burnham tells MPs"
-        url: "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham"
-        source: "The Guardian"
-        date: 2026-11-30
-        summary: "PM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud A hack that has crippled parts of the Department for Work and Pensions’ IT systems was enabled by AI, the..."
-      - title: "Burnham must change AI strategy to protect British people and jobs, says Kendall"
-        url: "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall"
-        source: "The Guardian"
-        date: 2026-11-30
-        summary: "Exclusive: Labour ex-technology secretary says government needs to invest more in UK start-ups and have AI minister in every department Andy Burnham’s government “risks falling behind” on AI with major consequences for..."
-      - title: "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes"
-        url: "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"
-        source: "The Guardian"
-        date: 2026-11-30
-        summary: "Actors sign open letter seeking ‘personality rights’ to protect an individual’s voice and likeness Cate Blanchett, Kate Winslet and Ian McKellen are among actors urging the government to bring in “personality rights” to..."
       - title: "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced."
         url: "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
         source: "Ars Technica"
@@ -53,15 +53,15 @@ sections:
         source: "Ars Technica"
         date: 2026-11-19
         summary: "Lawsuit: Over 99% of school system’s AI gun alerts were false positives."
-      - title: "Muse privacy invasions are freaking out Meta staffers, internal chats show"
-        url: "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/"
-        source: "Ars Technica"
-        date: 2026-11-18
-        summary: "Erratic Muse outputs sharing random bank, bitcoin balances aren’t real, Meta says."
   - id: coercive-control
     title: "Coercive control and technology-facilitated abuse"
     blurb: "Surveillance inside relationships, stalkerware, and the safety practice built around both."
     items:
+      - title: "Update to NHS guidelines aims to identify more victims of domestic abuse"
+        url: "https://www.theguardian.com/society/2026/dec/01/update-nhs-guidelines-domestic-abuse"
+        source: "The Guardian"
+        date: 2026-12-01
+        summary: "Doctors, nurses and social care workers urged to raise topic with men, older women and people from ethnic minorities Doctors, nurses and social care workers are being urged to ask men, older women and people from ethnic..."
       - title: "Number of women killed by men in Ireland almost doubles in a year"
         url: "https://www.theguardian.com/society/2026/nov/25/number-of-women-killed-by-men-in-ireland-almost-doubles-in-a-year"
         source: "The Guardian"
@@ -87,11 +87,6 @@ sections:
         source: "The Guardian"
         date: 2026-11-20
         summary: "Young’s abusers were convicted through suspect-centric prosecution, though much more needs to be done for victims Hope can be found in the darkest of places. Joanne Young stood outside Winchester crown court on Thursday..."
-      - title: "Joanne Young praised for bravery in exposing rape by husband and strangers"
-        url: "https://www.theguardian.com/society/2026/nov/20/joanne-young-drugged-raped-by-husband-praised-bravery-anonymity"
-        source: "The Guardian"
-        date: 2026-11-20
-        summary: "Woman who waived anonymity says she hopes her case will mean other victims of abuse are more likely to come forward A woman who was drugged and raped by her husband and strangers he had invited to their family home has..."
       - title: "Tech Summit 2026"
         url: "https://www.techsafety.org/blog/tech-summit-2026"
         source: "NNEDV Safety Net"
@@ -126,6 +121,21 @@ sections:
     title: "Institutional accountability"
     blurb: "Reporting on what institutions do to the people who depend on them, and on the records that prove it."
     items:
+      - title: "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults"
+        url: "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter"
+        source: "ProPublica"
+        date: 2026-12-02
+        summary: "The post Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults appeared first on ProPublica ."
+      - title: "The surprising (and brief) history of peer review as we know it: A Q&A with Melinda Baldwin"
+        url: "https://retractionwatch.com/2026/12/01/in-referees-we-trust-history-peer-review-baldwin/"
+        source: "Retraction Watch"
+        date: 2026-12-01
+        summary: "For many researchers submitting their work to journals in 2026, peer review as we know it seems as old as science itself. But the truth, as is often the case, is much more complicated, as historian Melinda Baldwin..."
+      - title: "Springer Nature journal retracts error-ridden cancer biology paper cited nearly 200 times"
+        url: "https://retractionwatch.com/2026/11/30/springer-nature-journal-retracts-error-ridden-cancer-biology-paper-cited-nearly-200-times/"
+        source: "Retraction Watch"
+        date: 2026-11-30
+        summary: "When Jennifer Byrne looked at a recently retracted paper on a common form of liver cancer, SMMC-7721, the main cell line used in the study, jumped out at her. As a cancer biologist, Byrne is deeply familiar with..."
       - title: "‘Electrophoresis porn’: Images from erectile dysfunction study appear in 23 unrelated papers"
         url: "https://retractionwatch.com/2026/11/30/electrophoresis-porn-images-from-erectile-dysfunction-study-appear-in-23-unrelated-papers/"
         source: "Retraction Watch"
@@ -146,21 +156,11 @@ sections:
         source: "Retraction Watch"
         date: 2026-11-24
         summary: "In 2005, Parvaz Madadi was a graduate student in pharmacology and toxicology at Western University in London, Ontario, studying under Gideon Koren, a once-renowned pediatrician and pharmacologist who would later resign..."
-      - title: "Two publishers investigating studies claiming to predict blood type from fingerprints"
-        url: "https://retractionwatch.com/2026/11/23/two-publishers-investigating-studies-claiming-to-predict-blood-type-from-fingerprints/"
-        source: "Retraction Watch"
-        date: 2026-11-23
-        summary: "The shape of your fingerprint can predict your blood type — at least, it can according to more than a dozen conference papers and journal articles published since 2023. But those papers seem to rely on fingerprint..."
       - title: "If They Call 911 About Domestic Abuse, Will They Be Deported?"
         url: "https://www.propublica.org/article/immigration-domestic-violence"
         source: "ProPublica"
         date: 2026-11-23
         summary: "The post If They Call 911 About Domestic Abuse, Will They Be Deported? appeared first on ProPublica ."
-      - title: "Lancet retracts report by former SickKids pediatrician on infant’s death from opioid poisoning"
-        url: "https://retractionwatch.com/2026/11/20/lancet-gideon-koren-sickkids-toronto-infant-death-opioid-poisoning-breast-milk-retraction/"
-        source: "Retraction Watch"
-        date: 2026-11-20
-        summary: "The Lancet has retracted a 20-year-old case report of an infant’s death by opioid poisoning via breast milk, following an institutional investigation that concluded the authors falsified the report by omitting key data..."
       - title: "A Texas Police Department Got $100K After a Single Immigration Arrest. It Stands to Earn Much More."
         url: "https://www.propublica.org/article/texas-287g-immigration-police-department-money"
         source: "ProPublica"
