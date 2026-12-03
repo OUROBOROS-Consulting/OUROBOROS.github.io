@@ -1,211 +1,183 @@
 # OUROBOROS Consulting
 
-[![Deploy Jekyll to GitHub Pages](https://github.com/OUROBOROS-Consulting/OUROBOROS.github.io/actions/workflows/jekyll-gh-pages.yml/badge.svg)](https://github.com/OUROBOROS-Consulting/OUROBOROS.github.io/actions/workflows/jekyll-gh-pages.yml)
+Dark editorial website for [ouroborOS Consulting](https://ouroborosconsulting.org).
+Built with Jekyll and a reusable SCSS design system.
 
-**Dark editorial website. Jekyll. Static.**
+## Stack
 
-[→ View Design System](https://astamenos.github.io/design-system)
+- Jekyll 4.3
+- Liquid templates
+- Sass/SCSS
+- Plain JavaScript
+- YAML data files
+- Markdown and HTML content
+- GitHub Pages-compatible static output
 
----
+The site is deployed as static files. The Ruby dependencies provide Jekyll,
+feed, and sitemap support; no application server is required.
+
+## Local development
+
+Install Ruby dependencies and run the Jekyll development server:
+
+```bash
+bundle install
+npm install
+npm run dev
+```
+
+The development script runs Jekyll with live reload. A production build is
+available through either of these commands:
+
+```bash
+npm run build
+bundle exec jekyll build
+```
+
+The generated site is written to `_site/`.
+
+To refresh the external-headlines data:
+
+```bash
+python3 scripts/fetch_news.py
+```
+
+The script uses only the Python standard library and rewrites
+`_data/news.yml` from the HTTPS feeds configured in
+`_data/news_sources.yml`.
 
 ## Architecture
 
-Every layout descends from `default.html`. There is no `defaults:` block in `_config.yml`, so **each page declares its own `layout:` in front matter.** Nothing is inherited by directory.
+Every rendered page descends from `_layouts/default.html`. Pages declare their
+layout in front matter; there is no directory-wide Jekyll `defaults:` block.
 
+### Source layout
+
+```text
+index.md                  Homepage
+pages/
+  about/                  Firm, team, and resume pages
+  contact/                Intake and contact pages
+  docs/                   Public design-system and developer pages
+  projects/               Project hub, case studies, and design portfolio
+  resources/              Resource hubs, guides, news, PSAs, and assessment
+  services/               Services hub and consulting FAQ
+legal/                    Legal, privacy, search, and 404 pages
+_layouts/                 Page shells
+_includes/                Reusable Liquid components
+_data/                    Shared YAML content
+_services/                Technology and design service collection
+_case_studies/            Case-study collection
+_resources/               Resource collection and authored tutorials
+_sass/                    Design-system primitives, themes, layouts, and components
+assets/                   Images, PDFs, stylesheets, JavaScript, and static vendor files
+docs/                     Repository documentation and working notes
+scripts/                  Repository maintenance tools
 ```
-default.html            HTML shell: fonts, nav-shell, left rail, footer, main.js
-├── home.html           single-page landing
-├── article.html        body-driven: progress bar → hero → {{ content }} → who → CTA
-├── sections.html       front-matter-driven: hero → about → page.sections loop → links
-└── psa.html            PDF embed via iframe
-```
 
-`article` vs `sections` is the only non-obvious choice. **`article` renders the Markdown body; `sections` ignores the body and renders the `sections:` list from front matter.** One continuous document is an `article`. Discrete blocks, often fed from `_data/`, are `sections`. Both were renamed on 2026-07-26 from `foundation` and `mission`, which named the first page that used them rather than the structure.
-
-### Page → layout, complete
-
-43 HTML pages build. Sorted by layout, then URL. `docs/` is in `exclude:` and never builds.
-
-Standalone pages live in two folders, not at the repo root: `pages/` for hub and index
-pages, `legal/` for legal, contact and utility pages. The root contains `index.md` and
-the company page, `about.md`. The folder names never appear in a URL: standalone pages
-use explicit permalinks, while the homepage and the CRT demo keep their generated paths.
-
-<details>
-<summary><strong>default</strong> — 15 pages</summary>
-
-| URL | Source |
+| Layout | Purpose |
 |---|---|
-| `/404.html` | `legal/404.md` |
-| `/about/` | `about.md` |
-| `/case-studies/` | `pages/case-studies.md` |
-| `/design-portfolio/` | `pages/design-portfolio.html` |
-| `/design-system/` | `pages/design-system.html` |
-| `/intake/` | `pages/intake.html` |
-| `/material/` | `pages/material.html` |
-| `/projects/` | `pages/projects.md` |
-| `/resources/` | `pages/resources.md` |
-| `/resources/psas/` | `pages/psas.md` |
-| `/resources/tutorials/` | `pages/tutorials.md` |
-| `/resume/` | `pages/resume.html` |
-| `/search/` | `legal/search.html` |
-| `/services/` | `pages/services.md` |
-| `/team/` | `pages/team.md` |
+| `default` | Shared HTML shell and ordinary standalone or hub pages |
+| `home` | Landing page assembled from front matter and Jekyll data |
+| `article` | Linear Markdown prose inside the article hero and body |
+| `sections` | Front-matter-driven page blocks, cards, quotes, data grids, and optional scripts |
+| `psa` | PDF embed layout for public-service announcement documents |
 
-</details>
+Reusable markup is in `_includes/`, while page-specific and component styles
+are composed through `_sass/` and `assets/css/main.scss`.
 
-<details>
-<summary><strong>article</strong> — 19 pages</summary>
+## Collections
 
-| URL | Source |
-|---|---|
-| `/accessibility/` | `legal/accessibility.md` |
-| `/consulting-faq/` | `pages/consulting-faq.md` |
-| `/disclaimer/` | `legal/disclaimer.md` |
-| `/consulting-faq/` | `pages/consulting-faq.md` |
-| `/llm-disclosure/` | `legal/llm-disclosure.md` |
-| `/news/` | `pages/news.md` |
-| `/privacy/` | `legal/privacy.md` |
-| `/resources/glossary/` | `_resources/glossary.md` |
-| `/resources/tutorial-ai-algorithmic-decisions/` | `_resources/tutorials/tutorial-ai-algorithmic-decisions.md` |
-| `/resources/tutorial-ai-deepfakes/` | `_resources/tutorials/tutorial-ai-deepfakes.md` |
-| `/resources/tutorial-ai-surveillance/` | `_resources/tutorials/tutorial-ai-surveillance.md` |
-| `/resources/tutorial-apple-security-audit/` | `_resources/tutorials/tutorial-apple-security-audit.md` |
-| `/resources/tutorial-documenting-interactions/` | `_resources/tutorials/tutorial-documenting-interactions.md` |
-| `/resources/tutorial-encrypted-communication/` | `_resources/tutorials/tutorial-encrypted-communication.md` |
-| `/resources/tutorial-focus-modes/` | `_resources/tutorials/tutorial-focus-modes.md` |
-| `/resources/tutorial-icloud-adp/` | `_resources/tutorials/tutorial-icloud-adp.md` |
-| `/resources/tutorial-safety-plan/` | `_resources/tutorials/tutorial-safety-plan.md` |
-| `/resources/tutorial-trauma-responses/` | `_resources/tutorials/tutorial-trauma-responses.md` |
-| `/services/design/` | `pages/design-services.md` |
+Three Jekyll collections are enabled in `_config.yml`:
 
-</details>
-
-<details>
-<summary><strong>sections</strong> — 7 pages</summary>
-
-| URL | Source |
-|---|---|
-| `/resources/scholarly/` | `pages/scholarly.md` |
-| `/resources/survival/` | `pages/survival.md` |
-| `/services/identity/` | `_services/identity.md` |
-| `/services/technology/` | `_services/technology.md` |
-| `/work/cassandra/` | `_case_studies/cassandra.md` |
-| `/work/claudius/` | `_case_studies/claudius.md` |
-| `/work/problematic-by-design/` | `_case_studies/problematic-by-design.md` |
-
-</details>
-
-<details>
-<summary><strong>home</strong> — 1 page &nbsp;·&nbsp; <strong>standalone demo</strong> — 1 page</summary>
-
-| URL | Source | Layout |
+| Collection | Source | Public URL |
 |---|---|---|
-| `/` | `index.md` | home |
-| `/pages/crt-test.html` | `pages/crt-test.html` | standalone HTML |
+| `services` | `_services/` | `/services/:slug/` |
+| `resources` | `_resources/` | `/resources/:slug/` |
+| `case_studies` | `_case_studies/` | `/work/:slug/` |
 
-</details>
+Layout is selected by content shape rather than collection membership:
 
-### Collections
+- Continuous prose uses `article`.
+- Structured, front-matter-driven pages use `sections`.
+- Hub and utility pages use `default`.
 
-Declared in `_config.yml`. A collection sets the **URL**, never the layout. The
-three active collections are services, case studies, and resources.
+Standalone hub and utility pages live in `pages/`; legal, 404, and search pages
+live in `legal/`. They use explicit permalinks where a folder name must not
+appear in the public URL. Examples include `/about/`, `/resources/`, `/intake/`,
+`/privacy/`, and `/assessment/`.
 
-| Collection | Source dir | Permalink | Items | Layouts used |
-|---|---|---|---|---|
-| `services` | `_services/` | `/services/:slug/` | 2 | sections |
-| `case_studies` | `_case_studies/` | `/work/:slug/` | 3 | sections |
-| `resources` | `_resources/` | `/resources/:slug/` | 11 | article |
+## Data files
 
-Layout is chosen by **content shape**, not by collection: `default` for hub/listing pages, `article` for linear prose, and `sections` for block-assembled pages.
+Content that is shared across pages or changes independently of layout belongs
+in `_data/`:
 
-**Hub pages belong in `pages/`, not inside a collection.** The resources and services hubs live there. The PSA hub reads its three PDF records from `_data/psas.yml`; those PDFs are not a Jekyll collection.
+- `_data/nav.yml` - primary navigation and active-path rules
+- `_data/audience.yml`, `availability.yml`, `offers.yml` - homepage and service content
+- `_data/team.yml`, `testimonials.yml`, `values.yml` - people and social proof
+- `_data/tutorials.yml` - tutorial hub cards
+- `_data/psas.yml` - public-service announcement downloads
+- `_data/news_sources.yml`, `news.yml` - external headline configuration and generated items
+- `_data/resources/` and `_data/survival.yml` - public-interest and survival resources
 
-Authored content pages use Markdown (`.md`), including pages that combine prose with Liquid and raw HTML. Keep `.html` for reusable Jekyll layouts/includes and standalone interface or demo pages that are authored as complete HTML documents.
+The sections layout can render:
 
----
+- Markdown body paragraphs
+- Raw HTML
+- YAML data grids
+- BibTeX references
+- Lazy-loaded playlist carousels
+- Optional private-AI flow markup
+- Optional profile or social links
 
-## Design System
+## Design system
 
-The design system is maintained in `_sass/design/`. Its single token entry point is
-`_sass/design/_tokens.scss` (import it as `design/tokens`); it forwards the active
-Material palette, typography, shape, and motion modules, site semantic tokens,
-identity, and themes. Do not redeclare tokens elsewhere.
+Reusable design tokens and styles live in `_sass/`. `_sass/index.scss` forwards
+primitives, semantic tokens, identity styles, layouts, and components.
+`assets/css/main.scss` is the site-level Sass entry point.
 
-Jekyll resolves imports through `_sass`. `assets/css/main.scss` uses
-`_sass/index.scss`, which composes the tokens with reusable styles from
-`_sass/components/`. Smaller page-specific stylesheets can import `design/tokens`
-directly. Keep page-specific geometry and image-backed styling in `assets/css/`.
+- `_sass/primitives/` - raw spacing, color, radius, shadow, and typography values
+- `_sass/themes/` - dark and light themes
+- `_sass/_semantic-tokens.scss` - semantic aliases used by components
+- `_sass/components/` - reusable navigation, cards, forms, carousels, and layout
+- `_sass/layouts/` - article, sections, intake, and portfolio styles
+- `assets/css/` - site entry points and page geometry
+- `assets/images/` - source images and brand assets
 
-`assets/css/` owns site-specific page geometry and styling for image assets stored
-in `assets/images/`. Keep reusable design-system rules in `_sass/design/` and avoid
-duplicating them in page stylesheets.
+Do not redeclare design tokens in page stylesheets. Add reusable rules to
+`_sass/` and keep asset-backed page geometry in `assets/css/`.
 
----
+## JavaScript
 
-## Data Files
+JavaScript features are small, page-specific enhancements:
 
-<details>
-<summary>Show all data files</summary>
+- `main.js` - shared navigation and theme behavior
+- `progress-bar.js` - scroll progress
+- `search.js` - client-side search
+- `bibtex.js` - BibTeX reference rendering
+- `playlist-carousel.js` - lazy-loaded media carousel
+- `collapse.js` and `toc.js` - expandable content and table-of-contents support
+- `noise.js` - decorative page texture
 
-- `_data/nav.yml` — navigation structure
-- `_data/values.yml`, `testimonials.yml` — home carousels
-- `_data/tutorials.yml`, `reading.yml`, `listening.yml`, `playlists.yml` — personal pages
-- `_data/survival*.yml` — survival guide resources (crisis, legal, mental health, whistleblower)
+## Content conventions
 
-</details>
+- Use Markdown for authored content pages.
+- Use HTML only for complete standalone interfaces or reusable Jekyll markup.
+- Put repeated or structured content in `_data/` instead of copying it.
+- Use `permalink:` when a source folder should not appear in the public URL.
+- Keep confidential case-study details out of public content; the site already
+  uses pseudonyms where that applies.
+- Public-interest safety resources are explicitly separate from consulting
+  services and should not be presented as professional advice.
 
----
+## Build and deployment
 
-## Includes
-
-<details>
-<summary>Show all includes & dynamic scripts</summary>
-
-- `nav.html` — hamburger + active link logic
-- `footer.html` — site footer
-
-**Dynamic scripts** (lazy-loaded):
-
-- `bibtex.js` — when `bibtex_src:` present
-- `playlist-carousel.js` — when `playlist_carousel: true` (uses `data-src` → `src` swap)
-
-</details>
-
----
-
-## Build & Deploy
-
-<details>
-<summary>Show build commands & deployment info</summary>
+Jekyll builds the static site from the repository root. Generated HTML is not
+edited directly.
 
 ```bash
-# Local preview (Ruby + Bundler required)
-bundle exec jekyll serve --livereload
-
-# Production build
 bundle exec jekyll build
-
-# With drafts
-bundle exec jekyll serve --drafts
 ```
 
-**Deployment**: GitHub Actions (`.github/workflows/jekyll-gh-pages.yml`) auto-builds + publishes on push to `main`.
-
-</details>
-
----
-
-## Key Patterns
-
-<details>
-<summary>Show all patterns</summary>
-
-- **Progress bar**: `#progress-bar` (gold) tracks scroll depth on all `article.html` pages
-- **Social links**: `page.links:` front matter (github, linkedin, orcid, tutor, contact) → `.foundation-links` nav
-- **Narrow text gotcha**: `_essay.scss` sets `.post-body { max-width: 680px }` — override with `.page-body .post-body { max-width: none }` if needed
-- **PSA categories**: Front matter `section:` field (Technology, Psychopathology, etc.) groups PSAs in `pages/psas.md`
-
-</details>
-
----
+GitHub Pages publishes the `main` branch through the repository's Jekyll
+deployment configuration. The live domain is configured by `CNAME`.
