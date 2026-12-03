@@ -16,11 +16,22 @@
 }
 
 /* Card title and value */
+.c-card__title,
+.c-card__title--callout,
+.bib-title,
+.c-team__name,
+.audience-card__name,
+.feed-title,
+.service-card-title,
+.playlist-title {
+  font-family: var(--font-serif);
+  font-size: var(--site-card-title-size) !important;
+  font-weight: 900;
+  line-height: var(--site-card-title-line-height);
+}
+
 .c-card__title {
   margin: 0;
-  font-size: var(--site-card-title-size) !important;
-  line-height: var(--site-card-title-line-height);
-  font-weight: 900;
 }
 
 .c-card__value {
@@ -113,6 +124,10 @@
   text-transform: uppercase;
 }
 
+.c-card__link--related {
+  font-family: var(--font-mono);
+}
+
 /* Callout card */
 .c-card--callout {
   min-width: 0;
@@ -125,6 +140,7 @@
 
   & .c-card__tag--callout {
     color: var(--sem-color-primary);
+    font-family: var(--font-mono);
     font-weight: 600;
   }
 
@@ -148,8 +164,6 @@
   & .c-card__title--callout {
     margin: var(--sem-spacing-sm) 0;
     color: var(--sem-color-on-surface);
-    font-family: var(--font-serif);
-    font-weight: 900;
   }
 
   & .c-card__body--callout,
@@ -190,10 +204,15 @@
 }
 
 /* Date styling for all card types */
+.c-card .rc-tag {
+  font-family: var(--font-mono);
+}
+
 .rc-date {
   margin: 0;
   color: var(--sem-color-on-surface-variant);
   font-size: var(--sem-typescale-label-small-size);
+  font-family: var(--font-mono);
 }
 
 /* Link styling for all card types */
@@ -218,8 +237,6 @@
 
 .bib-title {
   color: var(--sem-color-on-surface);
-  font-size: var(--sem-typescale-title-medium-size);
-  font-weight: 900;
 }
 
 .bib-byline,
@@ -232,6 +249,7 @@
   align-self: flex-start;
   margin-top: auto;
   padding-top: var(--sem-spacing-md);
+  font-family: var(--font-mono);
 }
 
 /* Team card */
@@ -239,15 +257,12 @@
   margin: 0;
   color: var(--sem-color-primary);
   font-size: var(--sem-typescale-label-medium-size);
+  font-family: var(--font-mono);
 }
 
 .c-team__name {
   margin: 0;
   color: var(--sem-color-on-surface);
-  font-family: var(--font-serif);
-  font-size: var(--site-card-title-size);
-  line-height: var(--site-card-title-line-height);
-  font-weight: 900;
 }
 
 .c-team__credentials {
@@ -273,6 +288,7 @@
 
 .c-team__link {
   color: var(--sem-color-primary);
+  font-family: var(--font-mono);
 }
 
 /* Audience card (static front/back) */
@@ -324,10 +340,7 @@
 
 .audience-card__name {
   color: var(--sem-color-on-surface);
-  font-family: var(--font-serif);
-  font-size: var(--site-card-title-size);
   text-align: center;
-  font-weight: 900;
 }
 
 .audience-card__desc {
@@ -360,6 +373,7 @@
   margin: 0 0 var(--sem-spacing-xs) 0;
   font-size: var(--sem-typescale-label-small-size);
   color: var(--sem-color-on-surface-variant);
+  font-family: var(--font-mono);
 }
 
 .feed-text {
@@ -370,10 +384,7 @@
 
 .feed-title {
   margin: 0;
-  font-size: var(--sem-typescale-title-medium-size);
-  font-weight: 900;
   color: var(--sem-color-on-surface);
-  line-height: var(--site-card-title-line-height);
 }
 
 .feed-outlet {

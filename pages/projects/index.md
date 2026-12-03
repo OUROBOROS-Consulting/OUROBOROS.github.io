@@ -24,7 +24,7 @@ description: "Selected work in private AI, data quality, and federal public-heal
 
     <a href="{{ '/case-studies/' | relative_url }}" class="c-card c-stack">
       <p class="rc-tag-chip">Client Work</p>
-      <h2 class="text-s h2-serif">Case Studies</h2>
+      <h2 class="c-card__title">Case Studies</h2>
       <p class="text-s">Selected work includes forecasting and anomaly-detection models used to flag impossible data across 6,000+ hospitals.</p>
 <p class="text-s">Also includes the HHS Protect Public and Vaccines.gov migration to CDC and ASPR.</p>
 <p class="text-s">3,900+ users moved in under six months with zero disruption.</p>
@@ -33,7 +33,7 @@ description: "Selected work in private AI, data quality, and federal public-heal
 
     <a href="{{ '/resources/psas/' | relative_url }}" class="c-card c-stack">
       <p class="rc-tag-chip">Public Interest</p>
-      <h2 class="text-s h2-serif">PSAs</h2>
+      <h2 class="c-card__title">PSAs</h2>
       <p class="text-s">Public-service resources on technology, research, privacy, and other topics.</p>
       <span class="rc-tag-chip" style="margin-top:auto; border-top: 1px solid var(--p-forensic-400); padding-top:10px;">{{ psa_count }} docs →</span>
     </a>

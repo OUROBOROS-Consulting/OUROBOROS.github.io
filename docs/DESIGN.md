@@ -53,6 +53,9 @@ Keep decoration structural and restrained. Avoid flicker and non-essential
 animation; honor `prefers-reduced-motion`. Decorative effects must not obscure
 content or controls.
 
+Card titles use the shared Spectral title style, descriptions use Syne, and
+category labels, metadata, and card actions use Kode Mono.
+
 Filled buttons and every banner variant use the fixed gold action surface
 (`--site-action-surface`, `#DDCBA3`) with black text (`--site-action-text`) in
 both themes. All card surfaces use the fixed dark surface (`--site-card-surface`,

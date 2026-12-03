@@ -30,14 +30,14 @@ description: "Practical guides to AI privacy, data protection, device security, 
       {% if tutorial.link and tutorial.link != "#" %}
       <a href="{{ tutorial.link }}" class="c-card c-stack">
         <p class="rc-tag-chip">{{ tutorial.tag }}</p>
-        <h3 class="text-s" style="font-size: 1.2rem; margin:0;">{{ tutorial.title }}</h3>
+        <h3 class="c-card__title">{{ tutorial.title }}</h3>
         <p class="text-s">{{ tutorial.description }}</p>
         <span class="rc-tag-chip" style="margin-top:auto; border-top: 1px solid var(--p-forensic-400); padding-top:10px;">Read Tutorial &rarr;</span>
       </a>
       {% else %}
       <div class="c-card c-card--disabled c-stack">
         <p class="rc-tag-chip">{{ tutorial.tag }}</p>
-        <h3 class="text-s" style="font-size: 1.2rem; margin:0;">{{ tutorial.title }}</h3>
+        <h3 class="c-card__title">{{ tutorial.title }}</h3>
         <p class="text-s">{{ tutorial.description }}</p>
         <span class="rc-tag-chip" style="margin-top:auto;">Coming Soon</span>
       </div>
@@ -62,14 +62,14 @@ description: "Practical guides to AI privacy, data protection, device security, 
       {% if tutorial.link and tutorial.link != "#" %}
       <a href="{{ tutorial.link }}" class="c-card c-stack">
         <p class="rc-tag-chip">{{ tutorial.tag }}</p>
-        <h4 class="text-s" style="font-size: 1.2rem; margin:0;">{{ tutorial.title }}</h4>
+        <h4 class="c-card__title">{{ tutorial.title }}</h4>
         <p class="text-s">{{ tutorial.description }}</p>
         <span class="rc-tag-chip" style="margin-top:auto; border-top: 1px solid var(--p-forensic-400); padding-top:10px;">Read guide &rarr;</span>
       </a>
       {% else %}
       <div class="c-card c-card--disabled c-stack">
         <p class="rc-tag-chip">{{ tutorial.tag }}</p>
-        <h4 class="text-s" style="font-size: 1.2rem; margin:0;">{{ tutorial.title }}</h4>
+        <h4 class="c-card__title">{{ tutorial.title }}</h4>
         <p class="text-s">{{ tutorial.description }}</p>
         <span class="rc-tag-chip" style="margin-top:auto;">Coming Soon</span>
       </div>

@@ -258,13 +258,11 @@
 .service-card-index {
   color: var(--sem-color-primary);
   font-size: var(--sem-typescale-label-small-size);
+  font-family: var(--font-mono);
 }
 
 .service-card-title {
   color: var(--sem-color-text-primary);
-  font-family: var(--font-serif);
-  font-size: var(--sem-typescale-title-large-size);
-  line-height: 1.2;
 }
 
 .service-card-desc {

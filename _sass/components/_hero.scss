@@ -17,6 +17,7 @@
   row-gap: var(--sem-spacing-xl);
   width: min(100%, 123rem);
   min-height: 100vh;
+  min-height: 100dvh;
   margin-inline: auto;
   padding: clamp(4.5rem, 8vh, 6rem) clamp(2.5rem, 7vw, 5rem);
   padding-bottom: clamp(4.5rem, 7vh, 6rem);
@@ -62,13 +63,51 @@
   font-weight: 400;
 }
 
+.c-hero__copy > :first-child {
+  margin-top: 0;
+}
+
+.c-hero__copy > :last-child {
+  margin-bottom: 0;
+}
+
 .c-hero__buttons {
   display: flex;
   gap: var(--sem-spacing-md);
   flex-wrap: wrap;
 }
 
+.c-hero__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sem-spacing-sm);
+  margin-top: var(--sem-spacing-sm);
+}
+
+.c-hero__tag {
+  padding: var(--sem-spacing-xs) var(--sem-spacing-sm);
+  border: var(--site-border-width) solid var(--sem-color-outline);
+  border-radius: var(--site-card-radius);
+}
+
+.c-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sem-spacing-md);
+  margin-top: var(--sem-spacing-md);
+}
+
+.c-hero__actions p {
+  margin: 0;
+}
+
+.c-hero__price {
+  margin: 0;
+}
+
 .c-hero__image {
+  position: relative;
   grid-area: image;
   place-self: center;
   width: min(130%, 66rem);
@@ -97,9 +136,6 @@
 .c-hero__icon {
   font-size: clamp(6rem, 15vw, 10rem);
   color: var(--sem-color-on-surface);
-  display: block;
-  width: 100%;
-  aspect-ratio: 1 / 1;
   place-self: center;
   line-height: 1;
 }
@@ -111,16 +147,16 @@
   position: relative;
   box-sizing: border-box;
   width: 100%;
-  min-height: 100vh;
+  min-height: clamp(32rem, 72vh, 46rem);
+  min-height: clamp(32rem, 72dvh, 46rem);
   padding: clamp(4.5rem, 8vh, 6rem) clamp(2.5rem, 7vw, 5rem);
   padding-bottom: clamp(4.5rem, 7vh, 6rem);
   margin-inline: auto;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-template-areas: "content image" "content image" "content image";
-  /* Unified across page types */
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  grid-template-areas: "content image";
   align-items: center;
-  gap: clamp(3rem, 6vw, 6rem);
+  gap: clamp(2rem, 5vw, 4rem);
   background-color: var(--sem-color-surface);
   border: 0;
   border-bottom: var(--site-border-width) solid color-mix(in srgb, var(--sem-color-primary) 35%, transparent);
@@ -134,7 +170,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.6) 100%);
+  background-color: rgba(0, 0, 0, 0.62);
   z-index: 1;
   pointer-events: none;
 }
@@ -144,18 +180,16 @@
   z-index: 2;
 }
 
-// Page hero identity variant (right-aligned header) or special styling via variants if needed
-
 .c-hero--page .c-hero__identity {
-  text-align: right;
+  text-align: left;
 }
 
 .c-hero--page .c-hero__identity h1 {
-  font-size: clamp(2rem, 5vw, 4.75rem);
-  line-height: 1.1;
-  letter-spacing: -0.015em;
+  font-size: clamp(2.5rem, 4.5vw, 4.75rem);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
   font-weight: 900;
-  text-align: right;
+  text-align: left;
   color: var(--sem-color-on-surface);
 }
 
@@ -164,16 +198,22 @@
   color: var(--sem-color-on-surface);
 }
 
-// Art area fallback (phosphor icons)
-.c-hero--page {
-  width: min(100%, 66rem);
-  aspect-ratio: 1 / 1;
+.c-hero--page .c-hero__image {
   place-self: center;
+  opacity: 0.45;
 }
 
-.c-hero--page .c-hero__art--image {
+.c-hero--page .c-hero__image--media {
   width: min(100%, 38.5rem);
   aspect-ratio: 4 / 3;
+}
+
+.c-hero--page .c-hero__image--icon {
+  display: grid;
+  place-items: center;
+  width: min(100%, 32rem);
+  aspect-ratio: 1 / 1;
+  opacity: 0.6;
 }
 
 .c-hero--page img {
@@ -190,7 +230,7 @@
   .c-hero,
   .c-hero--page {
     grid-template-columns: 1fr;
-    grid-template-areas: "image" "content";
+    grid-template-areas: "content" "image";
     column-gap: 0;
     row-gap: var(--sem-spacing-md);
     min-height: auto;
@@ -203,10 +243,19 @@
     text-align: center;
   }
 
-  .c-hero__image,
-  .c-hero--page .c-hero__image {
+  .c-hero__image {
     width: min(100%, 20rem);
     aspect-ratio: 16 / 9;
+  }
+
+  .c-hero--page .c-hero__image--media {
+    width: min(100%, 20rem);
+    aspect-ratio: 4 / 3;
+  }
+
+  .c-hero--page .c-hero__image--icon {
+    width: min(100%, 12rem);
+    aspect-ratio: 1 / 1;
   }
 
   .c-hero__icon {
@@ -222,10 +271,24 @@
     text-align: center;
   }
 
+  .c-hero--page .c-hero__identity,
+  .c-hero--page .c-hero__identity h1 {
+    text-align: center;
+  }
+
+  .c-hero--page .c-hero__copy {
+    max-width: 38ch;
+    margin-inline: auto;
+  }
+
   .c-hero__buttons,
   .c-hero--page .c-hero__buttons,
   .c-hero--page .c-hero__actions {
     justify-content: center;
+  }
+
+  .c-hero__cta-icon {
+    display: none;
   }
 }
 
@@ -245,8 +308,7 @@
   filter: contrast(1.05) saturate(1.1);
 }
 
-/* Special Logo handling for inner pages if needed */
-.c-hero__image,
-.c-hero--page .c-hero__image {
-  opacity: 0.3;
+.c-hero__icon {
+  position: relative;
+  z-index: 2;
 }
