@@ -19,7 +19,7 @@ description: "Private AI engineering, AI privacy consulting, data audits, and cu
 
 <div class="page-body">
   <h2 class="text-s">Start with what you need</h2>
-  <div class="related-grid">
+  <div class="c-related-grid">
     {% for offer in site.data.offers %}
     {% include content-card.html item=offer card_type="offer" card_class="c-card--related" link_label=offer.link_label %}
     {% endfor %}

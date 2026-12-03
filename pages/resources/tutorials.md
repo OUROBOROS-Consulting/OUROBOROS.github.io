@@ -19,16 +19,16 @@ description: "Practical guides to AI privacy, data protection, device security, 
   <h2 class="text-s">AI, privacy &amp; device security</h2>
   {% for group in sections %}
   {% unless group.name == "Institutional Navigation & Survival" %}
-  <section id="{{ group.name }}" class="stack" style="margin-bottom: var(--md-sys-spacing-xl);">
-    <div class="stack">
+  <section id="{{ group.name }}" class="c-stack c-stack--md" style="margin-bottom: var(--md-sys-spacing-xl);">
+    <div class="c-stack c-stack--md">
       <p class="rc-tag-chip">{{ group.name }}</p>
       <h2 class="text-s">{{ group.name | capitalize }}</h2>
     </div>
 
-    <div class="grid grid-3">
+    <div class="c-grid c-grid--3">
       {% for tutorial in group.items %}
       {% if tutorial.link and tutorial.link != "#" %}
-      <a href="{{ tutorial.link }}" class="c-card btn-secondary c-stack">
+      <a href="{{ tutorial.link }}" class="c-card c-stack">
         <p class="rc-tag-chip">{{ tutorial.tag }}</p>
         <h3 class="text-s" style="font-size: 1.2rem; margin:0;">{{ tutorial.title }}</h3>
         <p class="text-s">{{ tutorial.description }}</p>
@@ -52,15 +52,15 @@ description: "Practical guides to AI privacy, data protection, device security, 
   <p>These guides cover personal safety and institutional navigation. They are educational resources, not consulting services or professional advice.</p>
   {% for group in sections %}
   {% if group.name == "Institutional Navigation & Survival" %}
-  <section id="{{ group.name | slugify }}" class="stack" style="margin-bottom: var(--md-sys-spacing-xl);">
-    <div class="stack">
+  <section id="{{ group.name | slugify }}" class="c-stack c-stack--md" style="margin-bottom: var(--md-sys-spacing-xl);">
+    <div class="c-stack c-stack--md">
       <p class="rc-tag-chip">{{ group.name }}</p>
       <h3 class="text-s">{{ group.name }}</h3>
     </div>
-    <div class="grid grid-3">
+    <div class="c-grid c-grid--3">
       {% for tutorial in group.items %}
       {% if tutorial.link and tutorial.link != "#" %}
-      <a href="{{ tutorial.link }}" class="c-card btn-secondary c-stack">
+      <a href="{{ tutorial.link }}" class="c-card c-stack">
         <p class="rc-tag-chip">{{ tutorial.tag }}</p>
         <h4 class="text-s" style="font-size: 1.2rem; margin:0;">{{ tutorial.title }}</h4>
         <p class="text-s">{{ tutorial.description }}</p>

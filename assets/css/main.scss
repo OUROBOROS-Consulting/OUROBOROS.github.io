@@ -82,7 +82,7 @@ main {
   min-height: 100vh;
 }
 
-a:not(:where(.c-btn, .c-banner, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:link, :visited) {
+a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:link, :visited) {
   color: var(--sem-color-primary);
 }
 
@@ -104,7 +104,7 @@ a.skip-link:hover {
   box-shadow: 0 0 0 2px var(--p-ember-gold-bright-1);
 }
 
-a:not(:where(.c-btn, .c-banner, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:hover, :focus-visible) {
+a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:hover, :focus-visible) {
   color: var(--p-color-white);
   outline: var(--site-focus-ring-width-thin) solid var(--site-focus-ring-color);
 }

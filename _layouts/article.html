@@ -19,15 +19,5 @@ layout: default
 </div>
 
 {% if page.collapse_questions %}
-<!-- Must precede toc.js: collapse.js reparents the h3s the TOC is built from. -->
 <script src="/assets/js/collapse.js" defer></script>
 {% endif %}
-<!-- <script src="/assets/js/toc.js" defer></script> -->
-<script>
-  const bar = document.getElementById('progress-bar-horizontal');
-  window.addEventListener('scroll', () => {
-    const scrolled = window.scrollY;
-    const total = document.documentElement.scrollHeight - window.innerHeight;
-    bar.style.width = (scrolled / total * 100) + '%';
-  });
-</script>

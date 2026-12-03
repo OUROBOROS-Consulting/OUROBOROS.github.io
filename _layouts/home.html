@@ -15,45 +15,16 @@ layout: default
     <div class="c-grid c-grid--2" style="margin-top: var(--sem-spacing-xl);">
       <article class="c-card c-stack">
         <p class="rc-tag-chip">01 / Systems Engineering</p>
-        <h2 class="authority c-card-title">Automation That Works</h2>
+        <h2 class="authority c-card__title">Automation That Works</h2>
         <p class="text-s">Custom workflows, security-first architecture, and deterministic pipelines. We build what
           runs, not what looks good.</p>
       </article>
       <article class="c-card c-stack">
         <p class="rc-tag-chip">02 / The Identity Studio</p>
-        <h2 class="authority c-card-title">Design With Authority</h2>
+        <h2 class="authority c-card__title">Design With Authority</h2>
         <p class="text-s">High-concept branding and web design for those who need to carve psychological space, not just
           predict pixels.</p>
       </article>
-    </div>
-  </div>
-</section>
-
-<!-- ── Offers ────────────────────────────────────────────────────────────── -->
-<section id="services" class="c-section">
-  <div class="c-container">
-    <div class="c-stack">
-      <header class="c-stack">
-        <p class="rc-tag-chip">Selected Work</p>
-        <h2 class="text-s">Case Studies</h2>
-        <a href="{{ '/case-studies/' | relative_url }}" class="text-s">View All →</a>
-      </header>
-    </div>
-
-    <div class="c-grid c-grid--3" style="margin-top: var(--sem-spacing-xl);">
-      {% assign sorted_cases = site.case_studies | sort: "date" | reverse %}
-      {% assign featured_cases = sorted_cases | where: "featured", true %}
-      {% assign featured_case = featured_cases | first %}
-      {% assign remaining_cases = sorted_cases %}
-      {% assign remaining_limit = 2 %}
-      {% if featured_case %}
-      {% assign remaining_cases = sorted_cases | where_exp: "case", "case.featured != true" %}
-      {% assign remaining_limit = 1 %}
-      {% include content-card.html item=featured_case variant="home" summary=featured_case.description %}
-      {% endif %}
-      {% for case in remaining_cases limit: remaining_limit %}
-      {% include content-card.html item=case variant="home" summary=case.description %}
-      {% endfor %}
     </div>
   </div>
 </section>
@@ -69,19 +40,19 @@ layout: default
     <div class="c-grid c-grid--3" style="margin-top: var(--sem-spacing-xl);">
       <article class="c-card c-stack">
         <p class="rc-tag-chip">01 / Understand</p>
-        <h2 class="authority c-card-title">Start with the real problem</h2>
+        <h2 class="authority c-card__title">Start with the real problem</h2>
         <p class="text-s">We clarify what is getting in the way, what success would look like, and what constraints
           matter before choosing tools or scope.</p>
       </article>
       <article class="c-card c-stack">
         <p class="rc-tag-chip">02 / Choose</p>
-        <h2 class="authority c-card-title">Keep secrets inside your walls</h2>
+        <h2 class="authority c-card__title">Keep secrets inside your walls</h2>
         <p class="text-s">Choose where data is processed, limit what AI can access, and keep people responsible for the
           decisions.</p>
       </article>
       <article class="c-card c-stack">
         <p class="rc-tag-chip">03 / Hand off</p>
-        <h2 class="authority c-card-title">Leave you more capable</h2>
+        <h2 class="authority c-card__title">Leave you more capable</h2>
         <p class="text-s">Agreed deliverables include the context and documentation needed to understand, use, and
           maintain the work.</p>
       </article>
@@ -213,7 +184,7 @@ layout: default
       {% for metric in page.stats.metrics %}
       <div class="c-card c-stack">
         {% if metric.icon %}<i class="{{ metric.icon }} rc-tag-chip" aria-hidden="true"></i>{% endif %}
-        <span class="authority c-card-value">{{ metric.value }}</span>
+        <span class="authority c-card__value">{{ metric.value }}</span>
         <span class="text-s">{{ metric.note }}</span>
       </div>
       {% endfor %}

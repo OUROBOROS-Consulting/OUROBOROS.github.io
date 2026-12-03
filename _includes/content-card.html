@@ -5,20 +5,20 @@
 <div class="c-card c-stack">
   {% if label %}<p class="rc-tag-chip">{{ label }}</p>{% endif %}
   {% if item.work_type %}<p class="rc-tag-chip">{{ item.work_type }}</p>{% endif %}
-  <h3 class="authority c-card-title">{{ item.title }}</h3>
+  <h3 class="authority c-card__title">{{ item.title }}</h3>
   {% if include.card_type == "offer" %}
   <p class="text-s">{{ item.lede }}</p>
   <p class="text-s">{{ item.description }}</p>
   {% elsif summary %}
   <p class="text-s">{{ summary }}</p>
   {% endif %}
-  <a href="{{ item.url | relative_url }}" class="rc-tag-chip c-card-action">{{ include.link_label | default: "Read More" }} &rarr;</a>
+  <a href="{{ item.url | relative_url }}" class="rc-tag-chip c-card__action">{{ include.link_label | default: "Read More" }} &rarr;</a>
 </div>
 {% else %}
 <article class="c-card {{ include.card_class | default: 'c-card--framed' }}">
   {% if label %}<p class="rc-tag">{{ label }}</p>{% endif %}
   {% if item.work_type %}<p class="rc-tag">{{ item.work_type }}</p>{% endif %}
-  <h3 class="c-card-title">{{ item.title }}</h3>
+  <h3 class="c-card__title">{{ item.title }}</h3>
   {% if include.card_type == "offer" %}
   <p class="text-s">{{ item.lede }}</p>
   <p class="text-s">{{ item.description }}</p>
@@ -31,6 +31,6 @@
     {% for tag in item.tags %}<span class="rc-tag-chip">{{ tag }}</span>{% endfor %}
   </p>
   {% endif %}
-  <a href="{{ item.url | relative_url }}" class="c-card--framed__link">{{ include.link_label | default: "Read more" }} &rarr;</a>
+  <a href="{{ item.url | relative_url }}" class="c-card__link--framed">{{ include.link_label | default: "Read more" }} &rarr;</a>
 </article>
 {% endif %}

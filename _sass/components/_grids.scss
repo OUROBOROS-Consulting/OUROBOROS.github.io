@@ -12,6 +12,10 @@
   gap: var(--sem-spacing-sm);
 }
 
+.c-stack--md {
+  gap: var(--sem-spacing-md);
+}
+
 .c-stack--lg {
   gap: var(--sem-spacing-lg);
 }
@@ -58,14 +62,4 @@
 .c-grid--2,
 .c-grid--3 {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--site-card-grid-min-width)), 1fr));
-}
-
-/* Container */
-.c-container {
-  box-sizing: border-box;
-  width: 100%;
-  // max-width: 1200px;
-  min-width: 0;
-  margin: 0 auto;
-  padding: 0 var(--sem-spacing-lg);
 }

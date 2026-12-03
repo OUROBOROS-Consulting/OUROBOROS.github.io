@@ -129,7 +129,7 @@ layout: default
           <div class="playlist-carousel-slide" role="group"
             aria-label="Playlist {{ forloop.index }} of {{ _playlists.size }}">
             <div class="c-card">
-              <div class="c-card-formula__interior playlist-card">
+              <div class="playlist-card">
 
                 <!-- data-src (not src) → lazy-loaded by playlist-carousel.js -->
                 <iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="{{ pl.height | default: 450 }}"
@@ -141,7 +141,7 @@ layout: default
                 {% if pl.title or pl.description %}
                 <div class="playlist-meta">
                   {% if pl.title %}<h3 class="playlist-title">{{ pl.title }}</h3>{% endif %}
-                  {% if pl.description %}<p class="c-card--framed__desc">{{ pl.description }}</p>{% endif %}
+                  {% if pl.description %}<p class="c-card__desc--framed">{{ pl.description }}</p>{% endif %}
                 </div>
                 {% endif %}
 
@@ -173,7 +173,7 @@ layout: default
              link:        optional URL; omit or set "#" to hide the link
       ─────────────────────────────────────────────────────────────────── -->
       {% assign _items = site.data[section.data_source] %}
-      <div class="testimonials-grid">
+      <div class="c-testimonials-grid">
         {% for _item in _items %}
         <div class="c-card c-card--citation">
           <h3 class="bib-title">{{ _item.title }}</h3>
@@ -185,7 +185,7 @@ layout: default
             rel="noopener">View →</a>{% endif %}
         </div>
         {% endfor %}
-      </div><!-- /testimonials-grid -->
+      </div><!-- /c-testimonials-grid -->
 
       {% elsif section.bibtex_src %}
       <!-- ── BIBTEX REFERENCES ──────────────────────────────────────────
@@ -194,8 +194,8 @@ layout: default
            runtime, parses it, and injects styled bib-card elements.
            The `data-bibtex-src` attribute tells the script where to fetch.
       ─────────────────────────────────────────────────────────────────── -->
-      <div class="testimonials-grid" data-bibtex-src="{{ section.bibtex_src }}">
-        <p class="c-card--framed__desc">Loading references…</p>
+      <div class="c-testimonials-grid" data-bibtex-src="{{ section.bibtex_src }}">
+        <p class="c-card__desc--framed">Loading references…</p>
       </div>
 
       {% elsif section.html %}
@@ -218,7 +218,7 @@ layout: default
            body: "Single plain-text paragraph."  (simpler fallback)
       ─────────────────────────────────────────────────────────────────── -->
       <div class="c-card">
-        <div class="c-card-formula__interior">
+        <div>
           {% if section.body_paragraphs %}
           <!-- Each list item becomes its own Markdown-rendered block -->
           {% for paragraph in section.body_paragraphs %}

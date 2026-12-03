@@ -22,7 +22,6 @@ Install Ruby dependencies and run the Jekyll development server:
 
 ```bash
 bundle install
-npm install
 npm run dev
 ```
 
@@ -114,7 +113,7 @@ in `_data/`:
 
 - `_data/nav.yml` - primary navigation and active-path rules
 - `_data/audience.yml`, `availability.yml`, `offers.yml` - homepage and service content
-- `_data/team.yml`, `testimonials.yml`, `values.yml` - people and social proof
+- `_data/team.yml`, `_data/testimonials.yml` - people and social proof
 - `_data/tutorials.yml` - tutorial hub cards
 - `_data/psas.yml` - public-service announcement downloads
 - `_data/news_sources.yml`, `news.yml` - external headline configuration and generated items
@@ -146,6 +145,20 @@ primitives, semantic tokens, identity styles, layouts, and components.
 
 Do not redeclare design tokens in page stylesheets. Add reusable rules to
 `_sass/` and keep asset-backed page geometry in `assets/css/`.
+
+### CSS class names
+
+- Use a `c-` block prefix and BEM elements and modifiers for new or migrated
+  reusable components, for example `.c-card__title` and
+  `.c-card__desc--related`. Keep page-specific and data-specific namespaces
+  until those components are migrated.
+- Use the shared `.c-grid` and `.c-stack` layout classes instead of introducing
+  unprefixed alternatives such as `.grid` or `.stack`.
+- Keep page-specific names in their page namespace, such as
+  `.design-portfolio__approach`. Semantic typography classes such as
+  `.authority` and `.technical` are intentional exceptions.
+- When changing a component class, update its Sass selectors, templates,
+  content, and any JavaScript-generated markup together.
 
 ## JavaScript
 

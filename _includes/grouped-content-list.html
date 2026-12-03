@@ -8,7 +8,7 @@
     <h2 class="band-heading band-heading--compact">{{ group_name }}</h2>
     <span class="band-count">{{ group_items.size }} {% if group_items.size == 1 %}{{ include.singular_label }}{% else %}{{ include.plural_label }}{% endif %}</span>
   </div>
-  <div class="related-grid">
+  <div class="c-related-grid">
     {% for item in group_items %}
     {% include content-card.html
       item=item
