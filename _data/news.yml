@@ -2,42 +2,37 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-12-02
+generated: 2026-12-03
 sections:
   - id: ai
     title: "Artificial intelligence"
     blurb: "What the systems can actually do, who is deploying them, and what that costs the people on the receiving end."
     items:
-      - title: "US parents sue Google to ‘eliminate’ Gemini AI technology from schools"
-        url: "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
+      - title: "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas"
+        url: "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas"
+        source: "The Guardian"
+        date: 2026-12-03
+        summary: "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers..."
+      - title: "'Better safer than sorry': Bernie Sanders declares AI a ‘national emergency’ – video"
+        url: "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video"
         source: "The Guardian"
         date: 2026-12-02
-        summary: "Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence tools into..."
-      - title: "Threat of cyber-attacks today akin to that of war in 1939, head of UK financial regulator says"
-        url: "https://www.theguardian.com/technology/2026/dec/01/cyber-attacks-threat-nikhil-rathi-financial-conduct-authority"
+        summary: "Independent senator from Vermont declares AI to be a 'national emergency' on the US Senate floor on Wednesday amid mounting fears over the potential effect of the technology’s rapid development Continue reading..."
+      - title: "Bernie Sanders declares AI ‘national emergency’ in US Senate speech"
+        url: "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech"
         source: "The Guardian"
-        date: 2026-12-01
-        summary: "Nikhil Rathi says financial sector could be at risk because public authorities and banks have delayed building proper defences The boss of the UK’s financial regulator has likened the growing threat from cyber-attacks..."
-      - title: "Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns"
-        url: "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs"
+        date: 2026-12-02
+        summary: "Independent senator urges pause on advanced AI systems as the industry’s own leaders call for safeguards on development Bernie Sanders declared AI to be a “national emergency” on the floor of the US Senate on Wednesday..."
+      - title: "Britons should open two bank accounts in case of AI cyber-attacks, says minister"
+        url: "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
         source: "The Guardian"
-        date: 2026-12-01
-        summary: "AI advances in math and cryptography challenge what humans thought was possible, while a new Whitney exhibition explores the history of internet art This was originally published in TechScape, a newsletter about how..."
-      - title: "California’s consumer czar Rohit Chopra is coming for the chatbots"
-        url: "https://www.theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai"
+        date: 2026-12-02
+        summary: "Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselves against the risk of..."
+      - title: "‘A line in the sand’: how Andy Burnham woke up to AI risks"
+        url: "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards"
         source: "The Guardian"
-        date: 2026-12-01
-        summary: "Former CFPB chief discusses his new role as the state’s top consumer regulator, oversight of AI and why consumers feel powerless against corporations Rohit Chopra knows a thing or two about fighting for consumers. As..."
-      - title: "AI experts to be embedded around England to link up public services"
-        url: "https://www.theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services"
-        source: "The Guardian"
-        date: 2026-12-01
-        summary: "Government hands five towns £2.5m to share data more quickly and better protect vulnerable people AI data scientists will be embedded around the country to design tools to join up health, housing and welfare services in..."
-      - title: "Canada warns some public websites may go offline after detecting AI enabled cyber attack"
-        url: "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
-        source: "The Guardian"
-        date: 2026-12-01
-        summary: "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its..."
+        date: 2026-12-02
+        summary: "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI..."
       - title: "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
         url: "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
         source: "Ars Technica"
@@ -48,11 +43,6 @@ sections:
         source: "Ars Technica"
         date: 2026-11-20
         summary: "Test using prompts with unique, trackable secrets proves that data doesn't stay private."
-      - title: "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert"
-        url: "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/"
-        source: "Ars Technica"
-        date: 2026-11-19
-        summary: "Lawsuit: Over 99% of school system’s AI gun alerts were false positives."
   - id: coercive-control
     title: "Coercive control and technology-facilitated abuse"
     blurb: "Surveillance inside relationships, stalkerware, and the safety practice built around both."
@@ -121,6 +111,11 @@ sections:
     title: "Institutional accountability"
     blurb: "Reporting on what institutions do to the people who depend on them, and on the records that prove it."
     items:
+      - title: "An author has published 137 letters this year. Now two journals are investigating"
+        url: "https://retractionwatch.com/2026/12/02/journals-investigating-letters-to-editor-vijayasimha/"
+        source: "Retraction Watch"
+        date: 2026-12-02
+        summary: "Is publishing a letter to the editor every other day, on average, for the first nine months of 2026 a lot? One researcher thinks so. A professor at a university in India, who wishes to remain anonymous for fear of..."
       - title: "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults"
         url: "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter"
         source: "ProPublica"
@@ -151,11 +146,6 @@ sections:
         source: "Retraction Watch"
         date: 2026-11-25
         summary: "Sandra Binning feels like she’s “being dragged back 10 years to a time in our careers that was honestly very, very difficult.” A fish ecologist at the University of Montreal, Binning was part of a group of scientists..."
-      - title: "Guest post: 20 years later, reflections on the retracted Lancet case report about codeine use and breastfeeding"
-        url: "https://retractionwatch.com/2026/11/24/guest-post-parvaz-madadi-reflections-lancet-case-report-codeine-breastfeeding/"
-        source: "Retraction Watch"
-        date: 2026-11-24
-        summary: "In 2005, Parvaz Madadi was a graduate student in pharmacology and toxicology at Western University in London, Ontario, studying under Gideon Koren, a once-renowned pediatrician and pharmacologist who would later resign..."
       - title: "If They Call 911 About Domestic Abuse, Will They Be Deported?"
         url: "https://www.propublica.org/article/immigration-domestic-violence"
         source: "ProPublica"
@@ -170,11 +160,31 @@ sections:
     title: "Privacy and surveillance"
     blurb: "Data brokers, monitoring, and the law that does or does not restrain them."
     items:
+      - title: "Lawmakers Probe Data Security at ID Verification Firms"
+        url: "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+        source: "Krebs on Security"
+        date: 2026-12-02
+        summary: "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than..."
       - title: "So You’ve Heard About Flock. Now What? 🤔"
         url: "https://www.eff.org/deeplinks/2026/11/so-youve-heard-about-flock-now-what"
         source: "EFF Deeplinks"
         date: 2026-11-30
         summary: "Automated license plate readers (ALPRs) are quietly turning public roads into surveillance checkpoints. Every passing car gets photographed, logged, and stored in order to build a record of where the driving public goes..."
+      - title: "NetChoice Destined to Lose New Lawsuits Against Vermont Age-Appropriate Design Code, New York SAFE for Kids"
+        url: "https://epic.org/netchoice-destined-to-lose-new-lawsuits-against-vermont-age-appropriate-design-code-new-york-safe-for-kids/"
+        source: "EPIC"
+        date: 2026-11-25
+        summary: "The new suits recycle many of NetChoice’s tired old litigation tactics and depend on a slew of arguments the Supreme Court and other federal courts have repeatedly rejected."
+      - title: "EPIC Sues ODNI for FISC Opinion Describing “Major Compliance Problems” With Section 702"
+        url: "https://epic.org/epic-sues-odni-for-fisc-opinion-describing-major-compliance-problems-with-section-702/"
+        source: "EPIC"
+        date: 2026-11-25
+        summary: "The FISC order is the only legal document keeping the surveillance program alive, and the administration and certain members of Congress feel a new pressure to reauthorize this intrusive surveillance authority as the..."
+      - title: "EPIC Calls on State Department to Abandon Plans to Repurpose Passport Data for Voter Verification"
+        url: "https://epic.org/epic-calls-on-state-department-to-abandon-plans-to-repurpose-passport-data-for-voter-verification/"
+        source: "EPIC"
+        date: 2026-11-25
+        summary: "On Monday, EPIC submitted comments to the U.S. State Department to oppose the proposed sharing of data held in the Passport Services Records to various government agencies and some unspecified non-profit organizations..."
       - title: "EFF to Congress: Mass Surveillance Is Too Important to Shove into Must-Pass Bill"
         url: "https://www.eff.org/deeplinks/2026/11/eff-congress-mass-surveillance-too-important-shove-must-pass-bill"
         source: "EFF Deeplinks"
@@ -195,16 +205,6 @@ sections:
         source: "EPIC"
         date: 2026-11-19
         summary: "The redacted report explores SS7 vulnerabilities, a telecommunication protocol known to have significant security weaknesses."
-      - title: "CISA Report Obtained by EPIC Confirms Critical Vulnerabilities in U.S. Telecommunication Networks"
-        url: "https://epic.org/cisa-report-obtained-by-epic-confirms-critical-vulnerabilities-in-u-s-telecommunication-networks/"
-        source: "EPIC"
-        date: 2026-11-19
-        summary: "Today, EPIC released a report obtained through a Freedom of Information Act (FOIA) lawsuit that the Cybersecurity and Infrastructure Security Agency (CISA) tried to keep from the American public."
-      - title: "DAME Magazine: How Data Brokers Are Putting Stalking Victims in Danger"
-        url: "https://epic.org/dame-magazine-how-data-brokers-are-putting-stalking-victims-in-danger/"
-        source: "EPIC"
-        date: 2026-11-18
-        summary: "“Data brokers frequently claim that they’re doing nothing wrong since the data they aggregate and sell is public information. Many privacy experts disagree.” “’Data brokers shouldn’t be able to use the excuse that they..."
       - title: "Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes"
         url: "https://www.eff.org/deeplinks/2026/11/surveillance-isnt-safety-comic-about-organizing-against-surveillance"
         source: "EFF Deeplinks"
@@ -220,13 +220,3 @@ sections:
         source: "EFF Deeplinks"
         date: 2026-11-16
         summary: "Amazon Ring has finally announced their long-dreaded indoor drone , a small flying surveillance device connected to their security suite of products that can fly around your house filming and recording things. The..."
-      - title: "Presenting 'Desire Lines: Encoding Queer Digital Futures'"
-        url: "https://www.eff.org/deeplinks/2026/11/presenting-desire-lines-encoding-queer-digital-futures"
-        source: "EFF Deeplinks"
-        date: 2026-11-06
-        summary: "What does the digital future look like? Who gets to imagine it, shape it, and make it real? Building a freer, more inclusive digital age requires not only challenging systems of surveillance and control, but also making..."
-      - title: "Want to Rent an Internet Address at the White House?"
-        url: "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/"
-        source: "Krebs on Security"
-        date: 2026-11-05
-        summary: "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of..."
