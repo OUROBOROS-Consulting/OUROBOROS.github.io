@@ -2,47 +2,57 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-12-03
+generated: 2026-12-04
 sections:
   - id: ai
     title: "Artificial intelligence"
     blurb: "What the systems can actually do, who is deploying them, and what that costs the people on the receiving end."
     items:
-      - title: "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas"
-        url: "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas"
+      - title: "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan"
+        url: "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace"
+        source: "The Guardian"
+        date: 2026-12-04
+        summary: "Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leaders Government officials are scrambling to update Andy Burnham’s 10-year plan to include more policy on..."
+      - title: "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland"
+        url: "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai"
+        source: "The Guardian"
+        date: 2026-12-04
+        summary: "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity As marketing strategies go, it’s certainly bold. This week, yet another tech..."
+      - title: "From global regulation to ‘kill switch’: five ways the world could rein in AI"
+        url: "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch"
+        source: "The Guardian"
+        date: 2026-12-04
+        summary: "As protests against the technology grow around the globe, here are some of the options for curbing its development Protesters will lead a “march against the machines” in London on Saturday as concerns mount over the..."
+      - title: "What’s next for Nvidia and its beleaguered CEO Jensen Huang?"
+        url: "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next"
+        source: "The Guardian"
+        date: 2026-12-04
+        summary: "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled..."
+      - title: "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’"
+        url: "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation"
+        source: "The Guardian"
+        date: 2026-12-04
+        summary: "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda Even as some AI safety researchers call unrestricted artificial..."
+      - title: "Amazon tightens safety rules after AI toys teach kids about knives and sex"
+        url: "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+        source: "Ars Technica"
+        date: 2026-12-03
+        summary: "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
+      - title: "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing"
+        url: "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
+        source: "Ars Technica"
+        date: 2026-12-03
+        summary: "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says."
+      - title: "Has AI cracked encryption? - The Latest"
+        url: "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest"
         source: "The Guardian"
         date: 2026-12-03
-        summary: "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers..."
-      - title: "'Better safer than sorry': Bernie Sanders declares AI a ‘national emergency’ – video"
-        url: "https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video"
-        source: "The Guardian"
-        date: 2026-12-02
-        summary: "Independent senator from Vermont declares AI to be a 'national emergency' on the US Senate floor on Wednesday amid mounting fears over the potential effect of the technology’s rapid development Continue reading..."
-      - title: "Bernie Sanders declares AI ‘national emergency’ in US Senate speech"
-        url: "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech"
-        source: "The Guardian"
-        date: 2026-12-02
-        summary: "Independent senator urges pause on advanced AI systems as the industry’s own leaders call for safeguards on development Bernie Sanders declared AI to be a “national emergency” on the floor of the US Senate on Wednesday..."
-      - title: "Britons should open two bank accounts in case of AI cyber-attacks, says minister"
-        url: "https://www.theguardian.com/money/2026/dec/02/britons-open-two-bank-accounts-ai-cyber-attacks"
-        source: "The Guardian"
-        date: 2026-12-02
-        summary: "Kanishka Narayan urges public to protect themselves financially, after government warnings to stock up on food and water Britons should consider having two bank accounts to protect themselves against the risk of..."
-      - title: "‘A line in the sand’: how Andy Burnham woke up to AI risks"
-        url: "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards"
-        source: "The Guardian"
-        date: 2026-12-02
-        summary: "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI..."
+        summary: "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence..."
       - title: "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
         url: "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
         source: "Ars Technica"
         date: 2026-11-30
         summary: "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
-      - title: "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced."
-        url: "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
-        source: "Ars Technica"
-        date: 2026-11-20
-        summary: "Test using prompts with unique, trackable secrets proves that data doesn't stay private."
   - id: coercive-control
     title: "Coercive control and technology-facilitated abuse"
     blurb: "Surveillance inside relationships, stalkerware, and the safety practice built around both."
@@ -111,6 +121,11 @@ sections:
     title: "Institutional accountability"
     blurb: "Reporting on what institutions do to the people who depend on them, and on the records that prove it."
     items:
+      - title: "Group gets second retraction of work on cardiac stem cell therapy"
+        url: "https://retractionwatch.com/2026/12/03/second-retraction-cardiac-stem-cell-therapy/"
+        source: "Retraction Watch"
+        date: 2026-12-03
+        summary: "A BMC journal has retracted a study that appeared to show the benefits of cardiac stem cell therapy. The move comes over a year after a scientific sleuth first raised concerns about the study’s medical interventions and..."
       - title: "An author has published 137 letters this year. Now two journals are investigating"
         url: "https://retractionwatch.com/2026/12/02/journals-investigating-letters-to-editor-vijayasimha/"
         source: "Retraction Watch"
@@ -141,21 +156,11 @@ sections:
         source: "Retraction Watch"
         date: 2026-11-27
         summary: "Jane Medwell received a message from a student one day in June of this year: Did Medwell know her 2007 paper on handwriting had been republished? That was news to her. Medwell read the paper and found it was nearly..."
-      - title: "Third retraction for former marine ecologist could ‘reopen wounds’ in decade-long scientific dispute"
-        url: "https://retractionwatch.com/2026/11/25/third-retraction-former-marine-ecologist-ocean-acidification-fish-behavior/"
-        source: "Retraction Watch"
-        date: 2026-11-25
-        summary: "Sandra Binning feels like she’s “being dragged back 10 years to a time in our careers that was honestly very, very difficult.” A fish ecologist at the University of Montreal, Binning was part of a group of scientists..."
       - title: "If They Call 911 About Domestic Abuse, Will They Be Deported?"
         url: "https://www.propublica.org/article/immigration-domestic-violence"
         source: "ProPublica"
         date: 2026-11-23
         summary: "The post If They Call 911 About Domestic Abuse, Will They Be Deported? appeared first on ProPublica ."
-      - title: "A Texas Police Department Got $100K After a Single Immigration Arrest. It Stands to Earn Much More."
-        url: "https://www.propublica.org/article/texas-287g-immigration-police-department-money"
-        source: "ProPublica"
-        date: 2026-11-20
-        summary: "The post A Texas Police Department Got $100K After a Single Immigration Arrest. It Stands to Earn Much More. appeared first on ProPublica ."
   - id: privacy
     title: "Privacy and surveillance"
     blurb: "Data brokers, monitoring, and the law that does or does not restrain them."
@@ -170,41 +175,41 @@ sections:
         source: "EFF Deeplinks"
         date: 2026-11-30
         summary: "Automated license plate readers (ALPRs) are quietly turning public roads into surveillance checkpoints. Every passing car gets photographed, logged, and stored in order to build a record of where the driving public goes..."
+      - title: "LawFold: Homeland Security Citizenship Data Lawsuit: SAVE Ruling"
+        url: "https://epic.org/lawfold-homeland-security-citizenship-data-lawsuit-save-ruling/"
+        source: "EPIC"
+        date: 2026-11-28
+        summary: "“The case was filed on September 30, 2025 in the U.S. District Court for the District of Columbia (No. 1:25-cv-03501) and assigned to Judge Sparkle L. Sooknanan. The plaintiffs are the League of Women Voters, its..."
+      - title: "PPC Land: US surveillance ruling 72 days overdue for release, privacy group EPIC sues"
+        url: "https://epic.org/ppc-land-us-surveillance-ruling-72-days-overdue-for-release-privacy-group-epic-sues/"
+        source: "EPIC"
+        date: 2026-11-28
+        summary: "“The Electronic Privacy Information Center sued the Office of the Director of National Intelligence on November 24, 2026, in the US District Court for the District of Columbia, seeking a court order forcing the release..."
+      - title: "CNN: I let Siri listen to my conversations for weeks. Here’s what it got right — and very wrong"
+        url: "https://epic.org/cnn-i-let-siri-listen-to-my-conversations-for-weeks-heres-what-it-got-right-and-very-wrong/"
+        source: "EPIC"
+        date: 2026-11-27
+        summary: "“How do you make a personal assistant that knows more about you while still preserving privacy?” “It may be impossible to do both, according to Calli Schroeder,director of the AI and human rights program at the..."
+      - title: "Wisevoter: Groups Urge FTC to Probe YouTube Ads to Kids"
+        url: "https://epic.org/wisevoter-groups-urge-ftc-to-probe-youtube-ads-to-kids/"
+        source: "EPIC"
+        date: 2026-11-26
+        summary: "“On August 23, 2023, Fairplay, the Center for Digital Democracy, Common Sense Media and the Electronic Privacy Information Center submitted a 92-page request asking the Federal Trade Commission to investigate YouTube’s..."
       - title: "NetChoice Destined to Lose New Lawsuits Against Vermont Age-Appropriate Design Code, New York SAFE for Kids"
         url: "https://epic.org/netchoice-destined-to-lose-new-lawsuits-against-vermont-age-appropriate-design-code-new-york-safe-for-kids/"
         source: "EPIC"
         date: 2026-11-25
         summary: "The new suits recycle many of NetChoice’s tired old litigation tactics and depend on a slew of arguments the Supreme Court and other federal courts have repeatedly rejected."
-      - title: "EPIC Sues ODNI for FISC Opinion Describing “Major Compliance Problems” With Section 702"
-        url: "https://epic.org/epic-sues-odni-for-fisc-opinion-describing-major-compliance-problems-with-section-702/"
+      - title: "The Washington Times: Grocery stores roll out digital price tags as fears of surveillance pricing grow"
+        url: "https://epic.org/the-washington-times-grocery-stores-roll-out-digital-price-tags-as-fears-of-surveillance-pricing-grow/"
         source: "EPIC"
         date: 2026-11-25
-        summary: "The FISC order is the only legal document keeping the surveillance program alive, and the administration and certain members of Congress feel a new pressure to reauthorize this intrusive surveillance authority as the..."
-      - title: "EPIC Calls on State Department to Abandon Plans to Repurpose Passport Data for Voter Verification"
-        url: "https://epic.org/epic-calls-on-state-department-to-abandon-plans-to-repurpose-passport-data-for-voter-verification/"
-        source: "EPIC"
-        date: 2026-11-25
-        summary: "On Monday, EPIC submitted comments to the U.S. State Department to oppose the proposed sharing of data held in the Passport Services Records to various government agencies and some unspecified non-profit organizations..."
+        summary: "“’The widespread availability of vast troves of personal data about consumers and advanced algorithms allows retailers to infer the prices individual consumers are willing to pay and make surveillance pricing a..."
       - title: "EFF to Congress: Mass Surveillance Is Too Important to Shove into Must-Pass Bill"
         url: "https://www.eff.org/deeplinks/2026/11/eff-congress-mass-surveillance-too-important-shove-must-pass-bill"
         source: "EFF Deeplinks"
         date: 2026-11-20
         summary: "In June 2026, the surveillance authority Section 702 of FISA expired absent a consensus among lawmakers over the terms of its reauthorization . Now, with the program set to truly turn off within the next few months..."
-      - title: "Politico: US knew of ‘perilous’ telco vulnerabilities years before Salt Typhoon hacks"
-        url: "https://epic.org/politico-us-knew-of-perilous-telco-vulnerabilities-years-before-salt-typhoon-hacks/"
-        source: "EPIC"
-        date: 2026-11-19
-        summary: "“’Unlawfully acquired data, coupled with the malicious access to U.S. networks, combine to create the largest threat vector to those tasked with protecting U.S. subscribers’ communications and their security,’ said the..."
-      - title: "Nextgov/FCW: Wyden, Tillis plan holds on Trump’s CISA nominee after Jan. 6 remarks"
-        url: "https://epic.org/nextgov-fcw-wyden-tillis-plan-holds-on-trumps-cisa-nominee-after-jan-6-remarks/"
-        source: "EPIC"
-        date: 2026-11-19
-        summary: "“Wyden previously announced a hold for Plankey, on grounds that CISA had not disclosed the contents of an unclassified 2022 report that outlined security vulnerabilities in the U.S. telecom sector. That report was made..."
-      - title: "PRESS RELEASE: EPIC acquires Signaling System Seven (SS7) security assessment report after two-year FOIA battle"
-        url: "https://epic.org/press-release-epic-acquires-signaling-system-seven-ss7-security-assessment-report-after-two-year-foia-battle-2/"
-        source: "EPIC"
-        date: 2026-11-19
-        summary: "The redacted report explores SS7 vulnerabilities, a telecommunication protocol known to have significant security weaknesses."
       - title: "Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes"
         url: "https://www.eff.org/deeplinks/2026/11/surveillance-isnt-safety-comic-about-organizing-against-surveillance"
         source: "EFF Deeplinks"
