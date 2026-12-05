@@ -2,12 +2,37 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-12-04
+generated: 2026-12-05
 sections:
   - id: ai
     title: "Artificial intelligence"
     blurb: "What the systems can actually do, who is deploying them, and what that costs the people on the receiving end."
     items:
+      - title: "‘Unified across the political spectrum’: protesters march in London to demand AI regulation"
+        url: "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+        source: "The Guardian"
+        date: 2026-12-05
+        summary: "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to..."
+      - title: "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare"
+        url: "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+        source: "The Guardian"
+        date: 2026-12-05
+        summary: "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of..."
+      - title: "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia"
+        url: "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next"
+        source: "The Guardian"
+        date: 2026-12-04
+        summary: "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled..."
+      - title: "Ars Live: How to make sure AI benefits society"
+        url: "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+        source: "Ars Technica"
+        date: 2026-12-04
+        summary: "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+      - title: "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously"
+        url: "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously"
+        source: "The Guardian"
+        date: 2026-12-04
+        summary: "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he..."
       - title: "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan"
         url: "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace"
         source: "The Guardian"
@@ -18,21 +43,6 @@ sections:
         source: "The Guardian"
         date: 2026-12-04
         summary: "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity As marketing strategies go, it’s certainly bold. This week, yet another tech..."
-      - title: "From global regulation to ‘kill switch’: five ways the world could rein in AI"
-        url: "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch"
-        source: "The Guardian"
-        date: 2026-12-04
-        summary: "As protests against the technology grow around the globe, here are some of the options for curbing its development Protesters will lead a “march against the machines” in London on Saturday as concerns mount over the..."
-      - title: "What’s next for Nvidia and its beleaguered CEO Jensen Huang?"
-        url: "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next"
-        source: "The Guardian"
-        date: 2026-12-04
-        summary: "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled..."
-      - title: "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’"
-        url: "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation"
-        source: "The Guardian"
-        date: 2026-12-04
-        summary: "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda Even as some AI safety researchers call unrestricted artificial..."
       - title: "Amazon tightens safety rules after AI toys teach kids about knives and sex"
         url: "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
         source: "Ars Technica"
@@ -43,11 +53,6 @@ sections:
         source: "Ars Technica"
         date: 2026-12-03
         summary: "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says."
-      - title: "Has AI cracked encryption? - The Latest"
-        url: "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest"
-        source: "The Guardian"
-        date: 2026-12-03
-        summary: "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank accounts and national intelligence..."
       - title: "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
         url: "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
         source: "Ars Technica"
@@ -121,6 +126,11 @@ sections:
     title: "Institutional accountability"
     blurb: "Reporting on what institutions do to the people who depend on them, and on the records that prove it."
     items:
+      - title: "Journal’s investigation into paper finds modern text in images “produced” in mid-20th century"
+        url: "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/"
+        source: "Retraction Watch"
+        date: 2026-12-04
+        summary: "The sharp lens of a font detective has exposed typographic anachronisms in an article claiming to recount a work program from post-World War II Italy – leading to its retraction. The 2019 paper by University of..."
       - title: "Group gets second retraction of work on cardiac stem cell therapy"
         url: "https://retractionwatch.com/2026/12/03/second-retraction-cardiac-stem-cell-therapy/"
         source: "Retraction Watch"
@@ -151,16 +161,6 @@ sections:
         source: "Retraction Watch"
         date: 2026-11-30
         summary: "The Journal of Cellular Biochemistry has retracted a 2019 study on erectile dysfunction in diabetic rats for using images that appear in “many different articles by different author groups.” And 19 of those 23 different..."
-      - title: "‘Shameless cheating’: Near-identical version of handwriting essay published years later"
-        url: "https://retractionwatch.com/2026/11/27/shameless-cheating-near-identical-version-of-handwriting-essay-published-years-later/"
-        source: "Retraction Watch"
-        date: 2026-11-27
-        summary: "Jane Medwell received a message from a student one day in June of this year: Did Medwell know her 2007 paper on handwriting had been republished? That was news to her. Medwell read the paper and found it was nearly..."
-      - title: "If They Call 911 About Domestic Abuse, Will They Be Deported?"
-        url: "https://www.propublica.org/article/immigration-domestic-violence"
-        source: "ProPublica"
-        date: 2026-11-23
-        summary: "The post If They Call 911 About Domestic Abuse, Will They Be Deported? appeared first on ProPublica ."
   - id: privacy
     title: "Privacy and surveillance"
     blurb: "Data brokers, monitoring, and the law that does or does not restrain them."
