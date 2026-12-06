@@ -2,12 +2,22 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-12-05
+generated: 2026-12-06
 sections:
   - id: ai
     title: "Artificial intelligence"
     blurb: "What the systems can actually do, who is deploying them, and what that costs the people on the receiving end."
     items:
+      - title: "UK business secretary rejects calls for new law to regulate AI"
+        url: "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
+        source: "The Guardian"
+        date: 2026-12-06
+        summary: "Jonathan Reynolds says move would put British access to cutting-edge technology being developed abroad at risk The business secretary has rejected calls for a new law to regulate artificial intelligence after a series..."
+      - title: "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy"
+        url: "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+        source: "The Guardian"
+        date: 2026-12-06
+        summary: "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on..."
       - title: "‘Unified across the political spectrum’: protesters march in London to demand AI regulation"
         url: "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
         source: "The Guardian"
@@ -33,16 +43,6 @@ sections:
         source: "The Guardian"
         date: 2026-12-04
         summary: "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he..."
-      - title: "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan"
-        url: "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace"
-        source: "The Guardian"
-        date: 2026-12-04
-        summary: "Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leaders Government officials are scrambling to update Andy Burnham’s 10-year plan to include more policy on..."
-      - title: "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland"
-        url: "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai"
-        source: "The Guardian"
-        date: 2026-12-04
-        summary: "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity As marketing strategies go, it’s certainly bold. This week, yet another tech..."
       - title: "Amazon tightens safety rules after AI toys teach kids about knives and sex"
         url: "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
         source: "Ars Technica"
@@ -62,6 +62,11 @@ sections:
     title: "Coercive control and technology-facilitated abuse"
     blurb: "Surveillance inside relationships, stalkerware, and the safety practice built around both."
     items:
+      - title: "Several recent cases of filicide have experts worried. Why does a parent kill their own child?"
+        url: "https://www.theguardian.com/australia-news/2026/dec/06/filicide-rates-are-increasing-in-australia-but-why-does-a-parent-kill-their-own-child"
+        source: "The Guardian"
+        date: 2026-12-05
+        summary: "While the long-term trend is down, experts say a recent uptick is cases may be down to Covid-related social isolation and cost of living pressures Get our breaking news email , free app or daily news podcast On the..."
       - title: "Update to NHS guidelines aims to identify more victims of domestic abuse"
         url: "https://www.theguardian.com/society/2026/dec/01/update-nhs-guidelines-domestic-abuse"
         source: "The Guardian"
@@ -87,11 +92,6 @@ sections:
         source: "The Guardian"
         date: 2026-11-22
         summary: "Readers respond to articles on relationships and the age of consent Regarding Polly Hudson’s article ( At 17, I dated a 36-year-old. That decision looks very different to me now, 15 November ), I met and lived with a..."
-      - title: "Joanne Young’s faith in justice system is sign of real change, but courts are still catching up"
-        url: "https://www.theguardian.com/society/2026/nov/20/joanne-young-faith-in-the-justice-system-changes-but-courts-still-catching-up"
-        source: "The Guardian"
-        date: 2026-11-20
-        summary: "Young’s abusers were convicted through suspect-centric prosecution, though much more needs to be done for victims Hope can be found in the darkest of places. Joanne Young stood outside Winchester crown court on Thursday..."
       - title: "Tech Summit 2026"
         url: "https://www.techsafety.org/blog/tech-summit-2026"
         source: "NNEDV Safety Net"
