@@ -2,12 +2,27 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-12-06
+generated: 2026-12-07
 sections:
   - id: ai
     title: "Artificial intelligence"
     blurb: "What the systems can actually do, who is deploying them, and what that costs the people on the receiving end."
     items:
+      - title: "Is this what life in wartime looks like? | Brief letters"
+        url: "https://www.theguardian.com/technology/2026/dec/07/is-this-what-life-in-wartime-looks-like"
+        source: "The Guardian"
+        date: 2026-12-07
+        summary: "Britain under attack | Hedgehogs in New Zealand | Britain’s terroir | On specs | Table chat The Guardian has reported a huge increase in defence spending , the government is telling us to stock up on food and..."
+      - title: "Ars Live: How to make sure AI benefits society"
+        url: "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+        source: "Ars Technica"
+        date: 2026-12-07
+        summary: "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
+      - title: "French out, AI in? What to teach kids in 2026 – podcast"
+        url: "https://www.theguardian.com/news/audio/2026/dec/07/french-out-ai-in-what-to-teach-kids-in-2026-podcast"
+        source: "The Guardian"
+        date: 2026-12-07
+        summary: "Education editor, Richard Adams, reports on the government’s proposed changes to the national curriculum in England Rarely can proposed changes to a school curriculum have prompted so much rage. “I choose my words very..."
       - title: "UK business secretary rejects calls for new law to regulate AI"
         url: "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai"
         source: "The Guardian"
@@ -28,21 +43,6 @@ sections:
         source: "The Guardian"
         date: 2026-12-05
         summary: "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of..."
-      - title: "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia"
-        url: "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next"
-        source: "The Guardian"
-        date: 2026-12-04
-        summary: "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congress A committee of US senators grilled..."
-      - title: "Ars Live: How to make sure AI benefits society"
-        url: "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
-        source: "Ars Technica"
-        date: 2026-12-04
-        summary: "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
-      - title: "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously"
-        url: "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously"
-        source: "The Guardian"
-        date: 2026-12-04
-        summary: "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conference in Silicon Valley last month when he..."
       - title: "Amazon tightens safety rules after AI toys teach kids about knives and sex"
         url: "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
         source: "Ars Technica"
@@ -62,11 +62,16 @@ sections:
     title: "Coercive control and technology-facilitated abuse"
     blurb: "Surveillance inside relationships, stalkerware, and the safety practice built around both."
     items:
-      - title: "Several recent cases of filicide have experts worried. Why does a parent kill their own child?"
+      - title: "‘Sport gives you the courage to forget what happened before’ – photo essay"
+        url: "https://www.theguardian.com/sport/2026/dec/07/sport-women-survivors-domestic-violence-france-quadrathlon"
+        source: "The Guardian"
+        date: 2026-12-07
+        summary: "The Women Quadrathlon is a project in France to help domestic and sexual violence survivors heal through sports. Since January, photographer Adrienne and Adele Surprenant have followed some of the programme’s..."
+      - title: "Several cases of filicide have experts worried. Why does a parent kill their own child?"
         url: "https://www.theguardian.com/australia-news/2026/dec/06/filicide-rates-are-increasing-in-australia-but-why-does-a-parent-kill-their-own-child"
         source: "The Guardian"
         date: 2026-12-05
-        summary: "While the long-term trend is down, experts say a recent uptick is cases may be down to Covid-related social isolation and cost of living pressures Get our breaking news email , free app or daily news podcast On the..."
+        summary: "While the long-term trend is down, experts say an uptick is cases may be down to Covid-related social isolation and cost-of-living pressures Get our breaking news email , free app or daily news podcast On the afternoon..."
       - title: "Update to NHS guidelines aims to identify more victims of domestic abuse"
         url: "https://www.theguardian.com/society/2026/dec/01/update-nhs-guidelines-domestic-abuse"
         source: "The Guardian"
@@ -87,11 +92,6 @@ sections:
         source: "The Guardian"
         date: 2026-11-23
         summary: "Exclusive: Alarming report reveals how tracking and monitoring functions and digital key access have been used to facilitate abuse Get our breaking news email , free app or daily news podcast Earlier this year a man in..."
-      - title: "An age gap isn’t always a problem, partner abuse is | Letters"
-        url: "https://www.theguardian.com/lifeandstyle/2026/nov/22/an-age-gap-isnt-always-a-problem-partner-abuse-is"
-        source: "The Guardian"
-        date: 2026-11-22
-        summary: "Readers respond to articles on relationships and the age of consent Regarding Polly Hudson’s article ( At 17, I dated a 36-year-old. That decision looks very different to me now, 15 November ), I met and lived with a..."
       - title: "Tech Summit 2026"
         url: "https://www.techsafety.org/blog/tech-summit-2026"
         source: "NNEDV Safety Net"
@@ -126,6 +126,11 @@ sections:
     title: "Institutional accountability"
     blurb: "Reporting on what institutions do to the people who depend on them, and on the records that prove it."
     items:
+      - title: "Elsevier journal previously targeted by paper mills has retracted 136 papers this year"
+        url: "https://retractionwatch.com/2026/12/07/biomedicine-pharmacotherapy-elsevier-journal-paper-mills-retracted-136-papers-this-year/"
+        source: "Retraction Watch"
+        date: 2026-12-07
+        summary: "Biomedicine and Pharmacotherapy has retracted 136 papers this year — the result of a “comprehensive review” of the journal’s contents by the research integrity team at Elsevier, which publishes the journal. “The review..."
       - title: "Journal’s investigation into paper finds modern text in images “produced” in mid-20th century"
         url: "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/"
         source: "Retraction Watch"
@@ -156,15 +161,15 @@ sections:
         source: "Retraction Watch"
         date: 2026-11-30
         summary: "When Jennifer Byrne looked at a recently retracted paper on a common form of liver cancer, SMMC-7721, the main cell line used in the study, jumped out at her. As a cancer biologist, Byrne is deeply familiar with..."
-      - title: "‘Electrophoresis porn’: Images from erectile dysfunction study appear in 23 unrelated papers"
-        url: "https://retractionwatch.com/2026/11/30/electrophoresis-porn-images-from-erectile-dysfunction-study-appear-in-23-unrelated-papers/"
-        source: "Retraction Watch"
-        date: 2026-11-30
-        summary: "The Journal of Cellular Biochemistry has retracted a 2019 study on erectile dysfunction in diabetic rats for using images that appear in “many different articles by different author groups.” And 19 of those 23 different..."
   - id: privacy
     title: "Privacy and surveillance"
     blurb: "Data brokers, monitoring, and the law that does or does not restrain them."
     items:
+      - title: "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless"
+        url: "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable"
+        source: "EFF Deeplinks"
+        date: 2026-12-07
+        summary: "While surveillance is widespread in public spaces , most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within..."
       - title: "Lawmakers Probe Data Security at ID Verification Firms"
         url: "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
         source: "Krebs on Security"
@@ -220,8 +225,3 @@ sections:
         source: "EFF Deeplinks"
         date: 2026-11-18
         summary: "Do automated license plate readers (ALPRs) have any place in our communities? That question has been a hot topic in city council meetings , community conversations , and news coverage around the country for months. This..."
-      - title: "Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy"
-        url: "https://www.eff.org/deeplinks/2026/11/amazon-rings-new-indoor-surveillance-drone-not-compatible-privacy"
-        source: "EFF Deeplinks"
-        date: 2026-11-16
-        summary: "Amazon Ring has finally announced their long-dreaded indoor drone , a small flying surveillance device connected to their security suite of products that can fly around your house filming and recording things. The..."
