@@ -3,7 +3,7 @@ h1,
 h2,
 h3,
 .authority {
-  font-family: var(--font-serif, serif) !important;
+  font-family: var(--font-mono, monospace) !important;
   color: var(--sem-color-text-primary);
   line-height: 0.95;
   font-weight: 900;
@@ -21,7 +21,8 @@ span,
 
 // 2b. Tags and chips (mono)
 .rc-tag-chip {
-  font-family: var(--font-mono, monospace);
+  font-family: var(--font-sans, sans-serif);
+  text-transform: uppercase;
   letter-spacing: 0.02em;
 }
 
