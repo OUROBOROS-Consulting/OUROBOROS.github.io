@@ -32,7 +32,7 @@ html {
 }
 
 body {
-  margin: 0;
+  margin: var(--sem-spacing-xl) auto;
   background: var(--p-void-900);
   color: var(--p-color-ink-palantir-light);
   font-family: var(--font-sans);
@@ -78,7 +78,7 @@ h2 {
 }
 
 main {
-  background-color: var(--sem-color-surface);
+  // background-color: var(--sem-color-surface);
   min-height: 100vh;
 }
 

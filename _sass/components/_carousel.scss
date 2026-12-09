@@ -54,12 +54,12 @@
   display: inline-grid;
   place-items: center;
   border: var(--site-border-width) solid var(--sem-color-outline);
-  background-color: var(--sem-color-surface-variant);
+  background-color: var(--sem-color-surface);
   color: var(--sem-color-on-surface);
   cursor: pointer;
 
   &:hover {
-    border-color: var(--p-color-ink-palantir-light);
+    border-color: var(--sem-color-on-surface);
     color: var(--sem-color-primary);
   }
 
@@ -83,7 +83,7 @@
 }
 
 .carousel-dot.active {
-  border-color: var(--p-color-ink-palantir-light);
+  border-color: var(--sem-color-on-surface);
   background: var(--sem-color-primary);
 }
 

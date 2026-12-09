@@ -234,19 +234,19 @@
   padding: var(--sem-spacing-lg);
   border: var(--site-border-width) solid var(--sem-color-outline);
   border-radius: var(--site-card-radius);
-  background-color: var(--site-card-surface);
-  color: var(--p-color-ink-palantir-light);
+  background-color: var(--sem-color-surface);
+  color: var(--sem-color-on-surface);
   transition:
     border-color var(--site-motion-interaction-duration) var(--site-motion-easing-standard),
     background-color var(--site-motion-interaction-duration) var(--site-motion-easing-standard);
 }
 
 .service-card:hover .service-card-inner {
-  border-color: var(--p-color-ink-palantir-light);
+  border-color: var(--sem-color-on-surface);
 }
 
 .service-card input:checked + .service-card-inner {
-  border-color: var(--p-color-ink-palantir-light);
+  border-color: var(--sem-color-on-surface);
   background-color: var(--sem-color-primary-container);
 }
 
@@ -344,7 +344,7 @@
 .intake-body input:focus-visible,
 .intake-body select:focus-visible,
 .intake-body textarea:focus-visible {
-  border-color: var(--p-color-ink-palantir-light);
+  border-color: var(--sem-color-on-surface);
   outline: var(--site-focus-ring-width-thin) solid var(--site-focus-ring-color);
   outline-offset: var(--site-focus-ring-offset);
 }
@@ -376,7 +376,7 @@
 }
 
 .check-item:has(input:checked) {
-  border-color: var(--p-color-ink-palantir-light);
+  border-color: var(--sem-color-on-surface);
   background-color: var(--sem-color-primary-container);
 }
 

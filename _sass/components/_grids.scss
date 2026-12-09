@@ -8,17 +8,11 @@
   // gap: var(--sem-spacing-md); /* Default gap */
 }
 
-.c-stack--sm {
-  gap: var(--sem-spacing-sm);
-}
 
 .c-stack--md {
   gap: var(--sem-spacing-md);
 }
 
-.c-stack--lg {
-  gap: var(--sem-spacing-lg);
-}
 
 .c-stack--xl {
   gap: var(--sem-spacing-xl);
@@ -41,6 +35,7 @@
 
 /* Section Rhythm (The 'Section' Organism) */
 .c-section {
+  margin: 0 0;
   padding: var(--sem-spacing-xl) 0;
   border-bottom: 1px solid var(--sem-color-outline);
 

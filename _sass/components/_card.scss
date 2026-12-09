@@ -7,7 +7,7 @@
   flex-direction: column;
   padding: var(--site-card-padding-comfortable);
   border-radius: var(--site-card-radius);
-  background-color: var(--site-card-surface);
+  background-color: var(--sem-color-surface);
   color: var(--sem-color-on-surface);
   border: var(--site-border-width) solid var(--sem-color-outline);
   transition:
@@ -78,7 +78,7 @@
 .c-card--citation {
   min-width: 0;
   border: var(--site-border-width) solid var(--sem-color-outline);
-  background-color: var(--site-card-surface);
+  background-color: var(--sem-color-surface);
   display: flex;
   flex-direction: column;
   gap: var(--sem-spacing-lg);
@@ -88,7 +88,7 @@
 .c-card--team {
   min-width: 0;
   border: var(--site-border-width) solid var(--sem-color-outline);
-  background-color: var(--site-card-surface);
+  background-color: var(--sem-color-surface);
   display: flex;
   flex-direction: column;
   gap: var(--sem-spacing-lg);
@@ -98,7 +98,7 @@
 .c-card--framed {
   min-width: 0;
   border: var(--site-border-width) solid var(--sem-color-outline);
-  background-color: var(--site-card-surface);
+  background-color: var(--sem-color-surface);
   padding: var(--site-card-padding-comfortable);
   display: flex;
   flex-direction: column;
@@ -132,7 +132,7 @@
 .c-card--callout {
   min-width: 0;
   border: var(--site-border-width) solid var(--sem-color-outline);
-  background-color: var(--site-card-surface);
+  background-color: var(--sem-color-surface);
   padding: var(--site-card-padding-comfortable);
   display: flex;
   flex-direction: column;
@@ -191,7 +191,7 @@
 .c-card--related {
   min-width: 0;
   border: var(--site-border-width) solid var(--sem-color-outline);
-  background-color: var(--site-card-surface);
+  background-color: var(--sem-color-surface);
   padding: var(--site-card-padding-comfortable);
   display: flex;
   flex-direction: column;
@@ -222,7 +222,7 @@
   min-width: 0;
   border: var(--site-border-width) solid var(--sem-color-outline);
   border-radius: var(--site-card-radius);
-  background-color: var(--site-card-surface);
+  background-color: var(--sem-color-surface);
   color: var(--sem-color-on-surface);
   padding: var(--site-card-padding-comfortable);
   transition:
@@ -315,7 +315,7 @@
   padding: var(--sem-spacing-lg);
   border: var(--site-border-width) solid var(--sem-color-outline);
   border-radius: var(--site-card-radius);
-  background-color: var(--site-card-surface);
+  background-color: var(--sem-color-surface);
   color: var(--sem-color-on-surface);
 }
 
@@ -354,7 +354,7 @@
   min-width: 0;
   border: var(--site-border-width) solid var(--sem-color-outline);
   border-radius: var(--site-card-radius);
-  background-color: var(--site-card-surface);
+  background-color: var(--sem-color-surface);
   color: var(--sem-color-on-surface);
   padding: var(--site-card-padding-comfortable);
   display: flex;

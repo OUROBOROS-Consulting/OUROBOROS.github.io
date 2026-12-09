@@ -8,19 +8,27 @@ layout: default
     <div class="c-stack">
       <header class="c-stack">
         <p class="rc-tag-chip">What We Deliver</p>
-        <h2 class="text-s">Dual Pillars of Excellence</h2>
+        <h2 class="text-s">Pillars of Excellence</h2>
       </header>
     </div>
 
-    <div class="c-grid c-grid--2" style="margin-top: var(--sem-spacing-xl);">
+    <div class="c-grid c-grid--3" style="margin-top: var(--sem-spacing-xl);">
       <article class="c-card c-stack">
         <p class="rc-tag-chip">01 / Systems Engineering</p>
         <h2 class="authority c-card__title">Automation That Works</h2>
         <p class="text-s">Custom workflows, security-first architecture, and deterministic pipelines. We build what
           runs, not what looks good.</p>
       </article>
+
       <article class="c-card c-stack">
-        <p class="rc-tag-chip">02 / The Identity Studio</p>
+        <p class="rc-tag-chip">02 / Data Science</p>
+        <h2 class="authority c-card__title">Data-Driven Insights</h2>
+        <p class="text-s">Advanced analytics and machine learning solutions to unlock the value in your data.</p>
+      </article>
+
+      <!--  -->
+      <article class="c-card c-stack">
+        <p class="rc-tag-chip">03 / The Identity Studio</p>
         <h2 class="authority c-card__title">Design With Authority</h2>
         <p class="text-s">High-concept branding and web design for those who need to carve psychological space, not just
           predict pixels.</p>
@@ -69,7 +77,7 @@ layout: default
       <h2 class="text-s">If any of this sounds like you, you're in the right place.</h2>
     </div>
 
-    <div class="audience-grid">
+    <div class="c-grid c-grid--3">
       {% for aud in site.data.audience %}
       <div class="audience-card" aria-label="{{ aud.title | escape }}">
         <div class="audience-card__inner">
@@ -163,7 +171,8 @@ layout: default
           walls. I audit data so reported numbers hold up, and build tools that make complex information usable.</p>
         <p class="text-s">My research in Bayesian statistics is peer-reviewed. I write about agentic AI and privacy at
           <a href="{{ site.substack_url }}">Problematic by Design</a>. Every engagement is confidential, with
-          plain-language reporting.</p>
+          plain-language reporting.
+        </p>
         <p class="text-s">If your data can't afford to leak or be wrong, <a href="/intake/">request a free 20-minute AI
             privacy call</a>. I'll follow up within 72 hours.</p>
       </article>

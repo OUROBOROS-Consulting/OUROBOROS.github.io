@@ -56,7 +56,7 @@
   /* Surface Variant */
   --sem-color-surface-variant: var(--p-forensic-700);
   /* Surface */
-  --sem-color-surface: var(--p-void-900);
+  --sem-color-surface: var(--p-color-ink-palantir-dark);
   /* On secondary container */
   --sem-color-on-secondary-container: var(--p-void-900);
   /* On secondary */
@@ -75,7 +75,7 @@
   --sem-color-primary-container: var(--p-ember-gold-800);
   /* Primary */
   --sem-color-primary: var(--p-ember-gold-600);
-  --sem-color-text-primary: var(--p-color-ink-dark);
-  --sem-color-text-secondary: var(--p-color-ink-palantir-dark);
+  --sem-color-text-primary: var(--p-color-ink-light);
+  --sem-color-text-secondary: var(--p-color-ink-palantir-light);
   --sem-color-text-tertiary: var(--p-ember-gold-300);
 }

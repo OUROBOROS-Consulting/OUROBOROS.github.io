@@ -21,8 +21,8 @@
   gap: var(--sem-spacing-md);
   padding: var(--sem-spacing-md);
   border-radius: var(--site-card-radius);
-  background-color: var(--site-card-surface);
-  color: var(--p-color-ink-palantir-light);
+  background-color: var(--sem-color-surface);
+  color: var(--sem-color-on-surface);
 
   &__header {
     display: flex;

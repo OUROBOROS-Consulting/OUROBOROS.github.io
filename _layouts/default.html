@@ -119,6 +119,16 @@
     <!-- Closing CTA — suppressed via hide_cta front matter (e.g. intake) -->
     {% unless page.hide_cta %}{% include cta.html %}{% endunless %}
     {% include footer.html %}
+    <script>
+      (function () {
+        var t = 'dark';
+        try {
+          t = localStorage.getItem('ouroboros-theme') ||
+            (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        } catch (e) { }
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script>
     <script defer src="{{ '/assets/js/search.js' | relative_url }}"></script>
     <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
     <script defer src="{{ '/assets/js/noise.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

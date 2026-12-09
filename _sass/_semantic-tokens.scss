@@ -27,9 +27,9 @@
   --sem-shadow-3: var(--p-shadow-level-3);
 
   /* ── Card System ───────────────────────────────────────────────────────── */
-  --site-card-surface: var(--p-color-ink-palantir-dark);
-  --site-card-surface-light: var(--p-color-surface-light-1);
-  --site-card-surface-dark: var(--p-color-surface-dark-1);
+  --sem-color-surface: var(--p-color-ink-palantir-dark);
+  --sem-color-surface-light: var(--p-color-surface-light-1);
+  --sem-color-surface-dark: var(--p-color-surface-dark-1);
   --site-card-radius: var(--sem-shape-none);
   --site-card-padding-compact: var(--sem-spacing-md);
   --site-card-padding-comfortable: var(--sem-spacing-lg);
