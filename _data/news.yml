@@ -2,12 +2,37 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-12-08
+generated: 2026-12-09
 sections:
   - id: ai
     title: "Artificial intelligence"
     blurb: "What the systems can actually do, who is deploying them, and what that costs the people on the receiving end."
     items:
+      - title: "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’"
+        url: "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time"
+        source: "The Guardian"
+        date: 2026-12-09
+        summary: "Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselves Executives who “set loose AI that puts people at risk” should face serious consequences including jail time “if..."
+      - title: "Fraud prevention as a catalyst for growth"
+        url: "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+        source: "MIT Technology Review"
+        date: 2026-12-09
+        summary: "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale..."
+      - title: "One job for every £13m: analysis raises questions over local benefits of datacentre investment"
+        url: "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland"
+        source: "The Guardian"
+        date: 2026-12-09
+        summary: "Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040 Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres..."
+      - title: "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack"
+        url: "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
+        source: "The Guardian"
+        date: 2026-12-09
+        summary: "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings Chat logs quoted in a new court filing show that ChatGPT..."
+      - title: "Anthropic bans using Claude chatbot to crack encryption systems"
+        url: "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+        source: "The Guardian"
+        date: 2026-12-08
+        summary: "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure..."
       - title: "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users"
         url: "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users"
         source: "The Guardian"
@@ -18,31 +43,11 @@ sections:
         source: "The Guardian"
         date: 2026-12-08
         summary: "Warnings over AI cyber-attacks are prompting government action as Jensen Huang faces questions over Nvidia’s China dealings This was originally published in TechScape, a newsletter about how technology shapes our lives..."
-      - title: "New York Times sues Elon Musk’s AI company for copyright infringement"
-        url: "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
-        source: "The Guardian"
-        date: 2026-12-08
-        summary: "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the..."
       - title: "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern"
         url: "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
         source: "Ars Technica"
         date: 2026-12-08
         summary: "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
-      - title: "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’"
-        url: "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
-        source: "The Guardian"
-        date: 2026-12-08
-        summary: "Tech company wants US Congress to pass sweeping laws by July 2027, saying ‘bold action’ needed to protect public AI is “veering off course” and “slipping beyond our control”, Microsoft has said, as it called on the US..."
-      - title: "‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material"
-        url: "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb"
-        source: "The Guardian"
-        date: 2026-12-08
-        summary: "Exclusive: Guardian investigation reveals that offenders are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors A former Australian school teacher collected..."
-      - title: "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers"
-        url: "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report"
-        source: "The Guardian"
-        date: 2026-12-08
-        summary: "AI increases productivity, but its adoption to manage workers harms them and their employers, report says The world’s largest trade union federation representing 200 million workers around the world is calling for..."
       - title: "Amazon tightens safety rules after AI toys teach kids about knives and sex"
         url: "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
         source: "Ars Technica"
@@ -126,6 +131,16 @@ sections:
     title: "Institutional accountability"
     blurb: "Reporting on what institutions do to the people who depend on them, and on the records that prove it."
     items:
+      - title: "Incoming Veterans Committee Chairs “Incredibly Disturbed” by ProPublica VA Investigation, Promise Hearings"
+        url: "https://www.propublica.org/article/veterans-affairs-committees-va-care-accountability-trump"
+        source: "ProPublica"
+        date: 2026-12-09
+        summary: "The post Incoming Veterans Committee Chairs “Incredibly Disturbed” by ProPublica VA Investigation, Promise Hearings appeared first on ProPublica ."
+      - title: "Animal nutrition researcher loses three papers for manipulation, with more under investigation"
+        url: "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/"
+        source: "Retraction Watch"
+        date: 2026-12-08
+        summary: "The official journal for the Poultry Science Association has retracted three papers by one research group for data duplication, overlap and manipulation. Three other articles by the same researchers are under..."
       - title: "California Requires Schools to Vet Teachers for Misconduct. Is Yours Doing Enough?"
         url: "https://www.propublica.org/article/california-schools-vetting-teacher-misconduct-guide"
         source: "ProPublica"
@@ -161,11 +176,6 @@ sections:
         source: "ProPublica"
         date: 2026-12-02
         summary: "The post Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults appeared first on ProPublica ."
-      - title: "The surprising (and brief) history of peer review as we know it: A Q&A with Melinda Baldwin"
-        url: "https://retractionwatch.com/2026/12/01/in-referees-we-trust-history-peer-review-baldwin/"
-        source: "Retraction Watch"
-        date: 2026-12-01
-        summary: "For many researchers submitting their work to journals in 2026, peer review as we know it seems as old as science itself. But the truth, as is often the case, is much more complicated, as historian Melinda Baldwin..."
   - id: privacy
     title: "Privacy and surveillance"
     blurb: "Data brokers, monitoring, and the law that does or does not restrain them."
@@ -175,26 +185,11 @@ sections:
         source: "EFF Deeplinks"
         date: 2026-12-07
         summary: "While surveillance is widespread in public spaces , most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within..."
-      - title: "Fortune: ‘Without the person’s consent’: States push back on sharing from new Social Security database"
-        url: "https://epic.org/fortune-without-the-persons-consent-states-push-back-on-sharing-from-new-social-security-database/"
-        source: "EPIC"
-        date: 2026-12-04
-        summary: "“The Legal Council for Health Justice raised a separate concern about health data. ‘Per the Electronic Privacy Information Center (EPIC)’s report, widespread data extraction, profiling, and misuse of sensitive health..."
       - title: "PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code"
         url: "https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code-2/"
         source: "EPIC"
         date: 2026-12-03
         summary: "WASHINGTON, D.C. – Today, the Electronic Privacy Information Center (EPIC) and Design It For Us released the 2027 Model Age-Appropriate Design Code (AADC), an updated version of the model kids online safety bill EPIC..."
-      - title: "Democracy Docket: Trump administration still pursuing federal voter lists for 2028 election, legal filing suggests"
-        url: "https://epic.org/democracy-docket-trump-administration-still-pursuing-federal-voter-lists-for-2028-election-legal-filing-suggests/"
-        source: "EPIC"
-        date: 2026-12-03
-        summary: "“In September, the Electronic Privacy Information Center (EPIC) challenged the lists’ creation as violating the U.S. Constitution by usurping states’ power to administer elections and determine voter eligibility. The..."
-      - title: "PBS News Horizons: How much privacy is left in an age of surveillance?"
-        url: "https://epic.org/pbs-news-horizons-how-much-privacy-is-left-in-an-age-of-surveillance/"
-        source: "EPIC"
-        date: 2026-12-03
-        summary: "“We are all being watched in ways we never imagined, including vehicle tracking, facial recognition technology and data mining. What does all this digital surveillance mean for the right to privacy? And as a backlash..."
       - title: "Watching the Watchers: ALPRs Under Fire from House Judiciary Committee"
         url: "https://epic.org/watching-the-watchers-alprs-under-fire-from-house-judiciary-committee/"
         source: "EPIC"
@@ -210,6 +205,21 @@ sections:
         source: "EFF Deeplinks"
         date: 2026-11-30
         summary: "Automated license plate readers (ALPRs) are quietly turning public roads into surveillance checkpoints. Every passing car gets photographed, logged, and stored in order to build a record of where the driving public goes..."
+      - title: "LawFold: Homeland Security Citizenship Data Lawsuit: SAVE Ruling"
+        url: "https://epic.org/lawfold-homeland-security-citizenship-data-lawsuit-save-ruling/"
+        source: "EPIC"
+        date: 2026-11-28
+        summary: "“The case was filed on September 30, 2025 in the U.S. District Court for the District of Columbia (No. 1:25-cv-03501) and assigned to Judge Sparkle L. Sooknanan. The plaintiffs are the League of Women Voters, its..."
+      - title: "PPC Land: US surveillance ruling 72 days overdue for release, privacy group EPIC sues"
+        url: "https://epic.org/ppc-land-us-surveillance-ruling-72-days-overdue-for-release-privacy-group-epic-sues/"
+        source: "EPIC"
+        date: 2026-11-28
+        summary: "“The Electronic Privacy Information Center sued the Office of the Director of National Intelligence on November 24, 2026, in the US District Court for the District of Columbia, seeking a court order forcing the release..."
+      - title: "CNN: I let Siri listen to my conversations for weeks. Here’s what it got right — and very wrong"
+        url: "https://epic.org/cnn-i-let-siri-listen-to-my-conversations-for-weeks-heres-what-it-got-right-and-very-wrong/"
+        source: "EPIC"
+        date: 2026-11-27
+        summary: "“How do you make a personal assistant that knows more about you while still preserving privacy?” “It may be impossible to do both, according to Calli Schroeder,director of the AI and human rights program at the..."
       - title: "EFF to Congress: Mass Surveillance Is Too Important to Shove into Must-Pass Bill"
         url: "https://www.eff.org/deeplinks/2026/11/eff-congress-mass-surveillance-too-important-shove-must-pass-bill"
         source: "EFF Deeplinks"
