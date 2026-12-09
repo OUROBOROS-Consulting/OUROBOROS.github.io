@@ -118,25 +118,9 @@
   padding: var(--sem-spacing-md);
   border: var(--site-border-width) solid var(--p-color-white);
   border-radius: var(--sem-shape-none);
-  color: var(--p-color-white);
+  // color: var(--p-color-white);
 }
 
-.c-footer__availability .c-hours__header {
-  border-color: var(--p-color-white);
-}
-
-.c-footer__availability .c-hours__label {
-  margin: 0;
-  color: var(--p-color-white);
-}
-
-.c-footer__availability .c-hours__timezone,
-.c-footer__availability .c-hours__day,
-.c-footer__availability .c-hours__time,
-.c-footer__availability .c-hours__response,
-.c-footer__availability .c-hours__after {
-  color: var(--p-color-white);
-}
 
 .c-footer__availability .c-hours__day {
   flex-shrink: 0;
@@ -144,7 +128,7 @@
 }
 
 .c-footer__availability .c-hours__footer {
-  border-color: var(--p-color-white);
+  // border-color: var(--p-color-white);
 }
 
 .c-footer__availability .c-hours__response,

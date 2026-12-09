@@ -5,6 +5,7 @@
 .c-stack {
   display: flex;
   flex-direction: column;
+  // margin: var(--sem-spacing-xl);
   // gap: var(--sem-spacing-md); /* Default gap */
 }
 
@@ -36,7 +37,7 @@
 /* Section Rhythm (The 'Section' Organism) */
 .c-section {
   margin: 0 0;
-  padding: var(--sem-spacing-xl) 0;
+  padding: 0 0;
   border-bottom: 1px solid var(--sem-color-outline);
 
   &:last-of-type {
@@ -51,10 +52,12 @@
 /* Grid Utilities */
 .c-grid {
   display: grid;
-  gap: var(--sem-spacing-lg);
+  gap: var(--sem-spacing-xl);
 }
 
 .c-grid--2,
 .c-grid--3 {
+  margin: var(--sem-spacing-xl);
+  padding: var(--sem-spacing-xl);
   grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--site-card-grid-min-width)), 1fr));
 }

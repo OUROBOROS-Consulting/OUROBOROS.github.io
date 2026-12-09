@@ -1,14 +1,14 @@
-.c-cta {
-  box-sizing: border-box;
-  padding: var(--sem-spacing-xl) var(--sem-spacing-xl);
-  color: var(--p-color-white);
-  background-color: var(--p-color-ink-dark);
-}
+// .c-cta {
+//   box-sizing: border-box;
+//   padding: var(--sem-spacing-xl) var(--sem-spacing-xl);
+//   color: var(--p-color-white);
+//   background-color: var(--p-color-ink-dark);
+// }
 
 #cta {
   position: relative;
   isolation: isolate;
-  background-color: var(--p-color-ink-dark);
+  background-color: var(--sem-color-surface);
   background-size: cover, cover;
   background-position: center, center;
   background-repeat: no-repeat;
