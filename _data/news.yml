@@ -2,7 +2,7 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-12-09
+generated: 2026-12-11
 sections:
   - id: ai
     title: "Artificial intelligence"
@@ -33,16 +33,6 @@ sections:
         source: "The Guardian"
         date: 2026-12-08
         summary: "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure..."
-      - title: "Nick Clegg calls on ministers to protect children from AI chatbots that ‘dupe’ users"
-        url: "https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users"
-        source: "The Guardian"
-        date: 2026-12-08
-        summary: "Former deputy PM warns of dangers of children believing they are talking to a ‘living, breathing thing’ as most chatbots escape social media ban Ministers must urgently legislate to protect children from agentic AI..."
-      - title: "AI companies are fueling fears of catastrophe. The US government is finally responding"
-        url: "https://www.theguardian.com/global/2026/dec/08/ai-companies-catastrophe-fears-government-response"
-        source: "The Guardian"
-        date: 2026-12-08
-        summary: "Warnings over AI cyber-attacks are prompting government action as Jensen Huang faces questions over Nvidia’s China dealings This was originally published in TechScape, a newsletter about how technology shapes our lives..."
       - title: "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern"
         url: "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
         source: "Ars Technica"
@@ -58,15 +48,15 @@ sections:
         source: "Ars Technica"
         date: 2026-12-03
         summary: "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says."
-      - title: "Anthropic delays AI model training to address safety, \"self improvement\" concerns"
-        url: "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
-        source: "Ars Technica"
-        date: 2026-11-30
-        summary: "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
   - id: coercive-control
     title: "Coercive control and technology-facilitated abuse"
     blurb: "Surveillance inside relationships, stalkerware, and the safety practice built around both."
     items:
+      - title: "NSW firefighter dies after ‘driving car full of accelerants’ into Gold Coast unit block in domestic violence attack"
+        url: "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb"
+        source: "The Guardian"
+        date: 2026-12-10
+        summary: "Christopher Sherring targeted building that had two women and children known to him inside, police say Get our breaking news email , free app or daily news podcast A firefighter has died after driving a car full of..."
       - title: "‘Sport gives you the courage to forget what happened before’ – photo essay"
         url: "https://www.theguardian.com/sport/2026/dec/07/sport-women-survivors-domestic-violence-france-quadrathlon"
         source: "The Guardian"
@@ -92,11 +82,6 @@ sections:
         source: "The Guardian"
         date: 2026-11-23
         summary: "Exclusive: Services say supreme court ruling on single-sex spaces has made it ‘almost impossible’ to find refuges for trans people There are only six beds specifically for trans victims of domestic abuse in the UK, a..."
-      - title: "Domestic violence perpetrators are using smart car features to abuse, researchers warn"
-        url: "https://www.theguardian.com/society/2026/nov/23/smart-car-tracking-control-features-domestic-violence-warning-ntwnfb"
-        source: "The Guardian"
-        date: 2026-11-23
-        summary: "Exclusive: Alarming report reveals how tracking and monitoring functions and digital key access have been used to facilitate abuse Get our breaking news email , free app or daily news podcast Earlier this year a man in..."
       - title: "Tech Summit 2026"
         url: "https://www.techsafety.org/blog/tech-summit-2026"
         source: "NNEDV Safety Net"
@@ -131,11 +116,26 @@ sections:
     title: "Institutional accountability"
     blurb: "Reporting on what institutions do to the people who depend on them, and on the records that prove it."
     items:
+      - title: "This botanist published papers with a Chinese scientist. Now his university won’t let him leave the country"
+        url: "https://retractionwatch.com/2026/12/10/university-nebraska-botanist-china-coauthor-section-1286-list/"
+        source: "Retraction Watch"
+        date: 2026-12-10
+        summary: "In its effort to crack down on “undue foreign influence,” the University of Nebraska at Kearney has temporarily barred one of its professors from leaving the country or publishing papers with a Chinese coauthor without..."
       - title: "Incoming Veterans Committee Chairs “Incredibly Disturbed” by ProPublica VA Investigation, Promise Hearings"
         url: "https://www.propublica.org/article/veterans-affairs-committees-va-care-accountability-trump"
         source: "ProPublica"
         date: 2026-12-09
         summary: "The post Incoming Veterans Committee Chairs “Incredibly Disturbed” by ProPublica VA Investigation, Promise Hearings appeared first on ProPublica ."
+      - title: "Journal editors call for resignation of American Diabetes Association CEO"
+        url: "https://retractionwatch.com/2026/12/09/journal-editors-call-for-resignation-american-diabetes-association-ceo/"
+        source: "Retraction Watch"
+        date: 2026-12-09
+        summary: "The editors of Diabetes have called for the resignation of the CEO of the American Diabetes Association over how the organization has handled the response to a protest at its scientific meeting. “At this point we see no..."
+      - title: "More papers by UCLA economist under question after AER retraction"
+        url: "https://retractionwatch.com/2026/12/09/michela-giorcelli-ucla-economist-american-economic-review-journal-political-economy-retraction/"
+        source: "Retraction Watch"
+        date: 2026-12-09
+        summary: "A second economics journal is examining work by UCLA economist Michela Giorcelli after sleuths and experts raised a litany of data concerns about her works on X and PubPeer following her high-profile retraction in the..."
       - title: "Animal nutrition researcher loses three papers for manipulation, with more under investigation"
         url: "https://retractionwatch.com/2026/12/08/animal-nutrition-researcher-loses-three-papers-for-manipulation-with-more-under-investigation/"
         source: "Retraction Watch"
@@ -156,21 +156,6 @@ sections:
         source: "Retraction Watch"
         date: 2026-12-07
         summary: "Biomedicine and Pharmacotherapy has retracted 136 papers this year — the result of a “comprehensive review” of the journal’s contents by the research integrity team at Elsevier, which publishes the journal. “The review..."
-      - title: "Journal’s investigation into paper finds modern text in images “produced” in mid-20th century"
-        url: "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/"
-        source: "Retraction Watch"
-        date: 2026-12-04
-        summary: "The sharp lens of a font detective has exposed typographic anachronisms in an article claiming to recount a work program from post-World War II Italy – leading to its retraction. The 2019 paper by University of..."
-      - title: "Group gets second retraction of work on cardiac stem cell therapy"
-        url: "https://retractionwatch.com/2026/12/03/second-retraction-cardiac-stem-cell-therapy/"
-        source: "Retraction Watch"
-        date: 2026-12-03
-        summary: "A BMC journal has retracted a study that appeared to show the benefits of cardiac stem cell therapy. The move comes over a year after a scientific sleuth first raised concerns about the study’s medical interventions and..."
-      - title: "An author has published 137 letters this year. Now two journals are investigating"
-        url: "https://retractionwatch.com/2026/12/02/journals-investigating-letters-to-editor-vijayasimha/"
-        source: "Retraction Watch"
-        date: 2026-12-02
-        summary: "Is publishing a letter to the editor every other day, on average, for the first nine months of 2026 a lot? One researcher thinks so. A professor at a university in India, who wishes to remain anonymous for fear of..."
       - title: "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults"
         url: "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter"
         source: "ProPublica"
@@ -185,11 +170,26 @@ sections:
         source: "EFF Deeplinks"
         date: 2026-12-07
         summary: "While surveillance is widespread in public spaces , most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within..."
+      - title: "Fortune: ‘Without the person’s consent’: States push back on sharing from new Social Security database"
+        url: "https://epic.org/fortune-without-the-persons-consent-states-push-back-on-sharing-from-new-social-security-database/"
+        source: "EPIC"
+        date: 2026-12-04
+        summary: "“The Legal Council for Health Justice raised a separate concern about health data. ‘Per the Electronic Privacy Information Center (EPIC)’s report, widespread data extraction, profiling, and misuse of sensitive health..."
       - title: "PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code"
         url: "https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code-2/"
         source: "EPIC"
         date: 2026-12-03
         summary: "WASHINGTON, D.C. – Today, the Electronic Privacy Information Center (EPIC) and Design It For Us released the 2027 Model Age-Appropriate Design Code (AADC), an updated version of the model kids online safety bill EPIC..."
+      - title: "Democracy Docket: Trump administration still pursuing federal voter lists for 2028 election, legal filing suggests"
+        url: "https://epic.org/democracy-docket-trump-administration-still-pursuing-federal-voter-lists-for-2028-election-legal-filing-suggests/"
+        source: "EPIC"
+        date: 2026-12-03
+        summary: "“In September, the Electronic Privacy Information Center (EPIC) challenged the lists’ creation as violating the U.S. Constitution by usurping states’ power to administer elections and determine voter eligibility. The..."
+      - title: "PBS News Horizons: How much privacy is left in an age of surveillance?"
+        url: "https://epic.org/pbs-news-horizons-how-much-privacy-is-left-in-an-age-of-surveillance/"
+        source: "EPIC"
+        date: 2026-12-03
+        summary: "“We are all being watched in ways we never imagined, including vehicle tracking, facial recognition technology and data mining. What does all this digital surveillance mean for the right to privacy? And as a backlash..."
       - title: "Watching the Watchers: ALPRs Under Fire from House Judiciary Committee"
         url: "https://epic.org/watching-the-watchers-alprs-under-fire-from-house-judiciary-committee/"
         source: "EPIC"
@@ -205,21 +205,6 @@ sections:
         source: "EFF Deeplinks"
         date: 2026-11-30
         summary: "Automated license plate readers (ALPRs) are quietly turning public roads into surveillance checkpoints. Every passing car gets photographed, logged, and stored in order to build a record of where the driving public goes..."
-      - title: "LawFold: Homeland Security Citizenship Data Lawsuit: SAVE Ruling"
-        url: "https://epic.org/lawfold-homeland-security-citizenship-data-lawsuit-save-ruling/"
-        source: "EPIC"
-        date: 2026-11-28
-        summary: "“The case was filed on September 30, 2025 in the U.S. District Court for the District of Columbia (No. 1:25-cv-03501) and assigned to Judge Sparkle L. Sooknanan. The plaintiffs are the League of Women Voters, its..."
-      - title: "PPC Land: US surveillance ruling 72 days overdue for release, privacy group EPIC sues"
-        url: "https://epic.org/ppc-land-us-surveillance-ruling-72-days-overdue-for-release-privacy-group-epic-sues/"
-        source: "EPIC"
-        date: 2026-11-28
-        summary: "“The Electronic Privacy Information Center sued the Office of the Director of National Intelligence on November 24, 2026, in the US District Court for the District of Columbia, seeking a court order forcing the release..."
-      - title: "CNN: I let Siri listen to my conversations for weeks. Here’s what it got right — and very wrong"
-        url: "https://epic.org/cnn-i-let-siri-listen-to-my-conversations-for-weeks-heres-what-it-got-right-and-very-wrong/"
-        source: "EPIC"
-        date: 2026-11-27
-        summary: "“How do you make a personal assistant that knows more about you while still preserving privacy?” “It may be impossible to do both, according to Calli Schroeder,director of the AI and human rights program at the..."
       - title: "EFF to Congress: Mass Surveillance Is Too Important to Shove into Must-Pass Bill"
         url: "https://www.eff.org/deeplinks/2026/11/eff-congress-mass-surveillance-too-important-shove-must-pass-bill"
         source: "EFF Deeplinks"
