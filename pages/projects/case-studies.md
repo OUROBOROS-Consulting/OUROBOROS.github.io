@@ -5,7 +5,7 @@ description: "Client and in-house work in private technology, AI-assisted develo
 permalink: /case-studies/
 ---
 
-{% include page-hero.html
+{% include hero.html
   back_url="/projects/"
   back_label="All Projects"
   category="Work"

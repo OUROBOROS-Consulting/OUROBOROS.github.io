@@ -6,7 +6,7 @@ category: About
 description: "Meet Apostolos Stamenos, founder of ouroborOS Consulting, and learn about the experience informing the firm's private AI and data work."
 ---
 
-{% include page-hero.html
+{% include hero.html
   back_url="/about/"
   back_label="About"
   category="About"

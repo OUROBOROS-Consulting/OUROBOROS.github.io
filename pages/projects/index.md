@@ -10,11 +10,11 @@ description: "Selected work in private AI, data quality, and federal public-heal
 {% assign total_count = case_count | plus: psa_count %}
 {% assign page.cta_text = total_count | append: " pieces" %}
 
-{% include page-hero.html 
-  back_url="/" 
-  back_label="Home" 
-  category="Projects" 
-  title="Projects" 
+{% include hero.html
+  back_url="/"
+  back_label="Home"
+  category="Projects"
+  title="Projects"
   lede="Evidence from federal public-health systems, data modeling, and operational migrations."
   icon="ph ph-briefcase"
 %}

@@ -94,24 +94,7 @@
     {% include nav.html %}
     {% if page.layout == 'home' %}
     <!-- ── Hero ──────────────────────────────────────────────────────────────── -->
-    <section id="hero" class="c-section">
-      <div class="c-container">
-        <div class="c-hero">
-          <div class="c-hero__content">
-            <p class="c-hero__subtitle">{{ site.eyebrow }}</p>
-            <h1 class="c-hero__title">{{ page.name_line1 }}</h1>
-            <p class="c-hero__copy">{{ page.tagline_1 }}</p>
-            <div class="c-hero__buttons">
-              <a href="{{ page.cta_url }}" class="c-btn c-btn--primary">{{ page.cta_label }}</a>
-              <a href="{{ page.cta2_url }}" class="c-btn c-btn--secondary">{{ page.cta2_label }}</a>
-            </div>
-          </div>
-          <div class="c-hero__image">
-            <img src="{{ '/assets/images/ASCII-Hero.jpg' | relative_url }}" alt="" />
-          </div>
-        </div>
-      </div>
-    </section>
+     {% include hero.html variant="home"%}
     {% endif %}
     <main id="main" class="c-container">
       {{ content }}
@@ -120,16 +103,8 @@
     <!-- Closing CTA — suppressed via hide_cta front matter (e.g. intake) -->
     {% unless page.hide_cta %}{% include cta.html %}{% endunless %}
     {% include footer.html %}
-    <!-- <script>
-      (function () {
-        var t = 'dark';
-        try {
-          t = localStorage.getItem('ouroboros-theme') ||
-            (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-        } catch (e) { }
-        document.documentElement.setAttribute('data-theme', t);
-      })();
-    </script> -->
+
+    <!-- Scripts -->
     <script defer src="{{ '/assets/js/search.js' | relative_url }}"></script>
     <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
     <script defer src="{{ '/assets/js/theme-switch.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

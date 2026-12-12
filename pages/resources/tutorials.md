@@ -5,7 +5,7 @@ permalink: /resources/tutorials/
 description: "Practical guides to AI privacy, data protection, device security, and public-interest safety topics."
 ---
 
-{% include page-hero.html
+{% include hero.html
   back_url="/resources/"
   back_label="Resources"
   category="Resources"

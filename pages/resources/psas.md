@@ -13,7 +13,7 @@ hide_cta: true
   {% assign cta_text = cta_count | append: " documents" %}
 {% endif %}
 
-{% include page-hero.html
+{% include hero.html
   back_url="/resources/"
   back_label="All Resources"
   category="Public Interest"

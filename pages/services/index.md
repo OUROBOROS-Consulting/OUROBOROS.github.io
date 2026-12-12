@@ -5,7 +5,7 @@ permalink: /services/
 description: "Private AI engineering, AI privacy consulting, data audits, and custom tools for organizations handling confidential data."
 ---
 
-{% include page-hero.html
+{% include hero.html
   back_url="/"
   back_label="Home"
   category="Services"

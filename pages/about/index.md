@@ -6,7 +6,7 @@ category: About
 description: "ouroborOS Consulting helps organizations use AI with confidential data in view through private AI systems, data audits, and practical governance."
 ---
 
-{% include page-hero.html
+{% include hero.html
   back_url="/"
   back_label="Home"
   category="About"

@@ -5,7 +5,7 @@ description: "Free AI privacy and data guides, plus a separate public-interest l
 permalink: /resources/
 ---
 
-{% include page-hero.html
+{% include hero.html
   back_url="/"
   back_label="Home"
   category="Resources"
