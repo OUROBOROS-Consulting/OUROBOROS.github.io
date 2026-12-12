@@ -25,7 +25,7 @@ hide_cta: true
 
 <div class="page-body">
   {% if site.data.psas.size > 0 %}
-  <div class="c-related-grid">
+  <div class="c-grid">
     {% for item in site.data.psas %}
     <article class="c-card c-card--related">
       {% if item.category %}<p class="rc-tag">{{ item.category | escape }}</p>{% endif %}

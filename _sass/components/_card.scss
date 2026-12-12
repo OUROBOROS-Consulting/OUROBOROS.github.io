@@ -9,7 +9,7 @@
   border-radius: var(--site-card-radius);
   background-color: var(--sem-color-surface);
   color: var(--sem-color-on-surface);
-  border: var(--site-border-width) solid var(--sem-color-outline);
+  border: var(--site-border-width-md) solid var(--sem-color-outline);
   transition:
     background-color var(--site-motion-interaction-duration) var(--site-motion-easing-standard),
     border-color var(--site-motion-interaction-duration) var(--site-motion-easing-standard);
@@ -22,8 +22,7 @@
 .c-team__name,
 .audience-card__name,
 .feed-title,
-.service-card-title,
-.playlist-title {
+.service-card-title {
   font-family: var(--font-serif);
   font-size: var(--site-card-title-size) !important;
   font-weight: 900;
@@ -190,7 +189,7 @@
 /* Related card */
 .c-card--related {
   min-width: 0;
-  border: var(--site-border-width) solid var(--sem-color-outline);
+  border: var(--site-border-width-md) solid var(--sem-color-outline);
   background-color: var(--sem-color-surface);
   padding: var(--site-card-padding-comfortable);
   display: flex;
@@ -220,7 +219,7 @@
 /* BibTeX card */
 .bib-card {
   min-width: 0;
-  border: var(--site-border-width) solid var(--sem-color-outline);
+  border: var(--site-border-width-md) solid var(--sem-color-outline);
   border-radius: var(--site-card-radius);
   background-color: var(--sem-color-surface);
   color: var(--sem-color-on-surface);
@@ -293,6 +292,7 @@
 
 /* Audience card (static front/back) */
 .audience-card {
+  border: var(--site-border-width-md) solid var(--sem-color-outline);
   min-width: 0;
   height: var(--site-card-flip-height);
   perspective: var(--site-card-flip-perspective);
@@ -310,10 +310,10 @@
   justify-content: center;
   align-items: center;
   gap: var(--sem-spacing-md);
-  min-height: var(--site-card-flip-height);
+  // min-height: var(--site-card-flip-height);
   height: 100%;
   padding: var(--sem-spacing-lg);
-  border: var(--site-border-width) solid var(--sem-color-outline);
+  // border: var(--site-border-width) solid var(--sem-color-outline);
   border-radius: var(--site-card-radius);
   background-color: var(--sem-color-surface);
   color: var(--sem-color-on-surface);
@@ -402,18 +402,14 @@
 }
 
 /* Grid layouts */
-.c-related-grid--resources {
+.c-grid--2 {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--site-resource-card-grid-min-width)), 1fr));
 }
 
-.c-related-grid {
+.c-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--site-card-grid-min-width)), 1fr));
   gap: var(--sem-spacing-lg);
-}
-
-.c-related-grid > * {
-  min-width: 0;
 }
 
 .related-card > *,
@@ -472,9 +468,7 @@
 /* Individual links inside cards maintain pointer behavior */
 .c-card a,
 .c-card--related a,
-.c-card--framed a,
-.c-card--callout a,
-.c-card--formula a {
+.c-card--framed a {
   cursor: pointer;
   text-decoration: none;
 
@@ -492,13 +486,8 @@
 @media (prefers-reduced-motion: reduce) {
 
   .c-card,
-  .card,
   .c-card--related,
-  .c-card--framed,
-  .c-card--callout,
-  .c-card--formula,
-  .related-card,
-  .card--framed {
+  .c-card--framed {
     transition-duration: var(--site-motion-reduced-duration);
   }
 

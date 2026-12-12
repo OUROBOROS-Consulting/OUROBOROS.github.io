@@ -19,7 +19,7 @@ permalink: /resources/
 <div class="page-body">
   <h2 class="text-s">AI and data</h2>
   <p>Guides for teams deciding how to use AI, protect information, and check data.</p>
-  <div class="c-related-grid c-related-grid--resources">
+  <div class="c-grid c-grid--2">
 
     <article class="c-card c-card--related">
       <p class="rc-tag">Guides</p>
@@ -39,7 +39,7 @@ permalink: /resources/
 
   <h2 class="text-s">Public-interest resources</h2>
   <p>Free references and guides on safety, trauma, institutional accountability, and related topics. These are separate from consulting services.</p>
-  <div class="c-related-grid c-related-grid--resources">
+  <div class="c-grid c-grid--2">
     <article class="c-card c-card--related">
       <p class="rc-tag">Public Service</p>
       <h3 class="c-card__title">PSAs</h3>

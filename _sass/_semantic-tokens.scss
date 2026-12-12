@@ -12,6 +12,7 @@
   --sem-spacing-md: var(--p-space-200);
   --sem-spacing-lg: var(--p-space-300);
   --sem-spacing-xl: var(--p-space-400);
+  --sem-spacing-xxl: var(--p-space-900);
 
   /* ── Radius (Shape) ────────────────────────────────────────────────────── */
   --sem-shape-none: var(--p-radius-0);
@@ -56,10 +57,12 @@
   --site-error-text: var(--p-color-on-error-dark);
 
   /* ── Layout ────────────────────────────────────────────────────────────── */
+  --site-border-width-lg: 5px;
+  --site-border-width-md: 3px;
   --site-border-width: 1px;
   --site-border-width-emphasis: 0.25rem;
   --site-footer-content-max-width: 76rem;
-  --sem-color-outline: #CCCCCC;
+  --sem-color-outline: var(--p-color-white);
 
   // Added button hover glow:
   --site-button-hover-glow: rgba(var(--p-ember-gold-600), 0.4);

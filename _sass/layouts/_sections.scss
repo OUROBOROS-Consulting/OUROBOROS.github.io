@@ -1,21 +1,29 @@
-/* 
+/*
  * SECTION LAYOUT & FLOW CONTROL STYLES
  * Responsibilities: Defining how structured content (sections) are laid out on a page.
  */
 
+.page-body {
+  margin: var(--sem-spacing-xxl);
+  padding: var(--sem-spacing-xxl);
+}
+
 /* General section padding and flow control markers. */
 .page-body > :is(.page-section, .collection-section) {
-  padding-block: var(--sem-spacing-xl) 0;
+
+  padding-block: var(--sem-spacing-xxl);
 }
 
 .page-body > :is(.page-section, .collection-section):last-of-type {
+  margin: var(--sem-spacing-xxl);
+  padding: var(--sem-spacing-xxl);
   padding-bottom: var(--sem-spacing-xl);
 }
 
 /* Make sections layout use article styling */
 .c-article__body {
-  padding: 0;
-  margin: 0;
+  padding: var(--sem-spacing-xxl);
+  margin: var(--sem-spacing-xxl);
 }
 
 .c-article__body section.section {

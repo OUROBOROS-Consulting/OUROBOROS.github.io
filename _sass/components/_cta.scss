@@ -8,7 +8,7 @@
 #cta {
   position: relative;
   isolation: isolate;
-  background-color: var(--sem-color-surface);
+  // background-color: var(--sem-color-surface);
   background-size: cover, cover;
   background-position: center, center;
   background-repeat: no-repeat;
@@ -29,14 +29,17 @@
 }
 
 .c-cta__inner {
-  background-color: var(--sem--color-surface);
+  background-color: var(--sem-color-hero-bg);
+  border: var(--site-border-width-lg) solid var(--sem-color-hero-title);
   display: grid;
+  self-justify: center;
   grid-template-columns: 1fr;
   align-items: center;
-  padding: var(--sem-spacing-xl) var(--sem-spacing-xl);
+  margin: var(--sem-spacing-xxl);
+  padding: var(--sem-spacing-xxl);
   gap: var(--sem-spacing-xl);
-  width: min(100%, var(--site-footer-content-max-width));
-  margin-inline: auto;
+  // width: min(100%, var(--site-footer-content-max-width));
+  // margin-inline: auto;
 }
 
 .c-cta__copy {
