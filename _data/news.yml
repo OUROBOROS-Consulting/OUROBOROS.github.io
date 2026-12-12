@@ -2,37 +2,47 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-12-11
+generated: 2026-12-12
 sections:
   - id: ai
     title: "Artificial intelligence"
     blurb: "What the systems can actually do, who is deploying them, and what that costs the people on the receiving end."
     items:
-      - title: "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’"
-        url: "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time"
+      - title: "Maryland declares state of emergency as cyber-attacks affect government websites across US"
+        url: "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
         source: "The Guardian"
-        date: 2026-12-09
-        summary: "Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselves Executives who “set loose AI that puts people at risk” should face serious consequences including jail time “if..."
+        date: 2026-12-11
+        summary: "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced..."
+      - title: "AI risks need checking before tech is deployed, not after | Letters"
+        url: "https://www.theguardian.com/technology/2026/dec/11/ai-risks-need-checking-before-tech-is-deployed-not-after"
+        source: "The Guardian"
+        date: 2026-12-11
+        summary: "Readers respond to articles on the threats posed by artificial intelligence systems and the urgent need for regulation Jonathan Freedland is right to argue that artificial intelligence needs safeguards comparable to..."
+      - title: "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space"
+        url: "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution"
+        source: "The Guardian"
+        date: 2026-12-11
+        summary: "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being powered by a fleet of natural gas..."
+      - title: "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks"
+        url: "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+        source: "The Guardian"
+        date: 2026-12-11
+        summary: "Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame Australian government says ‘AI in the hands of criminal gangs’..."
+      - title: "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren"
+        url: "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang"
+        source: "The Guardian"
+        date: 2026-12-11
+        summary: "Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate..."
+      - title: "AI is about to bestow income inequality we’ve never seen before"
+        url: "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy"
+        source: "The Guardian"
+        date: 2026-12-11
+        summary: "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The burst in income..."
       - title: "Fraud prevention as a catalyst for growth"
         url: "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
         source: "MIT Technology Review"
         date: 2026-12-09
         summary: "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale..."
-      - title: "One job for every £13m: analysis raises questions over local benefits of datacentre investment"
-        url: "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland"
-        source: "The Guardian"
-        date: 2026-12-09
-        summary: "Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040 Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres..."
-      - title: "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack"
-        url: "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
-        source: "The Guardian"
-        date: 2026-12-09
-        summary: "The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings Chat logs quoted in a new court filing show that ChatGPT..."
-      - title: "Anthropic bans using Claude chatbot to crack encryption systems"
-        url: "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
-        source: "The Guardian"
-        date: 2026-12-08
-        summary: "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure..."
       - title: "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern"
         url: "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
         source: "Ars Technica"
@@ -156,15 +166,35 @@ sections:
         source: "Retraction Watch"
         date: 2026-12-07
         summary: "Biomedicine and Pharmacotherapy has retracted 136 papers this year — the result of a “comprehensive review” of the journal’s contents by the research integrity team at Elsevier, which publishes the journal. “The review..."
-      - title: "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults"
-        url: "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter"
-        source: "ProPublica"
-        date: 2026-12-02
-        summary: "The post Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults appeared first on ProPublica ."
   - id: privacy
     title: "Privacy and surveillance"
     blurb: "Data brokers, monitoring, and the law that does or does not restrain them."
     items:
+      - title: "Massachusetts Legislature Passes Social Media Legislation That Combats Manipulative Design. Now, It Should Pass a Strong Data Privacy Law."
+        url: "https://epic.org/massachusetts-legislature-passes-social-media-legislation-that-combats-manipulative-design-now-it-should-pass-a-strong-data-privacy-law/"
+        source: "EPIC"
+        date: 2026-12-11
+        summary: "The bill's passage is an overall win for social media users in the state, who are now poised to receive important protections from the tech industry’s manipulative design practices. EPIC urges the Legislature to..."
+      - title: "EPIC, Coalition Call on Congress to Oppose Including FISA Section 702 Reauthorization In NDAA"
+        url: "https://epic.org/epic-coalition-call-on-congress-to-oppose-including-fisa-section-702-reauthorization-in-ndaa/"
+        source: "EPIC"
+        date: 2026-12-10
+        summary: "EPIC, Demand Progress, and a coalition of civil society are urging Congressional leaders and Congress to oppose the inclusion of FISA Section 702 reauthorization in the National Defense Authorization Act (NDAA) or any..."
+      - title: "Supreme Court Unanimously Agrees with EPIC, Upholds Video Privacy Protection Act in Major Win for Consumer Privacy"
+        url: "https://epic.org/supreme-court-unanimously-agrees-with-epic-upholds-video-privacy-protection-act-in-major-win-for-consumer-privacy/"
+        source: "EPIC"
+        date: 2026-12-09
+        summary: "In Salazar v. Paramount Global, the United States Supreme Court issued an opinion securing the rights of consumers in the privacy of their video streaming records."
+      - title: "A Privacy-Lover’s Gift Guide"
+        url: "https://epic.org/a-privacy-lovers-gift-guide/"
+        source: "EPIC"
+        date: 2026-12-09
+        summary: "EPIC is here to provide you with a totally serious* privacy gift list for the people in your life who side-eye appliances that beep out of turn. *Disclaimer: this list is for humorous effect and is in no way intended to..."
+      - title: "EPIC Urges FTC to Protect Consumers from Impersonation Scams with New Recommendations"
+        url: "https://epic.org/epic-urges-ftc-to-protect-consumers-from-impersonation-scams-with-new-recommendations/"
+        source: "EPIC"
+        date: 2026-12-08
+        summary: "EPIC encouraged the FTC to enact a rule focused on the design of social media platforms’ advertising systems, including the information they collect on advertisers, how advertising systems are designed to use consumers’..."
       - title: "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless"
         url: "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable"
         source: "EFF Deeplinks"
@@ -175,26 +205,6 @@ sections:
         source: "EPIC"
         date: 2026-12-04
         summary: "“The Legal Council for Health Justice raised a separate concern about health data. ‘Per the Electronic Privacy Information Center (EPIC)’s report, widespread data extraction, profiling, and misuse of sensitive health..."
-      - title: "PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code"
-        url: "https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code-2/"
-        source: "EPIC"
-        date: 2026-12-03
-        summary: "WASHINGTON, D.C. – Today, the Electronic Privacy Information Center (EPIC) and Design It For Us released the 2027 Model Age-Appropriate Design Code (AADC), an updated version of the model kids online safety bill EPIC..."
-      - title: "Democracy Docket: Trump administration still pursuing federal voter lists for 2028 election, legal filing suggests"
-        url: "https://epic.org/democracy-docket-trump-administration-still-pursuing-federal-voter-lists-for-2028-election-legal-filing-suggests/"
-        source: "EPIC"
-        date: 2026-12-03
-        summary: "“In September, the Electronic Privacy Information Center (EPIC) challenged the lists’ creation as violating the U.S. Constitution by usurping states’ power to administer elections and determine voter eligibility. The..."
-      - title: "PBS News Horizons: How much privacy is left in an age of surveillance?"
-        url: "https://epic.org/pbs-news-horizons-how-much-privacy-is-left-in-an-age-of-surveillance/"
-        source: "EPIC"
-        date: 2026-12-03
-        summary: "“We are all being watched in ways we never imagined, including vehicle tracking, facial recognition technology and data mining. What does all this digital surveillance mean for the right to privacy? And as a backlash..."
-      - title: "Watching the Watchers: ALPRs Under Fire from House Judiciary Committee"
-        url: "https://epic.org/watching-the-watchers-alprs-under-fire-from-house-judiciary-committee/"
-        source: "EPIC"
-        date: 2026-12-02
-        summary: "Regardless of which approach policymakers take to regulate this mass surveillance technology, it is clear that Congress is ready to act on ALPRs. EPIC has long opposed the unchecked expansion of ALPRs and recently filed..."
       - title: "Lawmakers Probe Data Security at ID Verification Firms"
         url: "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
         source: "Krebs on Security"
@@ -220,8 +230,3 @@ sections:
         source: "EFF Deeplinks"
         date: 2026-11-18
         summary: "Do automated license plate readers (ALPRs) have any place in our communities? That question has been a hot topic in city council meetings , community conversations , and news coverage around the country for months. This..."
-      - title: "Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy"
-        url: "https://www.eff.org/deeplinks/2026/11/amazon-rings-new-indoor-surveillance-drone-not-compatible-privacy"
-        source: "EFF Deeplinks"
-        date: 2026-11-16
-        summary: "Amazon Ring has finally announced their long-dreaded indoor drone , a small flying surveillance device connected to their security suite of products that can fly around your house filming and recording things. The..."
