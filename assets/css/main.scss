@@ -101,54 +101,20 @@ a.skip-link:hover {
   text-decoration: none;
   font-weight: 600;
   border-radius: 0;
-  box-shadow: 0 0 0 2px var(--p-ember-gold-bright-1);
+  box-shadow: 0 0 0 2px var(--sem-focus-ring-color); /* Use semantic focus color */
 }
 
+  /* Ensure all interactive elements have a visible focus state */
 a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:hover, :focus-visible) {
-  color: var(--p-color-white);
-  outline: var(--site-focus-ring-width-thin) solid var(--site-focus-ring-color);
+  color: var(--sem-color-primary); /* Use semantic color */
+  outline: var(--sem-focus-ring-width-thin) solid var(--sem-focus-ring-color);
 }
 
-:where(
-  input:not([type]),
-  input[type="text"],
-  input[type="email"],
-  input[type="tel"],
-  input[type="url"],
-  input[type="search"],
-  input[type="password"],
-  input[type="number"],
-  input[type="date"],
-  input[type="time"],
-  input[type="datetime-local"],
-  input[type="month"],
-  input[type="week"],
-  select,
-  textarea,
-  [contenteditable="true"]
-) {
-  font-family: var(--font-mono);
-}
-
-.page-body--banded .page-section-label {
-  box-sizing: border-box;
-  width: auto;
-  max-width: none;
-  margin-inline: calc(50% - 50vw);
-  padding: var(--sem-spacing-lg);
-  border: var(--sem-border-width-emphasis) solid var(--sem-color-primary);
-  color: var(--sem-color-on-surface);
-  background-color: var(--sem-color-surface);
-  background-image:
-    linear-gradient(var(--sem-marble-overlay-strong), var(--sem-marble-overlay-strong)),
-    url("../images/Marble.png");
-  background-size: cover, 720px 720px;
-  background-position: center, center;
-  background-repeat: no-repeat, repeat;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .progress-bar-horizontal {
-    transition: none;
-  }
+/*
+ * ACCESSIBILITY OVERRIDE: High Contrast Text for Image Backgrounds
+ * This rule ensures that any element with a background image (like marble patterns)
+ * uses a high-contrast text color, overriding potential theme token conflicts.
+ */
+[style*="background-image"] {
+  color: var(--p-color-ink-palantir-light) !important;
 }

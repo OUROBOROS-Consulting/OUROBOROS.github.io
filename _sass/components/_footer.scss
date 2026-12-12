@@ -36,7 +36,7 @@
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   grid-template-rows: auto auto;
-  align-items: start;
+  align-items: center;
   gap: var(--sem-spacing-xl);
   width: min(100%, var(--site-footer-content-max-width));
   margin-inline: auto;
@@ -78,8 +78,24 @@
 }
 
 .c-footer__availability .c-hours {
-  border-radius: var(--sem-shape-md);
-  background-color: var(--sem-color-surface);
+display: flex;
+flex-direction: column;
+justify-content: center;
+// retain existing styles for visual structure
+display: flex;
+flex-direction: column;
+justify-content: center; /* Vertically aligns content within the hours block */
+align-items: center;    /* Ensures internal elements are centered horizontally */
+display: flex;
+flex-direction: column;
+justify-content: center; /* Vertically centers content */
+align-items: center;    /* Centers content horizontally */
+display: flex;
+flex-direction: column; /* Stacks Day and Hours vertically */
+justify-content: center; /* Centers content along the cross-axis (vertically) */
+align-items: flex-start; /* Aligns content to the left within the cell */
+border-radius: var(--sem-shape-md);
+background-color: var(--sem-color-surface);
 }
 
 .c-footer__social-link {
@@ -151,7 +167,7 @@
   align-items: flex-start;
   gap: var(--sem-spacing-xs);
   text-align: left;
-  font-size: var(--sem-typescale-body-small-size);
+  font-size: var(--sem-typescale-body);
 }
 
 .c-footer__copy {

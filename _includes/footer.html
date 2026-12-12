@@ -10,73 +10,59 @@
       height="1000">
   </a> -->
 
-  <div class="c-footer__inner">
-    <!-- availability unchanged -->
-    <div class="c-footer__availability">
+  <div class="c-footer__inner grid-layout">
+    <!-- Newsletter -->
+    <div class="c-footer__brand col-span-auto">
+      {% include newsletter.html %}
+    </div>
+
+    <!-- Column 1: Availability -->
+    <div class="c-footer__availability col-span-1">
       {% include hours.html %}
     </div>
-    <!-- brand block unchanged -->
-    <div class="c-footer__brand">
-      <div class="c-footer__credits">
-        <p class="c-footer__copy">
-          Site design and development by <a href="{{ site.github_url }}" target="_blank" rel="noopener noreferrer">{{
-            site.author }}</a>.
-        </p>
-        <p class="c-footer__copy">
-          &copy; {{ 'now' | date: "%Y" }} {{ site.author }}. All rights reserved.
-        </p>
-      </div>
 
+    <!-- Column 2: Brand and Credits (Combined info) -->
+    <div class="c-footer__brand col-span-auto">
       <!-- Legal Links -->
-      <nav class="c-disclaimer-bar__links" aria-label="Legal links">
+      <nav class="c-disclaimer-bar__links col-disclaimer-links" aria-label="Legal links">
         <a href="{{ '/disclaimer/' | relative_url }}" class="c-disclaimer-bar__link">Disclaimer</a>
         &middot;
         <a href="{{ '/privacy/' | relative_url }}" class="c-disclaimer-bar__link">Privacy</a>
         &middot;
         <a href="{{ '/accessibility/' | relative_url }}" class="c-disclaimer-bar__link">Accessibility</a>
         &middot;
-        <a href="{{ '/llm-disclosure/' | relative_url }}" class="c-disclaimer-bar__link">LLM
-          Disclosure</a>
+        <a href="{{ '/llm-disclosure/' | relative_url }}" class="c-disclaimer-bar__link">LLM Disclosure</a>
         &middot;
-        <a href="{{ '/sitemap.xml' | relative_url }}" class="c-disclaimer-bar__link" title="Full site map">
-          Sitemap
-        </a>
+        <a href="{{ '/sitemap.xml' | relative_url }}" class="c-disclaimer-bar__link" title="Full site map">Sitemap</a>
       </nav>
 
       <!-- Social Links -->
-      <nav class="c-footer__links" aria-label="Social links">
+      <nav class="c-footer__links col-social-links" aria-label="Social links">
         <a href="{{ site.figma_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
-          aria-label="Figma">
-          <i class="ph-fill ph-figma-logo" aria-hidden="true"></i>
-        </a>
+          aria-label="Figma"><i class="ph-fill ph-figma-logo" aria-hidden="true"></i></a>
         <a href="{{ site.github_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
-          aria-label="GitHub">
-          <i class="ph-fill ph-github-logo" aria-hidden="true"></i>
-        </a>
+          aria-label="GitHub"><i class="ph-fill ph-github-logo" aria-hidden="true"></i></a>
         <a href="{{ site.linkedin_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
-          aria-label="LinkedIn">
-          <i class="ph-fill ph-linkedin-logo" aria-hidden="true"></i>
-        </a>
+          aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo" aria-hidden="true"></i></a>
         <a href="{{ site.instagram_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
-          aria-label="Instagram">
-          <i class="ph-fill ph-instagram-logo" aria-hidden="true"></i>
-        </a>
+          aria-label="Instagram"><i class="ph-fill ph-instagram-logo" aria-hidden="true"></i></a>
         <a href="{{ site.threads_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
-          aria-label="Threads">
-          <i class="ph-fill ph-threads-logo" aria-hidden="true"></i>
-        </a>
+          aria-label="Threads"><i class="ph-fill ph-threads-logo" aria-hidden="true"></i></a>
         <a href="{{ site.x_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
-          aria-label="X">
-          <i class="ph-fill ph-x-logo" aria-hidden="true"></i>
-        </a>
+          aria-label="X"><i class="ph-fill ph-x-logo" aria-hidden="true"></i></a>
         <a href="{{ site.substack_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
-          aria-label="ouroborOS on Substack">
-          <i class="ph-fill ph-bookmark" aria-hidden="true"></i>
-        </a>
-        <a href="{{ '/intake' | relative_url }}" class="c-footer__social-link" aria-label="Contact">
-          <i class="ph-fill ph-envelope" aria-hidden="true"></i>
-        </a>
+          aria-label="ouroborOS on Substack"><i class="ph-fill ph-bookmark" aria-hidden="true"></i></a>
+        <a href="{{ '/intake' | relative_url }}" class="c-footer__social-link" aria-label="Contact"><i
+            class="ph-fill ph-envelope" aria-hidden="true"></i></a>
       </nav>
+    </div>
+
+    <div class="c-footer__brand col-span-auto">
+      <div class="c-footer__credits">
+        <p class="c-footer__copy">Site design and development by <a href="{{ site.github_url }}" target="_blank"
+            rel="noopener noreferrer">{{ site.author }}</a>.</p>
+        <p class="c-footer__copy">&copy; {{ 'now' | date: "%Y" }} {{ site.author }}. All rights reserved.</p>
+      </div>
     </div>
   </div>
 </footer>

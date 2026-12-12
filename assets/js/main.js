@@ -182,25 +182,25 @@ if (document.readyState === 'loading') {
       mobileDropdowns?.forEach((dropdown) => {
         const dropdownRow = dropdown.querySelector('.c-nav__mobile-dropdown-row');
         if (!dropdownRow) return;
-        
+
         const hasChildren = dropdown.querySelector('.c-nav__mobile-dropdown-menu');
         if (!hasChildren) return;
-        
+
         const dropdownLink = dropdownRow.querySelector('.c-nav__link');
         const chevron = dropdownRow.querySelector('.ph-caret-down');
-        
+
         if (!dropdownLink || !chevron) return;
-        
+
         dropdownRow.addEventListener('click', (e) => {
           e.stopPropagation();
           const isOpen = dropdown.classList.toggle('is-open');
           const chevron = dropdownRow.querySelector('.ph-caret-down');
           const link = dropdownRow.querySelector('.c-nav__link');
-          
+
           chevron.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
           link.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         });
-        
+
         // Keyboard support
         dropdownRow.addEventListener('keydown', (e) => {
           if (e.key === 'Enter' || e.key === ' ') {
@@ -247,25 +247,25 @@ if (document.readyState === 'loading') {
     mobileDropdowns?.forEach((dropdown) => {
       const dropdownRow = dropdown.querySelector('.c-nav__mobile-dropdown-row');
       if (!dropdownRow) return;
-      
+
       const hasChildren = dropdown.querySelector('.c-nav__mobile-dropdown-menu');
       if (!hasChildren) return;
-      
+
       const dropdownLink = dropdownRow.querySelector('.c-nav__link');
       const chevron = dropdownRow.querySelector('.ph-caret-down');
-      
+
       if (!dropdownLink || !chevron) return;
-      
+
       dropdownRow.addEventListener('click', (e) => {
         e.stopPropagation();
         const isOpen = dropdown.classList.toggle('is-open');
         const chevron = dropdownRow.querySelector('.ph-caret-down');
         const link = dropdownRow.querySelector('.c-nav__link');
-        
+
         chevron.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
         link.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       });
-      
+
       // Keyboard support
       dropdownRow.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
@@ -336,39 +336,39 @@ if (document.readyState === 'loading') {
 // blocking inline script in <head> already applied any stored choice before
 // this file loaded, so this only wires the button and keeps its icon/label
 // in sync.
-(function initThemeToggle() {
-  const STORAGE_KEY = 'ouroboros-theme';
-  const btn = document.getElementById('theme-toggle');
-  if (!btn) return;
+// (function initThemeToggle() {
+//   const STORAGE_KEY = 'ouroboros-theme';
+//   const btn = document.getElementById('theme-toggle');
+//   if (!btn) return;
 
-  const icon = btn.querySelector('i');
-  const label = btn.querySelector('.nav-extra-text');
+//   const icon = btn.querySelector('i');
+//   const label = btn.querySelector('.nav-extra-text');
 
-  function currentTheme() {
-    const stored = document.documentElement.getAttribute('data-theme');
-    if (stored === 'light' || stored === 'dark') return stored;
-    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-  }
+//   function currentTheme() {
+//     const stored = document.documentElement.getAttribute('data-theme');
+//     if (stored === 'light' || stored === 'dark') return stored;
+//     return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+//   }
 
-  function applyIcon(theme) {
-    if (icon) {
-      icon.classList.toggle('ph-moon', theme === 'dark');
-      icon.classList.toggle('ph-sun', theme === 'light');
-    }
-    if (label) label.textContent = theme === 'dark' ? 'Dark' : 'Light';
-    btn.setAttribute('aria-label', theme === 'dark'
-      ? 'Dark theme. Activate to switch to light theme.'
-      : 'Light theme. Activate to switch to dark theme.');
-  }
+//   function applyIcon(theme) {
+//     if (icon) {
+//       icon.classList.toggle('ph-moon', theme === 'dark');
+//       icon.classList.toggle('ph-sun', theme === 'light');
+//     }
+//     if (label) label.textContent = theme === 'dark' ? 'Dark' : 'Light';
+//     btn.setAttribute('aria-label', theme === 'dark'
+//       ? 'Dark theme. Activate to switch to light theme.'
+//       : 'Light theme. Activate to switch to dark theme.');
+//   }
 
-  applyIcon(currentTheme());
+//   applyIcon(currentTheme());
 
-  btn.addEventListener('click', () => {
-    const next = currentTheme() === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
-    try {
-      localStorage.setItem(STORAGE_KEY, next);
-    } catch (err) { /* storage may be blocked; theme still applies for this page load */ }
-    applyIcon(next);
-  });
-})();
+//   btn.addEventListener('click', () => {
+//     const next = currentTheme() === 'dark' ? 'light' : 'dark';
+//     document.documentElement.setAttribute('data-theme', next);
+//     try {
+//       localStorage.setItem(STORAGE_KEY, next);
+//     } catch (err) { /* storage may be blocked; theme still applies for this page load */ }
+//     applyIcon(next);
+//   });
+// })();

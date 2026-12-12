@@ -16,11 +16,12 @@ tagline_2: >
 cta_label: Why go local?
 cta_icon: ph ph-fill ph-arrow-fat-line-right
 cta_url: /services/technology/#automation
-cta2_label: Book a call
-cta2_icon: ph ph-fill ph-envelope
-cta2_url: /intake/
 
-# About
+# Sign up for our newsletter
+cta2_label: Sign up for our newsletter
+cta2_url: /newsletter/
+
+cta2_label: Sign up for our newsletter
 about_heading: Proof in the numbers
 
 stats:

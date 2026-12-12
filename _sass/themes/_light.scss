@@ -14,65 +14,66 @@
  limitations under the License.
 */
 
-:root[data-theme="light"] {
+@mixin light-tokens {
   color-scheme: light;
-  --sem-color-surface-tint: var(--sem-color-primary); /* Surface tint */
-  --sem-color-surface-tint-color: var(--sem-color-primary); /* Surface tint color */
-  --sem-color-on-error-container: var(--md-sys-palette-error20); /* On error container */
-  --sem-color-on-error: var(--md-sys-palette-error80); /* On error */
-  --sem-color-error-container: var(--md-sys-palette-error 30); /* Error container */
-  --sem-color-on-tertiary-container: var(--p-void-900); /* On tertiary container */
-  --sem-color-on-error-container: var(--sem-color-error);
-  --sem-color-on-error: var(--sem-color-error); /* On error */
-  /* Error container */
-  --sem-color-error-container: var(--sem-color-error);
-  /* On tertiary container */
-  --sem-color-on-tertiary-container: var(--p-void-900);
-  /* On tertiary */
-  --sem-color-on-tertiary: var(--p-forensic-100);
-  /* Tertiary container */
-  --sem-color-tertiary-container: var(--p-ember-amber-300);
+
+  /* Surface tint */
+  --sem-color-surface-tint: var(--sem-color-primary);
+  --sem-color-surface-tint-color: var(--sem-color-primary);
+
+  /* Error */
+  --sem-color-error: var(--md-sys-palette-error40);
+  --sem-color-on-error: var(--md-sys-palette-error100);
+  --sem-color-error-container: var(--md-sys-palette-error90);
+  --sem-color-on-error-container: var(--md-sys-palette-error10);
+
   /* Tertiary */
   --sem-color-tertiary: var(--p-ember-amber-900);
-  /* Shadow */
-  --sem-color-shadow: var(--sem-color-surface);
-  /* Error */
-  --sem-color-error: var(--sem-color-on-surface);
-  /* Outline */
-  --sem-color-outline: var(--p-forensic-500);
-  /* On background */
-  --sem-color-on-background: var(--p-void-900);
-  /* Background */
-  --sem-color-background: var(--p-forensic-100);
-  /* Inverse on surface */
-  --sem-color-inverse-on-surface: var(--p-forensic-100);
-  /* Inverse surface */
-  --sem-color-inverse-surface: var(--p-forensic-700);
-  /* On surface variant */
-  --sem-color-on-surface-variant: var(--p-forensic-700);
-  /* On surface */
-  --sem-color-on-surface: var(--p-void-900);
-  /* Surface Variant */
-  --sem-color-surface-variant: var(--p-forensic-200);
-  /* Surface */
-  --sem-color-surface: var(--p-color-ink-palantir-light);
-  /* On secondary container */
-  --sem-color-on-secondary-container: var(--p-void-900);
-  /* On secondary */
-  --sem-color-on-secondary: var(--p-forensic-100);
-  /* Secondary container */
-  --sem-color-secondary-container: var(--p-ember-gold-300);
+  --sem-color-on-tertiary: var(--p-forensic-100);
+  --sem-color-tertiary-container: var(--p-ember-amber-300);
+  --sem-color-on-tertiary-container: var(--p-void-900);
+
   /* Secondary */
   --sem-color-secondary: var(--p-ember-gold-800);
-  /* Inverse primary */
-  --sem-color-inverse-primary: var(--p-ember-gold-600);
-  --sem-color-on-primary-container: var(--p-void-900); /* On primary container */
-  --sem-color-on-primary: var(--p-forensic-100); /* On primary */
-  --sem-color-primary-container: var(--p-ember-gold-300); /* Primary container */
+  --sem-color-on-secondary: var(--p-forensic-100);
+  --sem-color-secondary-container: var(--p-ember-gold-300);
+  --sem-color-on-secondary-container: var(--p-void-900);
+
   /* Primary */
   --sem-color-primary: var(--p-ember-gold-900);
-  --sem-color-primary: var(--p-ember-gold-600);
+  --sem-color-on-primary: var(--p-forensic-100);
+  --sem-color-primary-container: var(--p-ember-gold-300);
+  --sem-color-on-primary-container: var(--p-void-900);
+  --sem-color-inverse-primary: var(--p-ember-gold-600);
+
+  /* Background and surface */
+  --sem-color-background: var(--p-forensic-100);
+  --sem-color-on-background: var(--p-void-900);
+  --sem-color-surface: var(--p-color-ink-palantir-light);
+  --sem-color-on-surface: var(--p-void-900);
+  --sem-color-surface-variant: var(--p-forensic-200);
+  --sem-color-on-surface-variant: var(--p-forensic-700);
+  --sem-color-inverse-surface: var(--p-forensic-700);
+  --sem-color-inverse-on-surface: var(--p-forensic-100);
+
+  /* Outline and shadow */
+  --sem-color-outline: var(--p-forensic-500);
+  --sem-color-shadow: var(--md-sys-palette-neutral0);
+
+  /* Text */
   --sem-color-text-primary: var(--p-color-ink-dark);
   --sem-color-text-secondary: var(--p-color-ink-palantir-dark);
   --sem-color-text-tertiary: var(--p-ember-gold-800);
+}
+
+// Explicit choice from the toggle
+:root[data-theme="light"] {
+  @include light-tokens;
+}
+
+// No stored choice: follow the OS
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    @include light-tokens;
+  }
 }

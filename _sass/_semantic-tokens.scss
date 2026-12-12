@@ -124,4 +124,9 @@
   --site-card-title-size: var(--sem-typescale-title-large-size);
   --site-card-title-line-height: var(--sem-typescale-title-large-line-height);
   --site-safety-target-min-height: 2.75rem;
+
+  // Hero
+  --sem-color-hero-bg: var(--p-color-ink-palantir-dark);
+  --sem-color-hero-title: var(--p-color-white);
+  --sem-color-hero-text: var(--p-color-ink-palantir-light);
 }

@@ -1,0 +1,13 @@
+/* Component style for image display slots in design portfolios */
+.design-portfolio__image-slot {
+  width: 100%;
+  overflow: hidden;
+  display: block; /* Ensures it behaves like a container */
+}
+
+.design-portfolio__image-slot img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover; /* Helps maintain aspect ratio consistency if needed */
+}

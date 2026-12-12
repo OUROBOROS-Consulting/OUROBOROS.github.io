@@ -83,12 +83,22 @@
     </div>
   </div>
 
-  <!-- Hero Art -->
-  <div class="c-hero__image {% if page.hero_image %}c-hero__image--media{% else %}c-hero__image--icon{% endif %}">
+{% comment %} Determine the default hero image based on page concept {% endcomment %}
+{% assign default_image = 'assets/images/ASCII-Tech.jpg' %}
+
+{% if page.concept == 'design' %}
+  {% assign default_image = 'assets/images/ASCII-Design.jpg' %}
+{% elsif page.concept == 'tech' %}
+  {% assign default_image = 'assets/images/ASCII-Tech.jpg' %}
+{% elsif page.concept == 'community' %}
+  {% assign default_image = 'assets/images/Social-Preview.jpg' %}
+{% endif %}
+
+<div class="c-hero__image {% if page.hero_image %}c-hero__image--media{% else %}c-hero__image--icon{% endif %}">
     {% if page.hero_image %}
     <img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_image_alt | default: '' | escape }}" width="640" height="480" fetchpriority="high">
     {% else %}
-    <i class="ph-fill {{ hero_icon }} c-hero__icon" aria-hidden="true"></i>
+    <img src="{{ 'assets/images/' | append: default_image | relative_url }}" alt="Hero Art" width="640" height="480" fetchpriority="high">
     {% endif %}
-  </div>
+</div>
 </section>

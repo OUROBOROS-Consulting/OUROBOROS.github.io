@@ -12,17 +12,6 @@
   margin: 0;
 }
 
-.design-portfolio__image-slot {
-  display: grid;
-  min-height: 14rem;
-  aspect-ratio: 4 / 3;
-  align-content: center;
-  justify-items: center;
-  gap: var(--sem-spacing-sm);
-  border: var(--site-border-width) dashed var(--sem-color-outline);
-  background-color: var(--sem-color-surface-variant);
-  text-align: center;
-}
 
 .design-portfolio__caption {
   padding-top: var(--sem-spacing-md);
