@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Projects
-permalink: /projects/
+permalink: /work/
 description: "Selected work in private AI, data quality, and federal public-health technology."
 ---
 

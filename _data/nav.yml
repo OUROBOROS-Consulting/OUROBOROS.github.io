@@ -9,7 +9,7 @@
       url: /consulting-faq/
 
 - title: Work
-  url: /projects/
+  url: /work/
   children:
     - title: Case Studies
       url: /case-studies/

@@ -1,20 +1,16 @@
 // ── Hero Organism (M3 Semantic / Fibonacci) ─────────────────────────────────
 // Responsibility: Layout and arrangement of brand identity and primary copy.
-// Fibonacci ratio: 1.618 (golden ratio) - used for proportions
-//
+// One markup (_includes/hero.html), two variants: .c-hero--home and .c-hero--page.
 
 .c-hero {
   position: relative;
   background-color: var(--sem-color-hero-bg);
   box-sizing: border-box;
   display: grid;
-  grid-template-columns: 1fr 1fr; // Fibonacci: content gets 1.618x the space
+  grid-template-columns: 1fr 1fr;
   grid-template-areas: "content image" "content image" "content image";
-  /* Unified across page types */
   align-content: center;
   align-items: center;
-  column-gap: clamp(2rem, 5vw, 5rem);
-  row-gap: var(--sem-spacing-xl);
   width: min(100%, 123rem);
   min-height: 100vh;
   min-height: 100dvh;
@@ -33,14 +29,12 @@
   max-width: 65ch;
 }
 
-/* For the inner pages non-home layout */
-.c-hero__content-body {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sem-spacing-md);
+.c-hero__back {
+  margin-bottom: var(--sem-spacing-sm);
 }
 
-.c-hero__subtitle {
+.c-hero__subtitle,
+.c-hero__eyebrow {
   margin: 0;
   font-size: clamp(1.1rem, 2.7vw, 1.5rem);
   font-weight: 600;
@@ -72,12 +66,6 @@
   margin-bottom: 0;
 }
 
-.c-hero__buttons {
-  display: flex;
-  gap: var(--sem-spacing-md);
-  flex-wrap: wrap;
-}
-
 .c-hero__tags {
   display: flex;
   flex-wrap: wrap;
@@ -99,16 +87,15 @@
   margin-top: var(--sem-spacing-md);
 }
 
-.c-hero__actions p {
-  margin: 0;
-}
-
+.c-hero__actions p,
 .c-hero__price {
   margin: 0;
 }
 
+// ── Image ───────────────────────────────────────────────────────────────────
+
 .c-hero__image {
-  position: relative;
+  position: relative; // containing block for the grain overlay and the CRT canvas
   grid-area: image;
   place-self: center;
   width: min(130%, 66rem);
@@ -121,179 +108,11 @@
   height: 100%;
   object-fit: cover;
   border-radius: var(--site-card-radius);
+  filter: contrast(1.05) saturate(1.1);
 }
 
-/* Back button for page hero */
-.c-hero__back {
-  margin-bottom: var(--sem-spacing-sm);
-}
-
-/* Identity/Eyebrow for inner pages */
-.c-hero__eyebrow {
-  margin: 0;
-}
-
-/* Icon fallback for inner pages */
-.c-hero__icon {
-  font-size: clamp(6rem, 15vw, 10rem);
-  color: var(--sem-color-on-surface);
-  place-self: center;
-  line-height: 1;
-}
-
-// ── Page Hero Variant (full-width) ──────────────────────────────────────────
-// Used on non-home pages with full-width layout
-
-.c-hero--page {
-  position: relative;
-  box-sizing: border-box;
-  width: 100%;
-  min-height: clamp(32rem, 72vh, 46rem);
-  min-height: clamp(32rem, 72dvh, 46rem);
-  padding: clamp(4.5rem, 8vh, 6rem) clamp(2.5rem, 7vw, 5rem);
-  padding-bottom: clamp(4.5rem, 7vh, 6rem);
-  margin-inline: auto;
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-  grid-template-areas: "content image";
-  align-items: center;
-  gap: clamp(2rem, 5vw, 4rem);
-  background-color: var(--sem-color-hero-bg);
-  border: 0;
-  border-bottom: var(--site-border-width) solid color-mix(in srgb, var(--sem-color-primary) 35%, transparent);
-  background-image: url("../images/Abstract.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-.c-hero--page::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  // background-color: rgba(0, 0, 0, 0.62);
-  z-index: 1;
-  pointer-events: none;
-}
-
-.c-hero--page > * {
-  position: relative;
-  z-index: 2;
-}
-
-.c-hero--page .c-hero__identity {
-  text-align: left;
-}
-
-// .c-hero--page .c-hero__identity h1 {
-//   font-size: clamp(2.5rem, 4.5vw, 4.75rem);
-//   line-height: 1.04;
-//   letter-spacing: -0.02em;
-//   font-weight: 900;
-//   text-align: left;
-//   color: var(--sem-color-on-surface);
-// }
-
-// .c-hero--page .c-hero__identity p {
-//   line-height: 1.6;
-//   color: var(--sem-color-on-surface);
-// }
-
-// .c-hero--page .c-hero__image {
-//   place-self: center;
-//   opacity: 0.45;
-// }
-
-.c-hero--page .c-hero__image--media {
-  width: min(100%, 38.5rem);
-  aspect-ratio: 4 / 3;
-}
-
-.c-hero--page .c-hero__image--icon {
-  display: grid;
-  place-items: center;
-  width: min(100%, 32rem);
-  aspect-ratio: 1 / 1;
-  opacity: 0.6;
-}
-
-.c-hero--page img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: var(--site-card-radius);
-}
-
-// Mobile breakpoints for both types of hero
-@media (max-width: 48rem) {
-
-  .c-hero,
-  .c-hero--page {
-    grid-template-columns: 1fr;
-    grid-template-areas: "content" "image";
-    column-gap: 0;
-    row-gap: var(--sem-spacing-md);
-    min-height: 100vh;
-    padding: 3.5rem 1.25rem 6rem;
-  }
-
-  .c-hero__content,
-  .c-hero--page .c-hero__content {
-    align-items: center;
-    text-align: center;
-  }
-
-  .c-hero__image {
-    width: min(100%, 20rem);
-    aspect-ratio: 16 / 9;
-  }
-
-  .c-hero--page .c-hero__image--media {
-    width: min(100%, 20rem);
-    aspect-ratio: 4 / 3;
-  }
-
-  .c-hero--page .c-hero__image--icon {
-    width: min(100%, 12rem);
-    aspect-ratio: 1 / 1;
-  }
-
-  // .c-hero__icon {
-  //   font-size: clamp(4rem, 12vw, 6rem);
-  // }
-
-  .c-hero__title {
-    font-size: clamp(2.25rem, 10vw, 3.5rem);
-  }
-
-  .c-hero__copy {
-    font-size: var(--sem-typescale-body-medium-size);
-    text-align: center;
-  }
-
-  .c-hero--page .c-hero__identity,
-  .c-hero--page .c-hero__identity h1 {
-    text-align: center;
-  }
-
-  .c-hero--page .c-hero__copy {
-    max-width: 38ch;
-    margin-inline: auto;
-  }
-
-  .c-hero__buttons,
-  .c-hero--page .c-hero__buttons,
-  .c-hero--page .c-hero__actions {
-    justify-content: center;
-  }
-
-  .c-hero__cta-icon {
-    display: none;
-  }
-}
-
-// Image filter effects (shared)
+// Film grain over the plain image. Skipped when the CRT canvas is present,
+// which supplies its own static and would otherwise expose this layer as a box.
 .c-hero__image::before {
   content: '';
   position: absolute;
@@ -305,11 +124,85 @@
   mix-blend-mode: overlay;
 }
 
-.c-hero__image img {
-  filter: contrast(1.05) saturate(1.1);
+.c-hero__image:has(.c-hero__fx)::before {
+  display: none;
 }
 
-.c-hero__icon {
+// CRT canvas. Size and position are set inline by crt.js.
+.c-hero__fx {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+}
+
+// ── Page Hero Variant (full-width) ──────────────────────────────────────────
+
+.c-hero--page {
+  width: 100%;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  grid-template-areas: "content image";
+  gap: clamp(2rem, 5vw, 4rem);
+  border-bottom: var(--site-border-width) solid color-mix(in srgb, var(--sem-color-primary) 35%, transparent);
+}
+
+.c-hero--page > * {
   position: relative;
   z-index: 2;
+}
+
+.c-hero--page .c-hero__image {
+  width: min(100%, 38.5rem);
+  aspect-ratio: 4 / 3;
+}
+
+// ── Mobile ──────────────────────────────────────────────────────────────────
+
+@media (max-width: 48rem) {
+
+  .c-hero,
+  .c-hero--page {
+    grid-template-columns: 1fr;
+    grid-template-areas: "content" "image";
+    gap: var(--sem-spacing-md);
+    min-height: 100vh;
+    padding: 3.5rem 1.25rem 6rem;
+  }
+
+  .c-hero__content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .c-hero__image {
+    width: min(100%, 20rem);
+    aspect-ratio: 16 / 9;
+  }
+
+  .c-hero--page .c-hero__image {
+    width: min(100%, 20rem);
+    aspect-ratio: 4 / 3;
+  }
+
+  .c-hero__title {
+    font-size: clamp(2.25rem, 10vw, 3.5rem);
+    text-align: center;
+  }
+
+  .c-hero__copy {
+    font-size: var(--sem-typescale-body-medium-size);
+    text-align: center;
+  }
+
+  .c-hero--page .c-hero__copy {
+    max-width: 38ch;
+    margin-inline: auto;
+  }
+
+  .c-hero__actions {
+    justify-content: center;
+  }
+
+  .c-hero__cta-icon {
+    display: none;
+  }
 }

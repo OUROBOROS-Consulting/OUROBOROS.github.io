@@ -20,12 +20,17 @@
 {% endcase %}
 {% endif %}
 
+{% assign key = page.url | split: '/' | join: ' ' | strip | replace: ' ', '-' | default: 'home' %}
+{% assign auto = '/assets/images/hero/' | append: key | append: '.jpg' %}
+{% assign auto_file = site.static_files | where: 'path', auto | first %}
+
 {% if page.hero_image %}
-{% assign img_src = page.hero_image %}
+  {% assign img_src = page.hero_image %}
+{% elsif auto_file %}
+  {% assign img_src = auto %}
 {% else %}
-{% assign img_src = art | prepend: '/assets/images/' %}
+  {% assign img_src = art | prepend: '/assets/images/' %}
 {% endif %}
-{% assign back_url = page.back_url | default: include.back_url %}
 
 <section id="{% if v == 'home' %}hero{% else %}page-hero{% endif %}" class="c-section">
   <div class="c-container">

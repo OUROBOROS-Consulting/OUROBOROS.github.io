@@ -6,7 +6,7 @@ permalink: /case-studies/
 ---
 
 {% include hero.html
-  back_url="/projects/"
+  back_url="/work/"
   back_label="All Projects"
   category="Work"
   title="Case Studies"
