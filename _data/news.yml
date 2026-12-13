@@ -2,16 +2,26 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-12-12
+generated: 2026-12-13
 sections:
   - id: ai
     title: "Artificial intelligence"
     blurb: "What the systems can actually do, who is deploying them, and what that costs the people on the receiving end."
     items:
+      - title: "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis"
+        url: "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down"
+        source: "The Guardian"
+        date: 2026-12-12
+        summary: "What if we have a better chance of harnessing the benefits of the technology by taking things a little easier? It’s time to hit the brakes 2026 was the year the AI genie escaped the bottle; when swarms of code went..."
+      - title: "What did China get out of the Jensen Huang affair? The looming questions that need answers"
+        url: "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry"
+        source: "The Guardian"
+        date: 2026-12-12
+        summary: "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage..."
       - title: "Maryland declares state of emergency as cyber-attacks affect government websites across US"
         url: "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
         source: "The Guardian"
-        date: 2026-12-11
+        date: 2026-12-12
         summary: "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced..."
       - title: "AI risks need checking before tech is deployed, not after | Letters"
         url: "https://www.theguardian.com/technology/2026/dec/11/ai-risks-need-checking-before-tech-is-deployed-not-after"
@@ -28,16 +38,6 @@ sections:
         source: "The Guardian"
         date: 2026-12-11
         summary: "Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame Australian government says ‘AI in the hands of criminal gangs’..."
-      - title: "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren"
-        url: "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang"
-        source: "The Guardian"
-        date: 2026-12-11
-        summary: "Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate..."
-      - title: "AI is about to bestow income inequality we’ve never seen before"
-        url: "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy"
-        source: "The Guardian"
-        date: 2026-12-11
-        summary: "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The burst in income..."
       - title: "Fraud prevention as a catalyst for growth"
         url: "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
         source: "MIT Technology Review"
@@ -126,6 +126,11 @@ sections:
     title: "Institutional accountability"
     blurb: "Reporting on what institutions do to the people who depend on them, and on the records that prove it."
     items:
+      - title: "Hundreds of duplicated values found in Nature paper on DNA repair"
+        url: "https://retractionwatch.com/2026/12/11/hundreds-of-duplicated-values-found-in-nature-paper-on-dna-repair/"
+        source: "Retraction Watch"
+        date: 2026-12-11
+        summary: "Nature is looking into a 2025 paper on DNA repair after commenters on PubPeer uncovered hundreds of duplicated values across the study’s raw data, as well as several images that appear identical but are described as..."
       - title: "This botanist published papers with a Chinese scientist. Now his university won’t let him leave the country"
         url: "https://retractionwatch.com/2026/12/10/university-nebraska-botanist-china-coauthor-section-1286-list/"
         source: "Retraction Watch"
@@ -161,11 +166,6 @@ sections:
         source: "Retraction Watch"
         date: 2026-12-07
         summary: "Three Congressional leaders have asked the Federal Trade Commission and Department of Justice to investigate whether the commercial practices of academic publishers “undermine competition and the integrity of research.”..."
-      - title: "Elsevier journal previously targeted by paper mills has retracted 136 papers this year"
-        url: "https://retractionwatch.com/2026/12/07/biomedicine-pharmacotherapy-elsevier-journal-paper-mills-retracted-136-papers-this-year/"
-        source: "Retraction Watch"
-        date: 2026-12-07
-        summary: "Biomedicine and Pharmacotherapy has retracted 136 papers this year — the result of a “comprehensive review” of the journal’s contents by the research integrity team at Elsevier, which publishes the journal. “The review..."
   - id: privacy
     title: "Privacy and surveillance"
     blurb: "Data brokers, monitoring, and the law that does or does not restrain them."
