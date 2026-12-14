@@ -3,7 +3,7 @@ title: Website Development with Claude by Anthropic
 description: An honest account of using AI as a development collaborator — what it changed, what it didn't, and what it revealed about how good software gets made.
 layout: sections
 section_layout: stacked
-back_url: /case-studies/
+back_url: /work/case-studies/
 category: Startup Operations
 work_type: In-house project
 hero_icon: ph-code

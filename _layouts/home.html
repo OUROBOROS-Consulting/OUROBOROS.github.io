@@ -2,55 +2,74 @@
 layout: default
 ---
 
-<!-- ── Offers ────────────────────────────────────────────────────────────── -->
-<section id="services" class="c-section c-section--marble c-section--paper">
+<!-- ── Features ────────────────────────────────────────────────────────────── -->
+<section id="features" class="c-section">
   <div class="c-container">
     <div class="c-stack">
       <header class="c-stack">
-        <p class="rc-tag-chip">Ways to Work Together</p>
-        <h1 class="text-s">AI should not sell out your data.</h1>
-        <p class="forensic text-s">Keep confidential information inside your walls. Start with a free 20-minute AI privacy call.</p>
+        <p class="rc-tag-chip">What We Deliver</p>
+        <h2 class="text-s">Pillars of Excellence</h2>
       </header>
     </div>
 
-    <div class="related-grid">
-      {% for offer in site.data.offers %}
-      {% include content-card.html item=offer card_type="offer" link_label=offer.link_label %}
-      {% endfor %}
+    <div class="c-grid c-grid--3">
+      <article class="c-card c-stack">
+        <p class="rc-tag-chip">01 / Systems Engineering</p>
+        <h3 class="authority c-card__title">Automation That Works</h3>
+        <p>Custom workflows, security-first architecture, and deterministic pipelines. We build what
+          runs, not what looks good.</p>
+      </article>
+
+      <article class="c-card c-stack">
+        <p class="rc-tag-chip">02 / Data Science</p>
+        <h3 class="authority c-card__title">Data-Driven Insights</h3>
+        <p>Advanced analytics and machine learning solutions to unlock the value in your data.</p>
+      </article>
+
+      <!--  -->
+      <article class="c-card c-stack">
+        <p class="rc-tag-chip">03 / The Identity Studio</p>
+        <h3 class="authority c-card__title">Design With Authority</h3>
+        <p>High-concept branding and web design for those who need to carve psychological space, not just
+          predict pixels.</p>
+      </article>
     </div>
   </div>
 </section>
 
 <!-- ── How I Work ────────────────────────────────────────────────────────── -->
-<section id="approach" class="c-section c-section--marble">
+<section id="approach" class="c-section">
   <div class="c-container">
     <div class="c-stack">
       <p class="rc-tag-chip">A Practical Approach</p>
       <h2 class="text-s">Private by design. Checked before it ships.</h2>
     </div>
 
-    <div class="c-grid c-grid--3" style="margin-top: var(--md-sys-spacing-xl);">
+    <div class="c-grid c-grid--3">
       <article class="c-card c-stack">
         <p class="rc-tag-chip">01 / Understand</p>
-        <h2 class="authority c-card-title">Start with the real problem</h2>
-        <p class="text-s">We clarify what is getting in the way, what success would look like, and what constraints matter before choosing tools or scope.</p>
+        <h3 class="authority c-card__title">Start with the real problem</h3>
+        <p>We clarify what is getting in the way, what success would look like, and what constraints
+          matter before choosing tools or scope.</p>
       </article>
       <article class="c-card c-stack">
         <p class="rc-tag-chip">02 / Choose</p>
-        <h2 class="authority c-card-title">Keep secrets inside your walls</h2>
-        <p class="text-s">Choose where data is processed, limit what AI can access, and keep people responsible for the decisions.</p>
+        <h3 class="authority c-card__title">Keep secrets inside your walls</h3>
+        <p>Choose where data is processed, limit what AI can access, and keep people responsible for the
+          decisions.</p>
       </article>
       <article class="c-card c-stack">
         <p class="rc-tag-chip">03 / Hand off</p>
-        <h2 class="authority c-card-title">Leave you more capable</h2>
-        <p class="text-s">Agreed deliverables include the context and documentation needed to understand, use, and maintain the work.</p>
+        <h3 class="authority c-card__title">Leave you more capable</h3>
+        <p>Agreed deliverables include the context and documentation needed to understand, use, and
+          maintain the work.</p>
       </article>
     </div>
   </div>
 </section>
 
 <!-- ── Who This Is For ────────────────────────────────────────────────────── -->
-<section id="audience" class="c-section c-section--marble c-section--paper">
+<section id="audience" class="c-section">
   <div class="c-container">
 
     <div class="c-stack">
@@ -58,10 +77,9 @@ layout: default
       <h2 class="text-s">If any of this sounds like you, you're in the right place.</h2>
     </div>
 
-    <div class="audience-grid">
+    <div class="c-grid c-grid--3">
       {% for aud in site.data.audience %}
-      <div class="audience-card"
-        aria-label="{{ aud.title | escape }}">
+      <div class="audience-card" aria-label="{{ aud.title | escape }}">
         <div class="audience-card__inner">
           <div class="audience-card__front">
             <div class="audience-card__surface">
@@ -82,7 +100,7 @@ layout: default
 </section>
 
 <!-- ── Testimonials ───────────────────────────────────────────────────────── -->
-<section id="testimonials" class="c-section c-section--marble">
+<section id="testimonials" class="c-section">
   <div class="c-container">
 
     {% assign technology_testimonials = site.data.testimonials | where: "tag", "Technology" %}
@@ -90,7 +108,8 @@ layout: default
       <header class="c-stack">
         <p class="rc-tag-chip">Selected References</p>
         <h2 class="text-s">Testimonials</h2>
-        <p class="forensic text-s">These federal references describe high-stakes technology and data-platform work. They show how I approach complex systems, not a promise of identical results in every environment.</p>
+        <p class="forensic text">These federal references describe high-stakes technology and data-platform work. They
+          show how I approach complex systems, not a promise of identical results in every environment.</p>
       </header>
     </div>
 
@@ -132,7 +151,7 @@ layout: default
 </section>
 
 <!-- ── Background ───────────────────────────────────────────────────────── -->
-<section id="background" class="c-section c-section--marble c-section--paper">
+<section id="background" class="c-section">
   <div class="c-container">
     <div class="c-stack">
       <p class="rc-tag-chip">Why This Work</p>
@@ -141,20 +160,28 @@ layout: default
 
     <div class="c-grid c-grid--2">
       <article class="c-card c-stack">
-        <p class="text-s">During the COVID-19 response at the U.S. Department of Health and Human Services, I shipped forecasting and anomaly-detection models that flagged impossible numbers across 6,000+ hospitals before CDC leadership reported them to Congress, the media, and the public.</p>
-        <p class="text-s">I also led the move of HHS Protect Public and Vaccines.gov to CDC and ASPR: 3,900+ users in under six months, with zero disruption. The HHS CIO recognized my work with two separate HHS awards.</p>
+        <p>During the COVID-19 response at the U.S. Department of Health and Human Services, I shipped
+          forecasting and anomaly-detection models that flagged impossible numbers across 6,000+ hospitals before CDC
+          leadership reported them to Congress, the media, and the public.</p>
+        <p>I also led the move of HHS Protect Public and Vaccines.gov to CDC and ASPR: 3,900+ users in
+          under six months, with zero disruption. The HHS CIO recognized my work with two separate HHS awards.</p>
       </article>
       <article class="c-card c-stack">
-        <p class="text-s">Today, I build locally hosted AI and agentic workflows that keep confidential data inside your walls. I audit data so reported numbers hold up, and build tools that make complex information usable.</p>
-        <p class="text-s">My research in Bayesian statistics is peer-reviewed. I write about agentic AI and privacy at <a href="{{ site.substack_url }}">Problematic by Design</a>. Every engagement is confidential, with plain-language reporting.</p>
-        <p class="text-s">If your data can't afford to leak or be wrong, <a href="/intake/">request a free 20-minute AI privacy call</a>. I'll follow up within 72 hours.</p>
+        <p>Today, I build locally hosted AI and agentic workflows that keep confidential data inside your
+          walls. I audit data so reported numbers hold up, and build tools that make complex information usable.</p>
+        <p>My research in Bayesian statistics is peer-reviewed. I write about agentic AI and privacy at
+          <a href="{{ site.substack_url }}">Problematic by Design</a>. Every engagement is confidential, with
+          plain-language reporting.
+        </p>
+        <p>If your data can't afford to leak or be wrong, <a href="/intake/">request a free 20-minute AI
+            privacy call</a>. I'll follow up within 72 hours.</p>
       </article>
     </div>
   </div>
 </section>
 
 <!-- ── About / Stats ──────────────────────────────────────────────────────── -->
-<section id="about" class="c-section c-section--marble">
+<section id="about" class="c-section">
   <div class="c-container">
     <div class="c-stack">
       <p class="rc-tag-chip">By the Numbers</p>
@@ -162,12 +189,12 @@ layout: default
     </div>
 
     {% if page.stats.metrics %}
-    <div class="c-grid c-grid--3" style="margin-top: var(--md-sys-spacing-xl);">
+    <div class="c-grid c-grid--3">
       {% for metric in page.stats.metrics %}
       <div class="c-card c-stack">
         {% if metric.icon %}<i class="{{ metric.icon }} rc-tag-chip" aria-hidden="true"></i>{% endif %}
-        <span class="authority c-card-value">{{ metric.value }}</span>
-        <span class="text-s">{{ metric.note }}</span>
+        <span class="authority c-card__value">{{ metric.value }}</span>
+        <span>{{ metric.note }}</span>
       </div>
       {% endfor %}
     </div>
@@ -176,17 +203,17 @@ layout: default
 </section>
 
 <!-- ── Work ───────────────────────────────────────────────────────────────── -->
-<section id="work" class="c-section c-section--marble c-section--paper">
+<section id="work" class="c-section">
   <div class="c-container">
     <div class="c-stack">
       <header class="c-stack">
         <p class="rc-tag-chip">Selected Work</p>
         <h2 class="text-s">Case Studies</h2>
-        <a href="{{ '/case-studies/' | relative_url }}" class="text-s">View All →</a>
+        <a href="{{ '/case-studies/' | relative_url }}">View All →</a>
       </header>
     </div>
 
-    <div class="c-grid c-grid--3" style="margin-top: var(--md-sys-spacing-xl);">
+    <div class="c-grid c-grid--3">
       {% assign sorted_cases = site.case_studies | sort: "date" | reverse %}
       {% assign featured_cases = sorted_cases | where: "featured", true %}
       {% assign featured_case = featured_cases | first %}

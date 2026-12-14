@@ -1,27 +1,10 @@
 /* main.js */
 
-// ── Values card flip ──────────────────────────────────────────────────────────
-// Each card's front and back are separate absolutely-positioned faces inside .values-card__inner, so a single nested <button> can't sit "on" both without its own layout rules. .values-card itself already carries role="button",
-// tabindex="0" and aria-expanded (see _about/about.md) — this wires up
-// click plus Enter/Space, and keeps aria-expanded in sync with the flip state.
-document.querySelectorAll('.values-card').forEach(card => {
-  function toggleFlip() {
-    const isFlipped = card.classList.toggle('is-flipped');
-    card.setAttribute('aria-expanded', isFlipped ? 'true' : 'false');
-  }
-  card.addEventListener('click', toggleFlip);
-  card.addEventListener('keydown', (e) => {
-    if (e.key !== 'Enter' && e.key !== ' ' && e.key !== 'Spacebar') return;
-    e.preventDefault(); // stop Space from scrolling the page
-    toggleFlip();
-  });
-});
-
 // ── Scroll-triggered reveals ──────────────────────────────────────────────────
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (!reducedMotion && 'IntersectionObserver' in window) {
   const revealTargets = document.querySelectorAll(
-    '.page-section-label, .band-header, .authority, .c-card, .values-card, .private-ai-flow, .fade-in, .c-article__body > h2, .post-body > h2, .page-body > h2'
+    '.page-section-label, .band-header, .authority, .c-card, .private-ai-flow, .fade-in, .c-article__body > h2, .post-body > h2, .page-body > h2'
   );
 
   if (revealTargets.length) {
@@ -39,9 +22,9 @@ if (!reducedMotion && 'IntersectionObserver' in window) {
     revealTargets.forEach((element) => {
       element.classList.add('motion-reveal');
 
-      if (element.matches('.c-card, .values-card')) {
+      if (element.matches('.c-card')) {
         const siblings = Array.from(element.parentElement.children)
-          .filter((sibling) => sibling.matches('.c-card, .values-card'));
+          .filter((sibling) => sibling.matches('.c-card'));
         const siblingIndex = siblings.indexOf(element);
         element.style.setProperty('--reveal-delay', `${Math.min(siblingIndex * 80, 240)}ms`);
       }
@@ -199,25 +182,25 @@ if (document.readyState === 'loading') {
       mobileDropdowns?.forEach((dropdown) => {
         const dropdownRow = dropdown.querySelector('.c-nav__mobile-dropdown-row');
         if (!dropdownRow) return;
-        
+
         const hasChildren = dropdown.querySelector('.c-nav__mobile-dropdown-menu');
         if (!hasChildren) return;
-        
+
         const dropdownLink = dropdownRow.querySelector('.c-nav__link');
         const chevron = dropdownRow.querySelector('.ph-caret-down');
-        
+
         if (!dropdownLink || !chevron) return;
-        
+
         dropdownRow.addEventListener('click', (e) => {
           e.stopPropagation();
           const isOpen = dropdown.classList.toggle('is-open');
           const chevron = dropdownRow.querySelector('.ph-caret-down');
           const link = dropdownRow.querySelector('.c-nav__link');
-          
+
           chevron.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
           link.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         });
-        
+
         // Keyboard support
         dropdownRow.addEventListener('keydown', (e) => {
           if (e.key === 'Enter' || e.key === ' ') {
@@ -264,25 +247,25 @@ if (document.readyState === 'loading') {
     mobileDropdowns?.forEach((dropdown) => {
       const dropdownRow = dropdown.querySelector('.c-nav__mobile-dropdown-row');
       if (!dropdownRow) return;
-      
+
       const hasChildren = dropdown.querySelector('.c-nav__mobile-dropdown-menu');
       if (!hasChildren) return;
-      
+
       const dropdownLink = dropdownRow.querySelector('.c-nav__link');
       const chevron = dropdownRow.querySelector('.ph-caret-down');
-      
+
       if (!dropdownLink || !chevron) return;
-      
+
       dropdownRow.addEventListener('click', (e) => {
         e.stopPropagation();
         const isOpen = dropdown.classList.toggle('is-open');
         const chevron = dropdownRow.querySelector('.ph-caret-down');
         const link = dropdownRow.querySelector('.c-nav__link');
-        
+
         chevron.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
         link.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       });
-      
+
       // Keyboard support
       dropdownRow.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
@@ -353,39 +336,39 @@ if (document.readyState === 'loading') {
 // blocking inline script in <head> already applied any stored choice before
 // this file loaded, so this only wires the button and keeps its icon/label
 // in sync.
-(function initThemeToggle() {
-  const STORAGE_KEY = 'ouroboros-theme';
-  const btn = document.getElementById('theme-toggle');
-  if (!btn) return;
+// (function initThemeToggle() {
+//   const STORAGE_KEY = 'ouroboros-theme';
+//   const btn = document.getElementById('theme-toggle');
+//   if (!btn) return;
 
-  const icon = btn.querySelector('i');
-  const label = btn.querySelector('.nav-extra-text');
+//   const icon = btn.querySelector('i');
+//   const label = btn.querySelector('.nav-extra-text');
 
-  function currentTheme() {
-    const stored = document.documentElement.getAttribute('data-theme');
-    if (stored === 'light' || stored === 'dark') return stored;
-    return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-  }
+//   function currentTheme() {
+//     const stored = document.documentElement.getAttribute('data-theme');
+//     if (stored === 'light' || stored === 'dark') return stored;
+//     return window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+//   }
 
-  function applyIcon(theme) {
-    if (icon) {
-      icon.classList.toggle('ph-moon', theme === 'dark');
-      icon.classList.toggle('ph-sun', theme === 'light');
-    }
-    if (label) label.textContent = theme === 'dark' ? 'Dark' : 'Light';
-    btn.setAttribute('aria-label', theme === 'dark'
-      ? 'Dark theme. Activate to switch to light theme.'
-      : 'Light theme. Activate to switch to dark theme.');
-  }
+//   function applyIcon(theme) {
+//     if (icon) {
+//       icon.classList.toggle('ph-moon', theme === 'dark');
+//       icon.classList.toggle('ph-sun', theme === 'light');
+//     }
+//     if (label) label.textContent = theme === 'dark' ? 'Dark' : 'Light';
+//     btn.setAttribute('aria-label', theme === 'dark'
+//       ? 'Dark theme. Activate to switch to light theme.'
+//       : 'Light theme. Activate to switch to dark theme.');
+//   }
 
-  applyIcon(currentTheme());
+//   applyIcon(currentTheme());
 
-  btn.addEventListener('click', () => {
-    const next = currentTheme() === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
-    try {
-      localStorage.setItem(STORAGE_KEY, next);
-    } catch (err) { /* storage may be blocked; theme still applies for this page load */ }
-    applyIcon(next);
-  });
-})();
+//   btn.addEventListener('click', () => {
+//     const next = currentTheme() === 'dark' ? 'light' : 'dark';
+//     document.documentElement.setAttribute('data-theme', next);
+//     try {
+//       localStorage.setItem(STORAGE_KEY, next);
+//     } catch (err) { /* storage may be blocked; theme still applies for this page load */ }
+//     applyIcon(next);
+//   });
+// })();

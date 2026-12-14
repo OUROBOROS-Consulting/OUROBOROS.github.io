@@ -5,7 +5,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="darkreader-lock" content="true">
-    <meta name="color-scheme" content="dark">
+    <meta name="color-scheme" content="dark light">
     {% assign _title = "ouroborOS Consulting | Private AI & Data Privacy" %}
     {% if page.title %}{% capture _title %}{{ page.title }} — ouroborOS Consulting{% endcapture %}{%
     endif %}
@@ -48,8 +48,6 @@
 
     <link rel="icon" href="{{ '/assets/images/logo.svg' | relative_url }}" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="{{ '/assets/images/logo.svg' | relative_url }}" />
-    <!-- Local font-face declarations; the Google Fonts stylesheet below supplies the display families. -->
-    <link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}" />
     <!-- Google Fonts for Syne, Spectral, Manufacturing Consent, and Kode Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,8 +57,7 @@
     {% if page.noindex %}
     <meta name="robots" content="noindex,nofollow" />
     {% else %}
-    <meta name="robots"
-      content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
+    <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
     {% endif %}
 
     <!-- Theme preferences  -->
@@ -80,28 +77,24 @@
     </script>
 
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
-    {% if page.layout == 'dashboard' %}
-    <link rel="stylesheet" href="{{ '/assets/css/dashboard.css' | relative_url }}" />{% endif %}
-    {% if page.extra_css %}
-    <link rel="stylesheet"
-      href="{{ '/assets/css/' | append: page.extra_css | append: '.css' | relative_url }}" />{%
-    endif %}
     <link rel="stylesheet" type="text/css"
       href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css" />
     <link rel="stylesheet" type="text/css"
       href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/style.css" />
 
-      <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.6.1/lottie.min.js"></script> -->
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.6.1/lottie.min.js"></script> -->
   </head>
 
-  <body {% if page.show_banner %} class="has-banner" {% endif %}{% if page.hide_cta %} class="intake-margin" {% endif %}>
-    {% if page.show_banner %}{% include banner.html %}{% endif %}
+  <body {% if page.hide_cta %} class="intake-margin" {% endif %}>
     <!-- Skip Link for Accessibility (WCAG 2.4.1) -->
-    <a href="#main" class="skip-link" style="position:absolute;left:-9999px;top:auto;width:auto;height:auto;margin:auto;padding:1rem 1.5rem;background:#111;color:#fff;z-index:9999;text-decoration:none;border-radius:0 0 8px 0;">Skip to main content</a>
+    <a href="#main" class="skip-link"
+      style="position:absolute;left:-9999px;top:auto;width:auto;height:auto;margin:auto;padding:1rem 1.5rem;background:#111;color:#fff;z-index:9999;text-decoration:none;border-radius:0 0 8px 0;">Skip
+      to main content</a>
     <div class="nav-shell" aria-hidden="true"></div>
     {% include nav.html %}
     {% if page.layout == 'home' %}
-    {% include hero.html %}
+    <!-- ── Hero ──────────────────────────────────────────────────────────────── -->
+     {% include hero.html variant="home"%}
     {% endif %}
     <main id="main" class="c-container">
       {{ content }}
@@ -110,10 +103,14 @@
     <!-- Closing CTA — suppressed via hide_cta front matter (e.g. intake) -->
     {% unless page.hide_cta %}{% include cta.html %}{% endunless %}
     {% include footer.html %}
+
+    <!-- Scripts -->
+    <!-- <script type="module" src="{{ '/assets/js/pixelate.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script> -->
+    <script type="module" src="{{ '/assets/js/crt.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
     <script defer src="{{ '/assets/js/search.js' | relative_url }}"></script>
     <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+    <script defer src="{{ '/assets/js/theme-switch.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
     <script defer src="{{ '/assets/js/noise.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
-
     <script src="{{ '/assets/js/progress-bar.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   </body>
 

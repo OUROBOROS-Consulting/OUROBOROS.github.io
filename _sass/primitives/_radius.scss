@@ -3,11 +3,11 @@
 // Theme-aware components should use semantic tokens that reference this.
 
 :root {
-  --p-radius-0: 0rem;
-  --p-radius-xs: 2px;
-  --p-radius-sm: 3px;
-  --p-radius-md: 4px;
-  --p-radius-lg: 8px;
-  --p-radius-xl: 20px;
+  --p-radius-0: var(--p-space-0);
+  --p-radius-xs: var(--p-space-12);
+  --p-radius-sm: var(--p-space-25);
+  --p-radius-md: var(--p-space-50);
+  --p-radius-lg: var(--p-space-75);
+  --p-radius-xl: var(--p-space-100);
   --p-radius-full: 9999px;
 }

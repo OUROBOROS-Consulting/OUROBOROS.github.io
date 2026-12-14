@@ -1,0 +1,24 @@
+--- --- .design-portfolio__section-copy {
+  max-width: 58ch;
+}
+
+.design-portfolio__grid,
+.design-portfolio__approach {
+  margin-top: var(--sem-spacing-xl);
+}
+
+.design-portfolio__sample {
+  min-width: 0;
+  margin: 0;
+}
+
+
+.design-portfolio__caption {
+  padding-top: var(--sem-spacing-md);
+  color: var(--sem-color-on-surface);
+  font-family: var(--sem-typescale-label-large-font);
+}
+
+.design-portfolio__approach .c-card {
+  height: 100%;
+}

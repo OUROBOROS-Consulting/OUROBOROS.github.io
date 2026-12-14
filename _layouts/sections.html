@@ -1,29 +1,6 @@
 ---
 layout: default
 ---
-
-<!--
-  MISSION LAYOUT
-  ══════════════
-  Used by pages that define `sections:` in their front matter (12 pages).
-  Data flows top-to-bottom:
-    1. Gold progress bar (fixed to top, animated by JS at the bottom)
-    2. Hero header   — page title, tagline, lede, category-matched Phosphor icon
-    3. About blurb   — optional short intro paragraph (page.about)
-    4. Pull quote    — optional styled blockquote (page.pull_quote)
-    5. Sections loop — the main content, one <section> per front-matter item
-    6. Social links  — optional nav row of profile links (page.links)
-    7. Scripts       — bibtex.js / playlist-carousel.js loaded only if needed
-
-  Each section renders differently based on which key it has:
-    playlist_carousel: true  → swipeable iframe carousel
-    data_source: some_file   → grid of bib-cards from _data/some_file.yml
-    bibtex_src: path.bib     → placeholder div; bibtex.js fills it client-side
-    html: "<raw html>"       → injected verbatim (escape carefully in YAML)
-    body_paragraphs: [...]   → list of markdown strings, each becomes a <p>
-    body: "text"             → single plain-text paragraph
--->
-
 <!-- ══════════════════════════════════════════════════════════════════════
      HERO
      Shared title, metadata, and Phosphor icon hero.
@@ -31,7 +8,7 @@ layout: default
      psa layouts) — see its header comment for the full front-matter key list.
      ══════════════════════════════════════════════════════════════════════ -->
 {% assign hero_back_url = page.back_url | default: '/' %}
-{% include page-hero.html
+{% include hero.html
   back_url=hero_back_url
   back_label="Back"
   tagline="true"
@@ -105,60 +82,6 @@ layout: default
     <h2 class="text-s">{{ section.heading }}</h2>
 
       {% if section.playlist_carousel %}
-      <!-- ── PLAYLIST CAROUSEL ──────────────────────────────────────────
-           Triggered by:  playlist_carousel: true
-           Also requires: data_source: "filename"  (no .yml extension)
-                          pointing to a file in _data/ like playlists.yml
-
-           Each entry in that file should have:
-             embed_url:   the Apple Music / Spotify iframe src
-             title:       playlist name
-             description: short blurb
-             height:      iframe height in px (optional, default 450)
-
-           Iframes use  data-src  instead of  src  so they don't load
-           until the slide is active (playlist-carousel.js swaps them).
-      ─────────────────────────────────────────────────────────────────── -->
-      {% assign _playlists = site.data[section.data_source] %}
-      <div class="playlist-carousel" id="{{ section.id }}-carousel"
-        aria-label="{{ section.heading }} playlist carousel">
-
-        <!-- Scrollable track — one slide per playlist -->
-        <div class="playlist-carousel-track" aria-live="polite">
-          {% for pl in _playlists %}
-          <div class="playlist-carousel-slide" role="group"
-            aria-label="Playlist {{ forloop.index }} of {{ _playlists.size }}">
-            <div class="c-card c-card--formula">
-              <div class="c-card-formula__interior playlist-card">
-
-                <!-- data-src (not src) → lazy-loaded by playlist-carousel.js -->
-                <iframe allow="autoplay *; encrypted-media *;" frameborder="0" height="{{ pl.height | default: 450 }}"
-                  class="playlist-iframe" data-src="{{ pl.embed_url }}" title="{{ pl.title }}"
-                  sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation">
-                </iframe>
-
-                <!-- Optional metadata below the iframe -->
-                {% if pl.title or pl.description %}
-                <div class="playlist-meta">
-                  {% if pl.title %}<h3 class="playlist-title">{{ pl.title }}</h3>{% endif %}
-                  {% if pl.description %}<p class="c-card--framed__desc">{{ pl.description }}</p>{% endif %}
-                </div>
-                {% endif %}
-
-              </div>
-            </div>
-          </div>
-          {% endfor %}
-        </div><!-- /playlist-carousel-track -->
-
-        <!-- One dot per slide; JS adds/removes `.active` on navigation -->
-        <div class="carousel-dots playlist-carousel-dots" role="tablist" aria-label="Playlist navigation">
-          {% for pl in _playlists %}
-          <button type="button" class="carousel-dot{% if forloop.first %} active{% endif %}" role="tab"
-            aria-label="Playlist {{ forloop.index }}"></button>
-          {% endfor %}
-        </div>
-      </div><!-- /playlist-carousel -->
 
       {% elsif section.data_source %}
       <!-- ── DATA SOURCE GRID ───────────────────────────────────────────
@@ -173,7 +96,7 @@ layout: default
              link:        optional URL; omit or set "#" to hide the link
       ─────────────────────────────────────────────────────────────────── -->
       {% assign _items = site.data[section.data_source] %}
-      <div class="testimonials-grid">
+      <div class="c-testimonials-grid">
         {% for _item in _items %}
         <div class="c-card c-card--citation">
           <h3 class="bib-title">{{ _item.title }}</h3>
@@ -185,7 +108,7 @@ layout: default
             rel="noopener">View →</a>{% endif %}
         </div>
         {% endfor %}
-      </div><!-- /testimonials-grid -->
+      </div><!-- /c-testimonials-grid -->
 
       {% elsif section.bibtex_src %}
       <!-- ── BIBTEX REFERENCES ──────────────────────────────────────────
@@ -194,8 +117,8 @@ layout: default
            runtime, parses it, and injects styled bib-card elements.
            The `data-bibtex-src` attribute tells the script where to fetch.
       ─────────────────────────────────────────────────────────────────── -->
-      <div class="testimonials-grid" data-bibtex-src="{{ section.bibtex_src }}">
-        <p class="c-card--framed__desc">Loading references…</p>
+      <div class="c-testimonials-grid" data-bibtex-src="{{ section.bibtex_src }}">
+        <p class="c-card__desc--framed">Loading references…</p>
       </div>
 
       {% elsif section.html %}
@@ -217,8 +140,8 @@ layout: default
 
            body: "Single plain-text paragraph."  (simpler fallback)
       ─────────────────────────────────────────────────────────────────── -->
-      <div class="c-card c-card--formula">
-        <div class="c-card-formula__interior">
+      <div class="c-card">
+        <div>
           {% if section.body_paragraphs %}
           <!-- Each list item becomes its own Markdown-rendered block -->
           {% for paragraph in section.body_paragraphs %}
@@ -239,36 +162,6 @@ layout: default
 
   {% endfor %}
 </div><!-- /sections-container -->
-{% include toc.html %}
-{% endif %}
-
-{%- comment -%}
-  ══════════════════════════════════════════════════════════════════════
-  SOCIAL / PROFILE LINKS  (optional)
-  Rendered as a horizontal nav row at the bottom of the page.
-  Set in front matter as:
-    links:
-      github:   "https://github.com/username"
-      linkedin: "https://linkedin.com/in/username"
-      orcid:    "https://orcid.org/0000-…"
-      tutor:    "https://tutoring-platform.com/…"
-      contact:  "/contact/"   ← relative URL, no target="_blank"
-
-  Omit a key entirely OR set it to "" to hide that link.
-  Note: `contact` does NOT open in a new tab (intentional — it's
-  an internal page, not an external profile).
-  ══════════════════════════════════════════════════════════════════════
-{%- endcomment -%}
-{% if page.links %}
-<div class="c-article__body links-section">
-  <nav class="footer-links foundation-links">
-    {% if page.links.github %}<a href="{{ page.links.github }}" target="_blank" rel="noopener">GitHub</a>{% endif %}
-    {% if page.links.linkedin %}<a href="{{ page.links.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
-    {% if page.links.orcid %}<a href="{{ page.links.orcid }}" target="_blank" rel="noopener">ORCID</a>{% endif %}
-    {% if page.links.tutor %}<a href="{{ page.links.tutor }}" target="_blank" rel="noopener">Tutoring</a>{% endif %}
-    {% if page.links.contact %}<a href="{{ page.links.contact }}">Contact</a>{% endif %}
-  </nav>
-</div>
 {% endif %}
 
 <!-- ══════════════════════════════════════════════════════════════════════
@@ -291,12 +184,6 @@ layout: default
 <!-- Parses .bib files and injects styled reference cards into
      [data-bibtex-src] containers defined in the sections above. -->
 <script src="{{ '/assets/js/bibtex.js' | relative_url }}" defer></script>
-{% endif %}
-
-{% if _has_playlist %}
-<!-- Handles prev/next navigation and lazy-loads iframe embeds
-     by swapping  data-src → src  on the active slide. -->
-<script src="{{ '/assets/js/playlist-carousel.js' | relative_url }}" defer></script>
 {% endif %}
 
 <script src="/assets/js/toc.js" defer></script>

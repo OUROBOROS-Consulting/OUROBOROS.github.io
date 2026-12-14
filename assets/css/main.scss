@@ -9,10 +9,8 @@
 :root {
   --font-sans: 'Syne', 'Inter', 'DejaVu Sans', system-ui, sans-serif;
   --font-mono: 'Kode Mono', monospace;
-  --font-serif: 'Spectral', Georgia, serif;
+  --font-serif: var(--font-mono);
   --body: var(--font-sans);
-  --md-ref-typeface-plain: var(--font-sans);
-  --md-ref-typeface-brand: var(--font-heading);
 }
 
 
@@ -34,7 +32,7 @@ html {
 }
 
 body {
-  margin: 0;
+  margin: var(--sem-spacing-xl) auto;
   background: var(--p-void-900);
   color: var(--p-color-ink-palantir-light);
   font-family: var(--font-sans);
@@ -80,12 +78,12 @@ h2 {
 }
 
 main {
-  background-color: var(--md-sys-color-surface);
+  // background-color: var(--sem-color-surface);
   min-height: 100vh;
 }
 
-a:not(:where(.c-btn, .btn, .btn-sovereign, .c-banner, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:link, :visited) {
-  color: var(--md-sys-color-primary);
+a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:link, :visited) {
+  color: var(--sem-color-primary);
 }
 
 a.skip-link:focus,
@@ -103,77 +101,20 @@ a.skip-link:hover {
   text-decoration: none;
   font-weight: 600;
   border-radius: 0;
-  box-shadow: 0 0 0 2px var(--p-ember-gold-bright-1);
+  box-shadow: 0 0 0 2px var(--sem-focus-ring-color); /* Use semantic focus color */
 }
 
-a:not(:where(.c-btn, .btn, .btn-sovereign, .c-banner, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:hover, :focus-visible) {
-  color: var(--p-color-white);
-  outline: var(--site-focus-ring-width-thin) solid var(--site-focus-ring-color);
+  /* Ensure all interactive elements have a visible focus state */
+a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:hover, :focus-visible) {
+  color: var(--sem-color-primary); /* Use semantic color */
+  outline: var(--sem-focus-ring-width-thin) solid var(--sem-focus-ring-color);
 }
 
-:where(
-  input:not([type]),
-  input[type="text"],
-  input[type="email"],
-  input[type="tel"],
-  input[type="url"],
-  input[type="search"],
-  input[type="password"],
-  input[type="number"],
-  input[type="date"],
-  input[type="time"],
-  input[type="datetime-local"],
-  input[type="month"],
-  input[type="week"],
-  select,
-  textarea,
-  [contenteditable="true"]
-) {
-  font-family: var(--font-mono);
-}
-
-.page-body--banded .page-section-label {
-  --md-sys-color-surface: var(--p-void-900);
-  --md-sys-color-on-surface: var(--p-color-white);
-  box-sizing: border-box;
-  width: auto;
-  max-width: none;
-  margin-inline: calc(50% - 50vw);
-  padding: var(--md-sys-spacing-lg);
-  border: var(--site-border-width-emphasis) solid var(--md-sys-color-primary);
-  color: var(--md-sys-color-on-surface);
-  background-color: var(--md-sys-color-surface);
-  background-image:
-    linear-gradient(var(--site-marble-overlay-strong), var(--site-marble-overlay-strong)),
-    url("../images/Marble.png");
-  background-size: cover, 720px 720px;
-  background-position: center, center;
-  background-repeat: no-repeat, repeat;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .progress-bar-horizontal {
-    transition: none;
-  }
-}
-
-.c-page-hero + .page-body > :first-child:not(.page-section):not(.collection-section) {
-  margin-top: var(--md-sys-spacing-xl);
-}
-
-.c-nav__dropdown-menu,
-.c-nav__search-input,
-.c-hours,
-.carousel-btn,
-.carousel-dot {
-  --md-sys-color-surface: var(--site-card-surface);
-  --md-sys-color-surface-variant: var(--site-card-surface);
-  --md-sys-color-on-surface: var(--p-color-ink-palantir-light);
-  --md-sys-color-on-surface-variant: var(--p-color-ink-palantir-light);
-  --md-sys-color-text-primary: var(--p-color-ink-palantir-light);
-  --md-sys-color-text-secondary: var(--p-color-ink-palantir-light);
-  --md-sys-color-text-tertiary: var(--p-color-ink-palantir-light);
-  --md-sys-color-outline: color-mix(in srgb, var(--p-color-ink-palantir-light) 28%, transparent);
-  color: var(--p-color-ink-palantir-light);
-  background-color: var(--site-card-surface);
+/*
+ * ACCESSIBILITY OVERRIDE: High Contrast Text for Image Backgrounds
+ * This rule ensures that any element with a background image (like marble patterns)
+ * uses a high-contrast text color, overriding potential theme token conflicts.
+ */
+[style*="background-image"] {
+  color: var(--p-color-ink-palantir-light) !important;
 }

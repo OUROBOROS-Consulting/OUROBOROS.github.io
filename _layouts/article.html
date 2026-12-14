@@ -2,7 +2,7 @@
 layout: default
 ---
 {% assign hero_back_url = page.back_url | default: '/services/' %}
-{% include page-hero.html
+{% include hero.html
   back_url=hero_back_url
   back_label="Back"
   tagline="true"
@@ -16,20 +16,8 @@ layout: default
       {{ content }}
     </div>
   </article>
-
-  {% include toc.html %}
 </div>
 
 {% if page.collapse_questions %}
-<!-- Must precede toc.js: collapse.js reparents the h3s the TOC is built from. -->
 <script src="/assets/js/collapse.js" defer></script>
 {% endif %}
-<script src="/assets/js/toc.js" defer></script>
-<script>
-  const bar = document.getElementById('progress-bar-horizontal');
-  window.addEventListener('scroll', () => {
-    const scrolled = window.scrollY;
-    const total = document.documentElement.scrollHeight - window.innerHeight;
-    bar.style.width = (scrolled / total * 100) + '%';
-  });
-</script>

@@ -1,0 +1,63 @@
+// ── Spacing Component (M3 Semantic) ──────────────────────────────────────────
+// Responsibility: Managing consistent rhythm through vertical and horizontal spacing.
+
+/* Vertical Stacking (The 'Stack' Organism) */
+.c-stack {
+  display: flex;
+  flex-direction: column;
+  padding: var(--sem-spacing-xl);
+  // gap: var(--sem-spacing-md); /* Default gap */
+}
+
+
+.c-stack--md {
+  gap: var(--sem-spacing-md);
+}
+
+
+.c-stack--xl {
+  gap: var(--sem-spacing-xl);
+}
+
+/* Horizontal Spacing (The 'Group' Organism) */
+.c-group {
+  display: flex;
+  align-items: center;
+  gap: var(--sem-spacing-sm);
+}
+
+.c-group--md {
+  gap: var(--sem-spacing-md);
+}
+
+.c-group--lg {
+  gap: var(--sem-spacing-lg);
+}
+
+/* Section Rhythm (The 'Section' Organism) */
+.c-section {
+  margin: 0 0;
+  padding: 0 0;
+  border-bottom: 1px solid var(--sem-color-outline);
+
+  &:last-of-type {
+    border-bottom: none;
+  }
+
+  &--compact {
+    padding: var(--sem-spacing-lg) 0;
+  }
+}
+
+/* Grid Utilities */
+.c-grid {
+  display: grid;
+  gap: var(--sem-spacing-xl);
+}
+
+.c-grid--2,
+.c-grid--3 {
+  margin: var(--sem-spacing-xl);
+  padding: var(--sem-spacing-xl);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--site-card-grid-min-width)), 1fr));
+}

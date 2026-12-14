@@ -1,0 +1,22 @@
+// ── FAQ / Accordion Component Styles (Semantics) ─────────────────────────
+// Responsibility: Styling all elements related to expandable content widgets.
+
+.c-article__body :is(p, li, dd, blockquote),
+.post-body :is(p, li, dd, blockquote),
+.page-body > :is(p, ul, ol, blockquote) {
+  font-size: 1.333rem;
+  line-height: 1.6;
+}
+
+.c-article__body .faq-list,
+.post-body .faq-list {
+  margin-block: 1.5rem 2rem;
+  border-block: 1px solid var(--sem-color-primary);
+}
+
+.c-article__body .faq-item + .faq-item,
+.post-body .faq-item + .faq-item {
+  border-top: 1px solid var(--sem-color-primary);
+}
+
+/* ... (Rest of the FAQ styles will be moved in subsequent edits) ... */

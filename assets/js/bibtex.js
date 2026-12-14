@@ -136,12 +136,12 @@
     const byline  = [authors, year].filter(Boolean).join(' \u00b7 ');
 
     return [
-      '<div class="card">',
-      '  <div class="card-title bib-title">' + title + '</div>',
-      byline ? '  <p class="bib-byline">' + byline + '</p>' : '',
-      venue  ? '  <p class="bib-venue">'  + venue  + '</p>' : '',
-      note   ? '  <p class="bib-venue">'  + note   + '</p>' : '',
-      href   ? '  <a class="card-link bib-link" href="' + href + '" target="_blank" rel="noopener">View →</a>' : '',
+      '<div class="bib-card">',
+      '  <div class="bib-card__title bib-title">' + title + '</div>',
+      byline ? '  <p class="bib-card__byline bib-byline">' + byline + '</p>' : '',
+      venue  ? '  <p class="bib-card__venue bib-venue">'  + venue  + '</p>' : '',
+      note   ? '  <p class="bib-card__note bib-note">'  + note   + '</p>' : '',
+      href   ? '  <a class="bib-card__link bib-link" href="' + href + '" target="_blank" rel="noopener">View →</a>' : '',
       '</div>'
     ].filter(Boolean).join('\n');
   }
@@ -159,10 +159,10 @@
         var entries = parseBibtex(text);
         el.innerHTML = entries.length
           ? entries.map(renderEntry).join('\n')
-          : '<p class="c-card--framed__desc">No references found.</p>';
+          : '<p class="c-card__desc--framed">No references found.</p>';
       })
       .catch(function (err) {
-        el.innerHTML = '<p class="c-card--framed__desc">Could not load references: ' + err.message + '</p>';
+        el.innerHTML = '<p class="c-card__desc--framed">Could not load references: ' + err.message + '</p>';
       });
   });
 

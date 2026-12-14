@@ -1,16 +1,14 @@
 // Color Primitives (Hex/RGBA)
-// Raw color values for semantic token layers.
-// Do not use directly in components.
+// Semantic tokens defined here, referencing raw values in other sources if necessary.
 
 :root {
   /* ── Surfaces ─────────────────────────────────────────────────────── */
   --p-color-white: #FFFFFF;
   --p-color-black: #000000;
-  --p-color-void-black: #000000;
-  --p-color-charcoal: #121212;
+  --p-color-charcoal: #191B1C;
 
   --p-color-surface-dark-1: #000000;
-  --p-color-surface-dark-2: #1A1A1A;
+  --p-color-surface-dark-2: #191B1C;
   --p-color-surface-dark-3: #242424;
   --p-color-surface-dark-4: #303030;
   --p-color-surface-dark-5: #424242;
@@ -23,16 +21,16 @@
 
   /* ── Text / Ink ───────────────────────────────────────────────────── */
   --p-color-ink-light: #FFFFFF;
-  --p-color-ink-dark: #1D1B20;
+  --p-color-ink-dark: #000000;
   --p-color-ink-palantir-dark: #191B1C;
   --p-color-ink-palantir-light: #E8E6E3;
   --p-color-text-gray: #8e8e8e;
 
   /* ── Error Colors ─────────────────────────────────────────────────── */
-  --p-color-error-light: #B3261E;
-  --p-color-error-dark: #F2B8B5;
+  --p-color-error-light: #AF1F24;
+  --p-color-error-dark: #E5646E;
   --p-color-on-error-light: #FFFFFF;
-  --p-color-on-error-dark: #601410;
+  --p-color-on-error-dark: #000000;
 
   /* ── Void Palette (UI) ────────────────────────────────────────────── */
   --p-void-900: #000000;
@@ -44,7 +42,6 @@
   --p-void-300: #677A99;
   --p-void-200: #7D91B2;
   --p-void-100: #93A7CB;
-  --p-void-50: #A9BEE4;
 
   /* ── Forensic Palette (UI) ────────────────────────────────────────── */
   --p-forensic-100: #F5F5F5;
@@ -56,30 +53,29 @@
   --p-forensic-700: #424242;
 
   /* ── Ember Brand Palette (900-300) ────────────────────────────────── */
-  /* Ember Gold Bright */
-  --p-ember-gold-bright-900: #8C7B5E;
-  --p-ember-gold-bright-800: #A69173;
-  --p-ember-gold-bright-700: #C0A986;
-  --p-ember-gold-bright-600: #DDCBA3;
-  --p-ember-gold-bright-500: #F2E5CC;
-  --p-ember-gold-bright-400: #FFF4E6;
-  --p-ember-gold-bright-300: #FFFFFF;
-
   /* Ember Gold Deep */
-  --p-ember-gold-deep-900: #5C4B38;
-  --p-ember-gold-deep-800: #73614A;
-  --p-ember-gold-deep-700: #8C7358;
-  --p-ember-gold-deep-600: #A68E6B;
-  --p-ember-gold-deep-500: #C0A986;
-  --p-ember-gold-deep-400: #DDCBA3;
-  --p-ember-gold-deep-300: #F2E5CC;
+  --p-ember-gold-900: #5C4B38;
+  --p-ember-gold-800: #73614A;
+  --p-ember-gold-700: #8C7358;
+  --p-ember-gold-600: #A68E6B;
+  --p-ember-gold-500: #C0A986;
+  --p-ember-gold-400: #DDCBA3;
+  --p-ember-gold-300: #F2E5CC;
+  --p-ember-gold-200: #FFF4E6;
+  --p-ember-gold-100: #F6F0E5;
 
-  /* Ember Amber */
-  --p-ember-amber-900: #8A6B00;
-  --p-ember-amber-800: #AA8500;
-  --p-ember-amber-700: #CC9F00;
-  --p-ember-amber-600: #FFBF00;
-  --p-ember-amber-500: #FFD700;
-  --p-ember-amber-400: #FFE44D;
-  --p-ember-amber-300: #FFFACD;
+  /* ── Design system v2 (use these) ─────────────────────────────────── */
+  --color-primary: #191B1C;
+  --color-secondary: #E8E6E3;
+  --color-accent: #DDCBA3;
+  --color-background: #000000;
+  --color-heading: #FFFFFF;
+  --color-accent-muted: #A68E6B;
+  --color-on-accent: #000000;
+  --color-success: #7FB685;
+  --color-warning: #F2994A;
+  --color-error: #E5646E;
+
+  --gradient-metal: linear-gradient(135deg, #FFFFFF, #DDCBA3, #000000);
+  --gradient-depth: linear-gradient(135deg, #191B1C, #000000);
 }

@@ -3,17 +3,32 @@
 // Theme-aware components should use semantic tokens that reference this.
 
 :root {
-  --p-spacing-4: 0.25rem;   /* 4px */
-  --p-spacing-6: 0.375rem;  /* 6px */
-  --p-spacing-8: 0.5rem;    /* 8px */
-  --p-spacing-12: 0.75rem;  /* 12px */
-  --p-spacing-16: 1rem;     /* 16px */
-  --p-spacing-20: 1.25rem;  /* 20px */
-  --p-spacing-24: 1.5rem;   /* 24px */
-  --p-spacing-32: 2rem;     /* 32px */
-  --p-spacing-40: 2.5rem;   /* 40px */
-  --p-spacing-48: 3rem;     /* 48px */
-  --p-spacing-64: 4rem;     /* 64px */
-  --p-spacing-96: 6rem;     /* 96px */
-  --p-spacing-128: 8rem;    /* 128px */
-}
+  --p-space-unit: 8px;
+  --p-space-0: calc(var(--p-space-unit) * 0); /* 0px */
+  --p-space-12: calc(var(--p-space-unit) * 0.125); /* 1px */
+  --p-space-25: calc(var(--p-space-unit) * 0.25); /* 2px */
+  --p-space-50: calc(var(--p-space-unit) * 0.5); /* 4px */
+  --p-space-75: calc(var(--p-space-unit) * 0.75); /* 6px */
+  --p-space-100: calc(var(--p-space-unit) * 1.0); /* 8px */
+  --p-space-125: calc(var(--p-space-unit) * 1.25); /* 10px */
+  --p-space-150: calc(var(--p-space-unit) * 1.5); /* 12px */
+  --p-space-175: calc(var(--p-space-unit) * 1.75); /* 14px */
+  --p-space-200: calc(var(--p-space-unit) * 2.0); /* 16px */
+  --p-space-250: calc(var(--p-space-unit) * 3.125); /* 20px */
+  --p-space-300: calc(var(--p-space-unit) * 3.75); /* 24px */
+  --p-space-400: calc(var(--p-space-unit) * 5.0); /* 32px */
+  --p-space-450: calc(var(--p-space-unit) * 5.625); /* 36px */
+  --p-space-500: calc(var(--p-space-unit) * 6.25); /* 40px */
+  --p-space-600: calc(var(--p-space-unit) * 7.5); /* 48px */
+  --p-space-700: calc(var(--p-space-unit) * 8.75); /* 56px */
+  --p-space-800: calc(var(--p-space-unit) * 10.0); /* 64px */
+  --p-space-900: calc(var(--p-space-unit) * 11.25); /* 72px */
+  --p-space-1000: calc(var(--p-space-unit) * 12.5); /* 80px */
+  --p-space-1200: calc(var(--p-space-unit) * 15.0); /* 96px */
+  --p-space-1400: calc(var(--p-space-unit) * 17.5); /* 112px */
+  --p-space-1600: calc(var(--p-space-unit) * 20.0); /* 128px */
+  --p-space-1800: calc(var(--p-space-unit) * 22.5); /* 144px */
+  --p-space-2000: calc(var(--p-space-unit) * 25.0); /* 160px */
+  --p-space-2400: calc(var(--p-space-unit) * 30.0); /* 192px */
+  --p-space-2800: calc(var(--p-space-unit) * 35.0); /* 224px */
+ }

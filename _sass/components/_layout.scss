@@ -1,85 +1,50 @@
 // ── Layout & Container Components ────────────────────────────────────────────
 // Defines the spatial architecture of the site.
 
-/* --- Core Container --- */
-.c-container {
-  width: 100%;
-  max-width: 1200px; /* Adjust based on desired reading width */
-  margin: 0 auto;
-  padding: 0 var(--md-sys-spacing-lg);
-}
+/* 
+ * The .c-stack utility class should rely purely on global semantic tokens 
+ * for styling and spacing, not redefine them based on its position (e.g., :first-child).
+ * This block is removed to fix token leakage. 
+ */
 
-/* --- Sectioning --- */
-section {
-  padding: var(--md-sys-spacing-xl) 0;
-  // bo Lrder-bottom: 1px solid var(--md-sys-color-outline);
-}
+/* Content sections: capped width, one spacing rhythm. Hero stays full width. */
+.c-section > .c-container:not(:has(> .c-hero)) {
+  width: var(--site-content-width);
+  margin-inline: auto;
+  padding-block: 4rem;
 
-/* Avoid double borders on last section */
-section:last-of-type {
-  border-bottom: none;
-}
-
-/* --- Grid & Flex Utilities --- */
-.grid {
-  display: grid;
-  gap: var(--md-sys-spacing-lg);
-}
-
-.grid-2 {
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-}
-
-.grid-3 {
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-}
-
-/* --- Spacing Helpers --- */
-.stack > * + * {
-  margin-top: var(--md-sys-spacing-md);
-}
-
-.stack--lg > * + * {
-  margin-top: var(--md-sys-spacing-xl);
-}
-
-/* --- Decorative Elements (The Scar/Circuit) --- */
-.divider-horizontal {
-  height: 1px;
-  width: 100%;
-  background: linear-gradient(to right, transparent, var(--md-sys-color-outline), transparent);
-  margin: var(--md-sys-spacing-xl) 0;
-}
-
-.rule-accent {
-  height: 4px;
-  width: 40px;
-  background: var(--md-sys-color-primary);
-  margin-bottom: var(--md-sys-spacing-sm);
-}
-
-html.motion-enhanced .motion-reveal:not(.is-visible) {
-  opacity: 0;
-  translate: 0 0.75rem;
-}
-
-html.motion-enhanced .motion-reveal {
-  transition:
-    opacity 480ms var(--site-motion-easing-standard),
-    translate 480ms var(--site-motion-easing-standard);
-  transition-delay: var(--reveal-delay, 0ms);
-}
-
-html.motion-enhanced .motion-reveal.is-visible {
-  opacity: 1;
-  translate: 0 0;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html.motion-enhanced .motion-reveal,
-  html.motion-enhanced .motion-reveal:not(.is-visible) {
-    opacity: 1;
-    translate: none;
-    transition: none;
+  .c-stack:not(.c-card) {
+    padding: 0;
   }
+
+  > .c-grid {
+    margin: var(--sem-spacing-xl) 0 0;
+    padding: 0;
+  }
+
+  .c-stack > .rc-tag-chip {
+    margin: 0 0 var(--sem-spacing-sm);
+  }
+
+  h2.text-s {
+    margin: 0;
+    font-size: clamp(2rem, 4.5vw, 4rem);
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+}
+
+/* One content width, narrower than the CTA box */
+:root {
+  --site-content-width: calc(100% - 4 * var(--sem-spacing-xxl));
+}
+
+@media (max-width: 48rem) {
+  :root {
+    --site-content-width: calc(100% - 2rem);
+  }
+}
+
+.c-card__title {
+  overflow-wrap: anywhere;
 }

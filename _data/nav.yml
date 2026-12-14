@@ -5,16 +5,14 @@
       url: /services/technology/
     - title: Web & Graphic Design
       url: /services/design/
-    - title: Consulting FAQ
-      url: /consulting-faq/
 
 - title: Work
-  url: /projects/
+  url: /work/
   children:
     - title: Case Studies
-      url: /case-studies/
+      url: /work/case-studies/
     - title: Design Portfolio
-      url: /design-portfolio/
+      url: /work/design-portfolio/
 
 - title: Resources
   url: /resources/
@@ -29,11 +27,11 @@
     - title: AI & Data Guides
       url: /resources/tutorials/
     - title: Public-Interest Resources
-      url: /resources/psas/
+      url: /resources/psa/
     - title: Research Bibliography
       url: /resources/scholarly/
     - title: News & External Reporting
-      url: /news/
+      url: /resources/news/
 
 - title: About
   url: /about/
@@ -44,8 +42,8 @@
     - /accessibility
   children:
     - title: Team
-      url: /team/
+      url: about/team/
     - title: Resume
-      url: /resume/
-    - title: Accessibility
-      url: /accessibility/
+      url: about/resume/
+    - title: FAQ
+      url: about/faq/

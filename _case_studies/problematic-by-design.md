@@ -3,7 +3,7 @@ title: "Building the ouroborOS Brand System"
 description: "A look at the visual identity, website, and reusable design system developed for ouroborOS Consulting."
 layout: sections
 section_layout: stacked
-back_url: /case-studies/
+back_url: /work/case-studies/
 category: Brand Design
 work_type: In-house project
 hero_icon: ph-palette
