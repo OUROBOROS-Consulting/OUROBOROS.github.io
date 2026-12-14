@@ -1,6 +1,7 @@
 .c-subscribe {
   width: 100%;
   max-width: 40rem;
+  gap: var(--sem-spacing-md);
 }
 
 .c-subscribe__tagline {
@@ -35,7 +36,7 @@
 
 .c-subscribe__input {
   min-width: 0;
-  padding: var(--md-sys-spacing-md);
+  padding: var(--sem-spacing-md);
   border: 0;
   border-radius: 0;
   // A step off the page color, as in the reference
@@ -53,8 +54,8 @@
 .c-subscribe__submit {
   display: inline-flex;
   align-items: center;
-  gap: var(--md-sys-spacing-md);
-  padding: 0 var(--md-sys-spacing-lg);
+  gap: var(--sem-spacing-md);
+  padding: var(--sem-spacing-md);
   border: 0;
   border-radius: 0;
   background: var(--site-action-surface);
@@ -84,6 +85,6 @@
 
   .c-subscribe__submit {
     justify-content: center;
-    padding: var(--md-sys-spacing-md);
+    padding: var(--sem-spacing-md);
   }
 }

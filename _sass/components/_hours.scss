@@ -20,7 +20,7 @@
   flex-direction: column;
   gap: var(--sem-spacing-md);
   padding: var(--sem-spacing-md);
-  
+  border: var(--site-border-width) solid var(--sem-color-outline);
   border-radius: var(--site-card-radius);
   background-color: var(--sem-color-hero-bg);
   color: var(--sem-color-on-surface);

@@ -38,28 +38,35 @@ sections:
         consulting, research, and professional services. The design communicates credibility, precision, 
         and human judgment – not decorative flair.
   
-  - id: offerings
-    heading: Service Offerings
+  - id: packages
+    heading: "Profile Packages"
     body_paragraphs:
-      - >
-        I deliver four core services, each with a focus on clarity, accessibility, and functional beauty.
-      - >
-        **Brand Identity:** From logo and color to typography and visual language, I create cohesive 
-        systems that tell your story without words. This includes brand guidelines, stationery, and 
-        collateral design.
-      - >
-        **Web Design:** Complete site design for organizations that need to communicate clearly online. 
-        This includes landing pages, multi-section sites, and content-heavy platforms. I build responsive, 
-        accessible interfaces with a focus on information architecture and user experience.
-      - >
-        **Graphic Design:** Visual communication for reports, presentations, infographics, and other 
-        materials that need to be understood quickly and accurately. I design for both digital and 
-        print contexts, ensuring consistency across mediums.
-      - >
-        **UI/UX Design:** Interface design for web and digital products. I conduct user research, create 
-        wireframes and prototypes, and develop high-fidelity designs that balance usability with aesthetic 
-        quality. This service includes usability testing and iterative refinement.
-  
+      - "**One look, everywhere you publish.** Packages for LinkedIn, Substack, and YouTube. Prices are per platform."
+      - "**Starter, $75:** Banner and headshot. Send your photo and I edit it to match your banner."
+      - "**Plus, $125:** Starter, and three extra images. LinkedIn: Featured section. Substack: welcome page, About page, and email header. YouTube: playlist covers."
+      - "**Complete, $275:** Plus, and reusable templates. LinkedIn: article and post covers. Substack: post covers and Notes (short posts). YouTube: thumbnails (video preview images) and end screens."
+      - "Templates are editable designs in Figma, a design app. Change the words and photos yourself, or connect an AI assistant like Claude to fill them in (your own subscriptions may apply)."
+
+  - id: bundles
+    heading: "Bundle and Save"
+    body_paragraphs:
+      - "**Two platforms:** Starter $135, Plus $225, Complete $495."
+      - "**All three:** Starter $190, Plus $320, Complete $700."
+
+  - id: extras
+    heading: "Logos and Extras"
+    body_paragraphs:
+      - "**Logo, $400 ($300 with a Complete package):** Two concepts, two rounds of changes, and final files."
+      - "**Infographics and carousels (swipeable slide posts):** Priced separately."
+
+  - id: offerings
+    heading: "Websites and Identity"
+    body_paragraphs:
+      - "**Web design and development:** Websites that are clear, accessible, and work on any screen."
+      - "**Brand identity:** Logo, colors, fonts, and guidelines as one complete system."
+      - "**Graphic design:** Reports, presentations, and infographics."
+      - "**UI/UX design:** Research, design, and testing for apps and digital products."
+
   - id: process
     heading: My Process
     body_paragraphs:
@@ -99,28 +106,14 @@ sections:
         maintaining quality standards through human judgment and oversight.
   
   - id: engagement
-    heading: Engagement & Pricing
+    heading: "Hourly Rates"
     body_paragraphs:
-      - >
-        **Brand Identity:** $250–$400/hr. Includes brand strategy, logo development, color and typography 
-        systems, and design guidelines. Typical engagement: 20–40 hours depending on scope.
-      - >
-        **Web Design:** $250–$400/hr. Includes information architecture, wireframes, high-fidelity mockups, 
-        responsive design, and accessibility implementation. Typical engagement: 40–100 hours for a 
-        complete multi-page site.
-      - >
-        **Graphic Design:** $200–$350/hr. Includes reports, presentations, infographics, and other visual 
-        communications. Pricing varies based on complexity and quantity.
-      - >
-        **UI/UX Design:** $250–$400/hr. Includes user research, wireframes, prototypes, usability testing, 
-        and high-fidelity interface design. Typical engagement: 60–150 hours for a product with multiple 
-        screens.
-      - >
-        **Initial consultation:** Free (30 minutes). Discuss your needs, review my approach, and determine 
-        if we're a good fit.
-      - >
-        **Small projects:** Fixed-price options available for scoped work. Contact me to discuss.
-  
+      - "**Web design and development:** $250–$400 per hour. A multi-page site typically takes 40–100 hours."
+      - "**Brand identity:** $250–$400 per hour. Typically 20–40 hours."
+      - "**UI/UX design:** $250–$400 per hour. Typically 60–150 hours."
+      - "**Graphic design:** $200–$350 per hour."
+      - "**First consultation:** Free (30 minutes)."
+
   - id: values
     heading: Core Values
     body_paragraphs:
@@ -146,6 +139,4 @@ sections:
       - >
         **Security:** I design with data privacy in mind. Interfaces should not unnecessarily expose 
         sensitive information, and design systems should support secure implementation.
-  
-  - id: references
 ---

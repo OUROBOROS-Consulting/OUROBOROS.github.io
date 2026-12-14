@@ -2898,6 +2898,7 @@ samp {
   flex-direction: column;
   gap: var(--sem-spacing-md);
   padding: var(--sem-spacing-md);
+  border: var(--site-border-width) solid var(--sem-color-outline);
   border-radius: var(--site-card-radius);
   background-color: var(--sem-color-hero-bg);
   color: var(--sem-color-on-surface);
@@ -2981,7 +2982,7 @@ samp {
 
 .c-subscribe__input {
   min-width: 0;
-  padding: var(--md-sys-spacing-md);
+  padding: var(--sem-spacing-md);
   border: 0;
   border-radius: 0;
   background: color-mix(in srgb, var(--sem-color-hero-text) 8%, var(--sem-color-hero-bg));
@@ -2995,8 +2996,8 @@ samp {
 .c-subscribe__submit {
   display: inline-flex;
   align-items: center;
-  gap: var(--md-sys-spacing-md);
-  padding: 0 var(--md-sys-spacing-lg);
+  gap: var(--sem-spacing-md);
+  padding: var(--sem-spacing-md);
   border: 0;
   border-radius: 0;
   background: var(--site-action-surface);
@@ -3022,7 +3023,7 @@ samp {
   }
   .c-subscribe__submit {
     justify-content: center;
-    padding: var(--md-sys-spacing-md);
+    padding: var(--sem-spacing-md);
   }
 }
 .progress-bar-horizontal {
@@ -3972,7 +3973,7 @@ samp {
 .c-section {
   margin: 0 0;
   padding: 0 0;
-  border-bottom: 1px solid var(--sem-color-outline);
+  border-bottom: var(--site-border-width-md) solid var(--sem-color-outline);
 }
 .c-section:last-of-type {
   border-bottom: none;
