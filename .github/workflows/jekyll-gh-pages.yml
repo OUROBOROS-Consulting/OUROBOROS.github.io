@@ -32,10 +32,8 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Install Node dependencies
-        run: npm ci
       - name: Compile Sass with Dart Sass
-        run: npm run sass:build
+        run: npx --yes sass@1.89.2 --load-path=_sass --no-source-map src/scss/main.scss assets/css/main.css
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Build with Jekyll
