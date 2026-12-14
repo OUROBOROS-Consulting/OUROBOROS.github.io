@@ -58,5 +58,4 @@ This tutorial covers the main surveillance vectors, what data they collect, and 
 - [Using Focus Modes to Compartmentalize Your Digital Life](/resources/tutorial-focus-modes/) — limit data exposure through context separation
 - [Setting Up Encrypted Communication on Apple Devices](/resources/tutorial-encrypted-communication/) — protect communications from interception
 - [Recognizing and Responding to Deepfakes and Voice Cloning](/resources/tutorial-ai-deepfakes/) — when AI is used to fabricate your identity
-- [Survival Resources](/resources/survival/) — safety planning and legal aid resources
 - [Glossary](/resources/glossary/) — definitions for technical terms used in this tutorial

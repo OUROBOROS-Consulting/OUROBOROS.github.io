@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Resources
-description: "Free AI privacy and data guides, plus a separate public-interest library of safety resources, research, and public-service announcements."
+description: "Guides and references on AI, AI governance, privacy, and tech safety."
 permalink: /resources/
 ---
 
@@ -10,7 +10,7 @@ permalink: /resources/
   back_label="Home"
   category="Resources"
   title="Resources"
-  lede="Practical AI and data guidance for organizations, alongside a separate public-interest library."
+  lede="Practical AI and data guidance for organizations, plus trusted governance references."
   icon="ph ph-fill ph-books"
   cta_url="/intake"
   cta_label="Request a free 20-minute AI privacy call"
@@ -37,34 +37,24 @@ permalink: /resources/
 
   </div>
 
-  <h2 class="text-s">Public-interest resources</h2>
-  <p>Free references and guides on safety, trauma, institutional accountability, and related topics. These are separate from consulting services.</p>
+  <h2 class="text-s">Governance, safety, and news</h2>
   <div class="c-grid c-grid--2">
     <article class="c-card c-card--related">
-      <p class="rc-tag">Public Service</p>
+      <p class="rc-tag">Reference</p>
+      <h3 class="c-card__title">AI &amp; AI Governance</h3>
+      <p class="c-card__desc--related">Primary sources on AI risk, security, standards, and law.</p>
+      <a href="{{ '/resources/ai-governance/' | relative_url }}" class="c-card__link--related">View &rarr;</a>
+    </article>
+    <article class="c-card c-card--related">
+      <p class="rc-tag">Tech Safety</p>
       <h3 class="c-card__title">PSAs</h3>
-      <p class="c-card__desc--related">Printable public-service announcements on technology, personal safety, records, and digital self-defense.</p>
-      <a href="{{ '/resources/psas/' | relative_url }}" class="c-card__link--related">View &rarr;</a>
+      <p class="c-card__desc--related">Printable announcements on technology and digital safety.</p>
+      <a href="{{ '/resources/psa/' | relative_url }}" class="c-card__link--related">View &rarr;</a>
     </article>
-
-    <article class="c-card c-card--related">
-      <p class="rc-tag">Research</p>
-      <h3 class="c-card__title">Research Bibliography</h3>
-      <p class="c-card__desc--related">Selected academic references on trauma, technology-facilitated abuse, public health, and institutional response.</p>
-      <a href="{{ '/resources/scholarly/' | relative_url }}" class="c-card__link--related">View &rarr;</a>
-    </article>
-
-    <article class="c-card c-card--related">
-      <p class="rc-tag">Safety &amp; Support</p>
-      <h3 class="c-card__title">Support Resources</h3>
-      <p class="c-card__desc--related">Selected crisis, mental-health, legal, and advocacy services from independent organizations.</p>
-      <a href="{{ '/resources/survival/' | relative_url }}" class="c-card__link--related">View &rarr;</a>
-    </article>
-
     <article class="c-card c-card--related">
       <p class="rc-tag">Headlines</p>
       <h3 class="c-card__title">News &amp; External Reporting</h3>
-      <p class="c-card__desc--related">Daily links on AI, technology, privacy, surveillance, and public-interest issues. Links go directly to publishers.</p>
+      <p class="c-card__desc--related">Daily links on AI and privacy. Links go directly to publishers.</p>
       <a href="{{ '/news/' | relative_url }}" class="c-card__link--related">View &rarr;</a>
     </article>
   </div>

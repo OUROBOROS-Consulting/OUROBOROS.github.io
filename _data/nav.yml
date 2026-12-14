@@ -20,16 +20,15 @@
     - /psas
     - /glossary
     - /tutorials
-    - /scholarly
-    - /survival
+    - /ai-governance
     - /news
   children:
     - title: AI & Data Guides
       url: /resources/tutorials/
-    - title: Public-Interest Resources
+    - title: Tech Safety PSAs
       url: /resources/psa/
-    - title: Research Bibliography
-      url: /resources/scholarly/
+    - title: AI Governance
+      url: /resources/ai-governance/
     - title: News & External Reporting
       url: /resources/news/
 

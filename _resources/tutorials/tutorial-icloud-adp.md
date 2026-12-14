@@ -56,5 +56,4 @@ This tutorial walks through enabling ADP safely, including the preparation steps
 ## Resources
 
 - [Auditing Your Apple Device for Surveillance Risks](/resources/tutorial-apple-security-audit/) — audit device-level access before securing cloud data
-- [Survival Resources](/resources/survival/) — legal aid, support organizations, and safety planning
 - [Glossary](/resources/glossary/) — definitions for technical terms used in this tutorial

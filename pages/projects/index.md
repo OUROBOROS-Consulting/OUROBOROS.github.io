@@ -31,7 +31,7 @@ description: "Selected work in private AI, data quality, and federal public-heal
       <span class="rc-tag-chip" style="margin-top:auto; border-top: 1px solid var(--p-forensic-400); padding-top:10px;">{{ case_count }} case studies →</span>
     </a>
 
-    <a href="{{ '/resources/psas/' | relative_url }}" class="c-card c-stack">
+    <a href="{{ '/resources/psa/' | relative_url }}" class="c-card c-stack">
       <p class="rc-tag-chip">Public Interest</p>
       <h2 class="c-card__title">PSAs</h2>
       <p class="text-s">Public-service resources on technology, research, privacy, and other topics.</p>

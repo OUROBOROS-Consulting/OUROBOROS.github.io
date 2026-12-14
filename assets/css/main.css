@@ -2950,6 +2950,7 @@ samp {
 .c-subscribe {
   width: 100%;
   max-width: 40rem;
+  gap: var(--sem-spacing-md);
 }
 
 .c-subscribe__tagline {
@@ -4101,4 +4102,41 @@ a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__ac
  */
 [style*=background-image] {
   color: var(--p-color-ink-palantir-light) !important;
+}
+
+/* Team page layout */
+.c-team .c-team__grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.c-team__details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sem-spacing-md);
+  min-width: 0;
+}
+
+.c-team__credential {
+  padding: var(--sem-spacing-xs) var(--sem-spacing-sm);
+  border: 1px solid var(--sem-color-outline);
+  font-family: var(--font-mono);
+  font-size: var(--sem-typescale-label-medium-size);
+}
+
+@media (min-width: 48rem) {
+  .c-team__member {
+    display: grid;
+    grid-template-columns: 18rem minmax(0, 1fr);
+    align-items: start;
+    gap: var(--sem-spacing-xl, 2rem);
+  }
+}
+
+.c-team__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  font-size: 1.5rem;
 }

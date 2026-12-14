@@ -59,5 +59,4 @@ Work through these steps in order. Each builds on the previous.
 
 - [Auditing Your Apple Device for Surveillance Risks](/resources/tutorial-apple-security-audit/) — audit device access before securing communications
 - [Protecting Your Data with iCloud Advanced Data Protection](/resources/tutorial-icloud-adp/) — required for end-to-end encrypted message history in iCloud
-- [Survival Resources](/resources/survival/) — legal aid, support organizations, and safety planning
 - [Glossary](/resources/glossary/) — definitions for technical terms used in this tutorial

@@ -117,7 +117,7 @@ in `_data/`:
 - `_data/tutorials.yml` - tutorial hub cards
 - `_data/psas.yml` - public-service announcement downloads
 - `_data/news_sources.yml`, `news.yml` - external headline configuration and generated items
-- `_data/resources/` and `_data/survival.yml` - public-interest and survival resources
+- `_data/resources/` and `_data/survival.yml` - public-interest resources
 
 The sections layout can render:
 

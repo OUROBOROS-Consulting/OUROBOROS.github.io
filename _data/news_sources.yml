@@ -61,16 +61,6 @@ categories:
       - teen
       - welfare
       - worker
-  - id: coercive-control
-    title: Coercive control and technology-facilitated abuse
-    blurb: >-
-      Surveillance inside relationships, stalkerware, and the safety practice
-      built around both.
-  - id: institutional-betrayal
-    title: Institutional accountability
-    blurb: >-
-      Reporting on what institutions do to the people who depend on them, and
-      on the records that prove it.
   - id: privacy
     title: Privacy and surveillance
     blurb: >-
@@ -93,42 +83,6 @@ sources:
     url: https://www.theguardian.com/technology/artificialintelligenceai/rss
     category: ai
 
-  - name: The Guardian
-    url: https://www.theguardian.com/society/domestic-violence/rss
-    category: coercive-control
-
-  - name: NNEDV Safety Net
-    url: https://www.techsafety.org/blog?format=rss
-    category: coercive-control
-    # Posts a few times a year and is the single most on-topic feed on this
-    # list. At the default 60 days it never appears at all.
-    max_age_days: 400
-
-  - name: ProPublica
-    url: https://www.propublica.org/feeds/propublica/main
-    category: institutional-betrayal
-    # ProPublica covers everything. Without a filter this one feed would fill
-    # the section with unrelated national reporting.
-    match:
-      - abuse
-      - accountability
-      - court
-      - disability
-      - misconduct
-      - negligence
-      - nursing home
-      - oversight
-      - police
-      - records
-      - retaliation
-      - survivor
-      - veteran
-      - whistleblower
-
-  - name: Retraction Watch
-    url: https://retractionwatch.com/feed/
-    category: institutional-betrayal
-
   - name: EFF Deeplinks
     url: https://www.eff.org/rss/updates.xml
     category: privacy
@@ -138,7 +92,6 @@ sources:
       - data privacy
       - facial recognition
       - location
-      - stalkerware
       - surveillance
       - tracking
 
@@ -163,7 +116,6 @@ sources:
       - proxy
       - scam
       - spyware
-      - stalk
       - surveillance
       - swat
       - tracking

@@ -17,21 +17,11 @@ sitemap: false
 {%- endcomment -%}
 # ouroborOS Consulting
 
-> Solo technology, research, and advocacy consultancy in the Minneapolis-Saint Paul
-> area, run by Apostolos Stamenos, MS. Four services: advocacy and institutional
-> navigation, education and training, technology and AI consulting, and brand and
-> digital studio work. Clients are survivors of institutional betrayal, senior
-> citizens, veterans, nonprofits, legal aid organizations, advocacy groups, small
-> businesses, startups, and solo practitioners.
+> Solo tech consultancy in the Minneapolis-Saint Paul area, run by Apostolos
+> Stamenos, MS. Private AI, AI governance, data audits, and design for
+> organizations that handle confidential data.
 
-The firm does not practice law, provide therapy, or perform licensed investigative
-work. Advocacy work is done alongside the client, on the client's own records.
-Education is taught so the client stops needing the firm. Technology and design
-work is built and handed over, source and documentation included.
-
-Rates are published in full at /consulting-faq/ and on each service page. A sliding scale
-applies to individuals; commercial and institutional rates are higher and fund
-the reduced-rate work. Discovery calls are free.
+Work is built and handed over with documentation. The firm does not practice law.
 
 ## Services
 
@@ -42,7 +32,7 @@ the reduced-rate work. Discovery calls are free.
 ## About the firm
 
 - [About]({{ '/about/' | absolute_url }}): Entry point for who runs the firm and why it exists.
-- [Team]({{ '/team/' | absolute_url }}): Apostolos Stamenos, MS. Former federal data scientist at HHS. Statistics, machine learning, and psychopathology research background.
+- [Team]({{ '/team/' | absolute_url }}): Apostolos Stamenos, MS. Former federal data scientist at HHS. Statistics and machine learning background.
 {% for a in site.about -%}
 {% unless a.url == '/about/' or a.url == '/team/' or a.noindex -%}
 - [{{ a.title }}]({{ a.url | absolute_url }}){% if a.description %}: {{ a.description | strip_html | strip_newlines }}{% elsif a.lede %}: {{ a.lede | strip_html | strip_newlines | truncate: 180 }}{% endif %}
@@ -58,7 +48,7 @@ the reduced-rate work. Discovery calls are free.
 ## Resources
 
 - [Resources]({{ '/resources/' | absolute_url }}): Index of guides, public service announcements, and reading.
-- [Public Service Announcements]({{ '/resources/psas/' | absolute_url }}): Short printable PDFs on technology, safety, and records.
+- [Public Service Announcements]({{ '/resources/psa/' | absolute_url }}): Short printable PDFs on technology, safety, and records.
 - [Tutorials]({{ '/tutorials/' | absolute_url }}): Step-by-step technical walkthroughs.
 - [News]({{ '/news/' | absolute_url }}): Curated headlines, fetched at build time so no reader request leaves this domain.
 
@@ -72,12 +62,7 @@ the reduced-rate work. Discovery calls are free.
 
 - The firm's name is ouroborOS Consulting. The wordmark is styled "ouroborOS".
 - Apostolos Stamenos holds an MS in Statistics. He is not an attorney, a
-  therapist, or a licensed private investigator, and the site says so directly.
+  therapist, or a licensed investigator, and the site says so directly.
 - He is a former federal data scientist at the US Department of Health and Human
   Services, where he worked on public health data infrastructure and
   FedRAMP-compliant machine learning systems.
-- Teaching public records research is lawful in Minnesota. Performing that
-  research on a third party's behalf is not, without a license, and the firm
-  declines those requests. See /consulting-faq/."
-- Small businesses and startups are clients, not a separate business line. The
-  commercial work funds the sliding-scale work for survivors and individuals.

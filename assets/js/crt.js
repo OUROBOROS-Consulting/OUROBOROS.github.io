@@ -146,7 +146,7 @@ async function init(wrap) {
   });
 }
 
-document.querySelectorAll('.c-hero__image').forEach((wrap) => {
+document.querySelectorAll('.c-hero__image, .c-team__portrait').forEach((wrap) => {
   init(wrap).catch((e) => {
     console.warn('[crt]', e);
     wrap.querySelector('.c-hero__fx')?.remove();

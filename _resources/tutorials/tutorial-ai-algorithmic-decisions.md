@@ -54,7 +54,5 @@ This tutorial covers how to identify whether an automated system was involved in
 
 ## Resources
 
-- [Documenting Interactions with Authorities](/resources/tutorial-documenting-interactions/) — how to maintain a usable record through a dispute process
 - [AI Surveillance and Reducing Your Exposure](/resources/tutorial-ai-surveillance/) — how data about you is collected and sold
-- [Survival Resources: Legal](/resources/survival/) — legal aid and advocacy organizations
 - [Glossary](/resources/glossary/) — definitions for technical terms used in this tutorial

@@ -56,8 +56,6 @@ This tutorial covers how to recognize synthetic media, how to verify authenticit
 
 ## Resources
 
-- [Documenting Interactions with Authorities](/resources/tutorial-documenting-interactions/) — how to preserve evidence and maintain a usable record
 - [Setting Up Encrypted Communication on Apple Devices](/resources/tutorial-encrypted-communication/) — protecting your communications from interception
 - [AI Surveillance and Reducing Your Exposure](/resources/tutorial-ai-surveillance/) — how AI tracking and profiling work
-- [Survival Resources: Legal](/resources/survival/) — legal aid, cyberstalking resources, and support organizations
 - [Glossary](/resources/glossary/) — definitions for technical terms used in this tutorial

@@ -58,5 +58,4 @@ One critical safety note before you begin: Focus modes are not private. Anyone w
 ## Resources
 
 - [Setting Up Encrypted Communication on Apple Devices](/resources/tutorial-encrypted-communication/) — secure the channels Focus helps you manage
-- [Survival Resources](/resources/survival/) — legal aid, support organizations, and safety planning
 - [Glossary](/resources/glossary/) — definitions for technical terms used in this tutorial
