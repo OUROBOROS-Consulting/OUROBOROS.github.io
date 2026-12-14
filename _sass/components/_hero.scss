@@ -234,3 +234,41 @@
     gap: var(--sem-spacing-md);
   }
 }
+
+// Tablet portrait: stack and center
+@media (max-width: 62rem) {
+  .c-hero--home,
+  .c-hero--page {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "content" "image";
+    padding-inline: 2rem;
+    gap: var(--sem-spacing-lg);
+
+    .c-hero__content {
+      align-items: center;
+      justify-self: center;
+      text-align: center;
+    }
+
+    .c-hero__title,
+    .c-hero__copy {
+      text-align: center;
+    }
+
+    .c-hero__actions {
+      justify-content: center;
+    }
+
+    .c-hero__image {
+      width: min(100%, 24rem);
+    }
+  }
+}
+
+// Homepage art keeps its own shape on phones and tablets (no cropping)
+@media (max-width: 62rem) {
+  .c-hero.c-hero--home .c-hero__image {
+    width: min(100%, 24rem);
+    aspect-ratio: 768 / 710;
+  }
+}

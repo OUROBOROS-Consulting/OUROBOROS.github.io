@@ -71,3 +71,38 @@
     gap: var(--sem-spacing-lg);
   }
 }
+
+#cta .c-hero__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sem-spacing-md);
+}
+
+@media (max-width: 62rem) {
+  #cta .c-cta__inner {
+    margin: var(--sem-spacing-md);
+    padding: var(--sem-spacing-lg);
+    gap: var(--sem-spacing-lg);
+    border-width: var(--site-border-width);
+    text-align: center;
+  }
+
+  #cta .c-cta__copy > p {
+    margin-inline: auto;
+  }
+
+  #cta .c-cta__copy > h2 {
+    font-size: clamp(1.5rem, 6vw, 2.25rem);
+    text-wrap: balance;
+  }
+
+  #cta .c-hero__buttons {
+    flex-direction: column;
+    width: min(100%, 26rem);
+    margin-inline: auto;
+
+    .c-btn {
+      width: 100%;
+    }
+  }
+}

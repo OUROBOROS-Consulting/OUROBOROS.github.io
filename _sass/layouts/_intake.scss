@@ -497,3 +497,15 @@
     break-inside: avoid;
   }
 }
+
+@media (max-width: 60rem) {
+  .service-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 48rem) {
+  .intake-wrapper {
+    padding-top: 7rem;
+  }
+}

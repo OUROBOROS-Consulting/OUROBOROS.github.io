@@ -136,3 +136,61 @@
   padding-top: 4rem;
   border-top: var(--site-border-width) solid var(--sem-color-outline);
 }
+
+/* Divide hand-written sections (resources, services) */
+.page-body > .c-grid + h2,
+.page-body > .c-grid + .page-section {
+  margin-top: 4rem;
+  padding-top: 4rem;
+  border-top: var(--site-border-width) solid var(--sem-color-outline);
+}
+
+.page-body > h2.text-s {
+  color: var(--sem-color-text-primary);
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+/* ── 404 ── */
+.error-page {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sem-spacing-md);
+  width: var(--site-content-width);
+  min-height: 100svh;
+  margin-inline: auto;
+  padding: 9rem 0 4rem;
+  text-align: center;
+
+  p {
+    margin: 0;
+    max-width: 52ch;
+  }
+
+  .error-code {
+    color: var(--sem-color-primary);
+    font-family: var(--font-mono);
+    font-size: clamp(5rem, 18vw, 12rem);
+    line-height: 1;
+  }
+
+  .error-heading {
+    margin: 0;
+    font-size: clamp(2rem, 4.5vw, 4rem);
+    line-height: 1.1;
+  }
+
+  .error-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--sem-spacing-sm);
+    margin-block: var(--sem-spacing-lg);
+  }
+
+  .error-footnote {
+    font-size: var(--sem-typescale-body-small-size);
+  }
+}

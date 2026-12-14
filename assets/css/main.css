@@ -844,6 +844,16 @@ samp {
   color: var(--sem-color-text-tertiary);
 }
 
+/* One label style everywhere */
+:is(.c-hero__eyebrow, .c-hero__back, .c-hero__tag, .rc-tag, .rc-tag-chip,
+.band-count, .page-section-label p, .intake-eyebrow, .intake-response-label,
+.intake-privacy-title, .intake-section-number, .service-card-index) {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .intake-wrapper {
   box-sizing: border-box;
   width: min(52rem, 100% - 2rem);
@@ -1327,6 +1337,16 @@ samp {
     break-inside: avoid;
   }
 }
+@media (max-width: 60rem) {
+  .service-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 48rem) {
+  .intake-wrapper {
+    padding-top: 7rem;
+  }
+}
 /* 
  * End of core article body styling adjustments. 
  * Remaining structural styles for layouts will be finalized here.
@@ -1463,6 +1483,59 @@ samp {
   border-top: var(--site-border-width) solid var(--sem-color-outline);
 }
 
+/* Divide hand-written sections (resources, services) */
+.page-body > .c-grid + h2,
+.page-body > .c-grid + .page-section {
+  margin-top: 4rem;
+  padding-top: 4rem;
+  border-top: var(--site-border-width) solid var(--sem-color-outline);
+}
+
+.page-body > h2.text-s {
+  color: var(--sem-color-text-primary);
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+/* ── 404 ── */
+.error-page {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sem-spacing-md);
+  width: var(--site-content-width);
+  min-height: 100svh;
+  margin-inline: auto;
+  padding: 9rem 0 4rem;
+  text-align: center;
+}
+.error-page p {
+  margin: 0;
+  max-width: 52ch;
+}
+.error-page .error-code {
+  color: var(--sem-color-primary);
+  font-family: var(--font-mono);
+  font-size: clamp(5rem, 18vw, 12rem);
+  line-height: 1;
+}
+.error-page .error-heading {
+  margin: 0;
+  font-size: clamp(2rem, 4.5vw, 4rem);
+  line-height: 1.1;
+}
+.error-page .error-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--sem-spacing-sm);
+  margin-block: var(--sem-spacing-lg);
+}
+.error-page .error-footnote {
+  font-size: var(--sem-typescale-body-small-size);
+}
+
 --- --- .design-portfolio__section-copy {
   max-width: 58ch;
 }
@@ -1572,6 +1645,11 @@ samp {
 /* Label text and icons follow the button color */
 .c-btn :is(span, i) {
   color: inherit;
+}
+
+/* Inner spans keep the button typeface (icons keep their own font) */
+.c-btn span {
+  font-family: inherit;
 }
 
 /* Base card */
@@ -2222,6 +2300,36 @@ samp {
     gap: var(--sem-spacing-lg);
   }
 }
+#cta .c-hero__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sem-spacing-md);
+}
+
+@media (max-width: 62rem) {
+  #cta .c-cta__inner {
+    margin: var(--sem-spacing-md);
+    padding: var(--sem-spacing-lg);
+    gap: var(--sem-spacing-lg);
+    border-width: var(--site-border-width);
+    text-align: center;
+  }
+  #cta .c-cta__copy > p {
+    margin-inline: auto;
+  }
+  #cta .c-cta__copy > h2 {
+    font-size: clamp(1.5rem, 6vw, 2.25rem);
+    text-wrap: balance;
+  }
+  #cta .c-hero__buttons {
+    flex-direction: column;
+    width: min(100%, 26rem);
+    margin-inline: auto;
+  }
+  #cta .c-hero__buttons .c-btn {
+    width: 100%;
+  }
+}
 .c-footer {
   position: relative;
   isolation: isolate;
@@ -2737,6 +2845,41 @@ samp {
     gap: var(--sem-spacing-md);
   }
 }
+@media (max-width: 62rem) {
+  .c-hero--home,
+  .c-hero--page {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "content" "image";
+    padding-inline: 2rem;
+    gap: var(--sem-spacing-lg);
+  }
+  .c-hero--home .c-hero__content,
+  .c-hero--page .c-hero__content {
+    align-items: center;
+    justify-self: center;
+    text-align: center;
+  }
+  .c-hero--home .c-hero__title,
+  .c-hero--home .c-hero__copy,
+  .c-hero--page .c-hero__title,
+  .c-hero--page .c-hero__copy {
+    text-align: center;
+  }
+  .c-hero--home .c-hero__actions,
+  .c-hero--page .c-hero__actions {
+    justify-content: center;
+  }
+  .c-hero--home .c-hero__image,
+  .c-hero--page .c-hero__image {
+    width: min(100%, 24rem);
+  }
+}
+@media (max-width: 62rem) {
+  .c-hero.c-hero--home .c-hero__image {
+    width: min(100%, 24rem);
+    aspect-ratio: 768/710;
+  }
+}
 /* Compact Variant (used in CTAs or footers) */
 .c-hours--compact {
   display: flex;
@@ -2974,6 +3117,23 @@ samp {
   overflow-wrap: anywhere;
 }
 
+/* Tablet: give content more room */
+@media (min-width: 48.0625rem) and (max-width: 75rem) {
+  :root {
+    --site-content-width: calc(100% - 4rem);
+  }
+}
+/* Phone: less vertical padding, no doubled insets */
+@media (max-width: 48rem) {
+  .c-section > .c-container:not(:has(> .c-hero)),
+  .page-body,
+  .c-article__body {
+    padding-block: 2.5rem;
+  }
+  .c-card.c-stack {
+    padding: var(--sem-spacing-lg);
+  }
+}
 .c-nav {
   grid-template-columns: auto 1fr auto;
   align-items: center;
@@ -3726,6 +3886,56 @@ samp {
   }
   .c-nav__label {
     font-size: 1rem;
+  }
+}
+/* Mobile and tablet: menu drops below the header row */
+@media (max-width: 62rem) {
+  .c-nav__container,
+  .c-nav__mobile-menu {
+    width: 100%;
+  }
+  .c-nav__mobile-menu {
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0;
+  }
+  .c-nav__mobile-header-row {
+    width: 100%;
+  }
+  .c-nav__mobile-links.is-open {
+    width: 100%;
+    max-height: calc(100dvh - 8rem);
+    overflow-y: auto;
+  }
+}
+@media (max-width: 30rem) {
+  .c-nav__mobile-header-row,
+  .c-nav__mobile-actions-left {
+    gap: 0.25rem;
+  }
+  .c-nav__mobile-header-row :is(.c-nav__search-toggle, .c-nav__action-item, .c-nav__mobile-hamburger) {
+    padding: 0.375rem;
+    font-size: 1.125rem;
+  }
+  .c-nav__mobile-header-row .c-nav__logo-mark {
+    height: 48px;
+  }
+}
+/* Mobile and tablet order: logo, actions, hamburger */
+@media (max-width: 62rem) {
+  .c-nav__mobile-header-row {
+    justify-content: flex-start;
+  }
+  .c-nav__mobile-header-row .c-nav__mobile-logo {
+    order: 0;
+    margin-right: auto;
+  }
+  .c-nav__mobile-header-row .c-nav__mobile-actions-left {
+    order: 1;
+  }
+  .c-nav__mobile-header-row .c-nav__mobile-hamburger {
+    order: 2;
   }
 }
 /* Vertical Stacking (The 'Stack' Organism) */

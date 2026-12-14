@@ -46,3 +46,13 @@ samp {
   font-size: var(--sem-typescale-body-small-size);
   color: var(--sem-color-text-tertiary);
 }
+
+/* One label style everywhere */
+:is(.c-hero__eyebrow, .c-hero__back, .c-hero__tag, .rc-tag, .rc-tag-chip,
+  .band-count, .page-section-label p, .intake-eyebrow, .intake-response-label,
+  .intake-privacy-title, .intake-section-number, .service-card-index) {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}

@@ -97,3 +97,8 @@
 .c-btn :is(span, i) {
   color: inherit;
 }
+
+/* Inner spans keep the button typeface (icons keep their own font) */
+.c-btn span {
+  font-family: inherit;
+}

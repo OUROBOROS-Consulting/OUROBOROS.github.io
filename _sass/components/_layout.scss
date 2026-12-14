@@ -48,3 +48,23 @@
 .c-card__title {
   overflow-wrap: anywhere;
 }
+
+/* Tablet: give content more room */
+@media (min-width: 48.0625rem) and (max-width: 75rem) {
+  :root {
+    --site-content-width: calc(100% - 4rem);
+  }
+}
+
+/* Phone: less vertical padding, no doubled insets */
+@media (max-width: 48rem) {
+  .c-section > .c-container:not(:has(> .c-hero)),
+  .page-body,
+  .c-article__body {
+    padding-block: 2.5rem;
+  }
+
+  .c-card.c-stack {
+    padding: var(--sem-spacing-lg);
+  }
+}
