@@ -108,7 +108,7 @@ layout: default
       <header class="c-stack">
         <p class="rc-tag-chip">Selected References</p>
         <h2 class="text-s">Testimonials</h2>
-        <p class="forensic text-s">These federal references describe high-stakes technology and data-platform work. They
+        <p class="forensic text">These federal references describe high-stakes technology and data-platform work. They
           show how I approach complex systems, not a promise of identical results in every environment.</p>
       </header>
     </div>
@@ -160,20 +160,20 @@ layout: default
 
     <div class="c-grid c-grid--2">
       <article class="c-card c-stack">
-        <p class="text-s">During the COVID-19 response at the U.S. Department of Health and Human Services, I shipped
+        <p>During the COVID-19 response at the U.S. Department of Health and Human Services, I shipped
           forecasting and anomaly-detection models that flagged impossible numbers across 6,000+ hospitals before CDC
           leadership reported them to Congress, the media, and the public.</p>
-        <p class="text-s">I also led the move of HHS Protect Public and Vaccines.gov to CDC and ASPR: 3,900+ users in
+        <p>I also led the move of HHS Protect Public and Vaccines.gov to CDC and ASPR: 3,900+ users in
           under six months, with zero disruption. The HHS CIO recognized my work with two separate HHS awards.</p>
       </article>
       <article class="c-card c-stack">
-        <p class="text-s">Today, I build locally hosted AI and agentic workflows that keep confidential data inside your
+        <p>Today, I build locally hosted AI and agentic workflows that keep confidential data inside your
           walls. I audit data so reported numbers hold up, and build tools that make complex information usable.</p>
-        <p class="text-s">My research in Bayesian statistics is peer-reviewed. I write about agentic AI and privacy at
+        <p>My research in Bayesian statistics is peer-reviewed. I write about agentic AI and privacy at
           <a href="{{ site.substack_url }}">Problematic by Design</a>. Every engagement is confidential, with
           plain-language reporting.
         </p>
-        <p class="text-s">If your data can't afford to leak or be wrong, <a href="/intake/">request a free 20-minute AI
+        <p>If your data can't afford to leak or be wrong, <a href="/intake/">request a free 20-minute AI
             privacy call</a>. I'll follow up within 72 hours.</p>
       </article>
     </div>
@@ -194,7 +194,7 @@ layout: default
       <div class="c-card c-stack">
         {% if metric.icon %}<i class="{{ metric.icon }} rc-tag-chip" aria-hidden="true"></i>{% endif %}
         <span class="authority c-card__value">{{ metric.value }}</span>
-        <span class="text-s">{{ metric.note }}</span>
+        <span>{{ metric.note }}</span>
       </div>
       {% endfor %}
     </div>
@@ -209,7 +209,7 @@ layout: default
       <header class="c-stack">
         <p class="rc-tag-chip">Selected Work</p>
         <h2 class="text-s">Case Studies</h2>
-        <a href="{{ '/case-studies/' | relative_url }}" class="text-s">View All →</a>
+        <a href="{{ '/case-studies/' | relative_url }}">View All →</a>
       </header>
     </div>
 

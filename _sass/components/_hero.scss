@@ -98,7 +98,7 @@
   position: relative; // containing block for the grain overlay and the CRT canvas
   grid-area: image;
   place-self: center;
-  width: min(130%, 66rem);
+  width: min(100%, 66rem);
   aspect-ratio: 1 / 1;
 }
 

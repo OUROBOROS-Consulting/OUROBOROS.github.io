@@ -32,12 +32,14 @@
 }
 
 .c-footer__inner {
-  flex: 1; // fills the footer height
+  // Content-height 2x2 grid, pinned to the bottom. The background image owns the space above.
+  flex: 0 0 auto;
+  margin-top: auto;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  grid-template-rows: auto auto;
-  align-items: center;
-  gap: var(--sem-spacing-xl);
+  align-items: start;
+  column-gap: var(--sem-spacing-xl);
+  row-gap: var(--sem-spacing-lg);
   width: min(100%, var(--site-footer-content-max-width));
   margin-inline: auto;
 }
@@ -97,8 +99,6 @@
 }
 
 .c-footer__social-link {
-  display: grid;
-  place-items: center;
   box-sizing: border-box;
   display: inline-grid;
   place-items: center;
@@ -201,24 +201,24 @@
   }
 }
 
+// Stack the four blocks vertically, in source order. No explicit grid-row on
+// any block, so auto-placement does the work.
 @media (max-width: 62rem) {
-  .c-footer__inner {
-    grid-template-columns: 1fr;
+
+  // The extra .c-footer raises specificity above utility grid classes on the same element.
+  .c-footer .c-footer__inner {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-flow: row;
+    grid-auto-columns: minmax(0, 1fr);
+    row-gap: var(--sem-spacing-xl);
   }
 
-  .c-footer__logo {
+  // A leftover column span (e.g. .col-span-1) on a block would create extra
+  // implicit columns in a one-column grid. Pin every block to the single column.
+  .c-footer .c-footer__inner > .c-footer__brand {
     grid-column: 1 / -1;
-    grid-row: 1;
-  }
-
-  .c-footer__brand {
-    grid-row: 2;
-  }
-
-  .c-footer__availability {
-    grid-row: 3;
-    grid-column: 1 / -1;
-    width: min(100%, 30rem);
+    grid-row: auto;
+    justify-self: stretch;
   }
 }
 
@@ -227,29 +227,7 @@
     padding: var(--sem-spacing-xl) var(--sem-spacing-md);
   }
 
-  .c-footer__inner {
-    grid-template-columns: 1fr;
-    gap: var(--sem-spacing-lg);
-  }
-
-  .c-footer__brand {
-    gap: var(--sem-spacing-sm);
-    grid-row: 2;
-  }
-
-  .c-footer__availability {
-    grid-row: 3;
-    grid-column: 1 / -1;
-  }
-
-  .c-disclaimer-bar {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .c-footer__logo-mark {
-    height: var(--site-footer-logo-size);
-    transform: none; // transforms ignore layout and would overlap row 2
-    mix-blend-mode: normal;
+  .c-footer .c-footer__inner {
+    row-gap: var(--sem-spacing-lg);
   }
 }
