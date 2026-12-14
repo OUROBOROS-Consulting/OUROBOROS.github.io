@@ -1,7 +1,7 @@
 ---
 layout: article
 title: Consulting FAQ
-permalink: /consulting-faq/
+permalink: /about/faq/
 collapse_questions: true
 category: Services
 back_url: /services/

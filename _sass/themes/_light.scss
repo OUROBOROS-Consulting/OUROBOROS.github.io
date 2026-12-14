@@ -77,3 +77,46 @@
     @include light-tokens;
   }
 }
+
+/* Light mode: the page turns light; dark surfaces keep light text */
+@mixin light-surfaces {
+  body {
+    background: var(--sem-color-background);
+    color: var(--sem-color-on-background);
+    --sem-color-hero-title: #000000;
+  }
+
+  :is(.c-nav, .c-footer, .c-hero, #cta, .c-card, .audience-card, .bib-card,
+    .service-card, .intake-privacy, .intake-status, .intake-submit, .check-item,
+    .intake-body input, .intake-body select, .intake-body textarea) {
+    --sem-color-background: #000000;
+    --sem-color-on-background: #E8E6E3;
+    --sem-color-surface-variant: #242627;
+    --sem-color-on-surface-variant: #E8E6E3;
+    --sem-color-primary-container: #3A3222;
+    --sem-color-on-primary-container: #FFFFFF;
+    --sem-color-surface: #191B1C;
+    --sem-color-on-surface: #E8E6E3;
+    --sem-color-text-primary: #FFFFFF;
+    --sem-color-text-secondary: #E8E6E3;
+    --sem-color-text-tertiary: #DDCBA3;
+    --sem-color-primary: #DDCBA3;
+    --sem-color-on-primary: #000000;
+    --sem-color-hero-title: #FFFFFF;
+    color: #E8E6E3;
+  }
+
+  #cta {
+    background-color: #000000;
+  }
+}
+
+:root[data-theme="light"] {
+  @include light-surfaces;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    @include light-surfaces;
+  }
+}

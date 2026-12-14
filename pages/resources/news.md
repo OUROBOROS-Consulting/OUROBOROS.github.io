@@ -3,7 +3,7 @@ layout: article
 title: News & External Reporting
 icon: ph ph-fill ph-newspaper
 category: Resources
-permalink: /news/
+permalink: /resources/news/
 back_url: /resources/
 hide_cta: true
 lede: >

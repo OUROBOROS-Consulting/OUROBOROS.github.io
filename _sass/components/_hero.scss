@@ -152,7 +152,7 @@
 
 .c-hero--page .c-hero__image {
   width: min(100%, 38.5rem);
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1 / 1;
 }
 
 // ── Mobile ──────────────────────────────────────────────────────────────────
@@ -180,7 +180,7 @@
 
   .c-hero--page .c-hero__image {
     width: min(100%, 20rem);
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 1 / 1;
   }
 
   .c-hero__title {
@@ -204,5 +204,33 @@
 
   .c-hero__cta-icon {
     display: none;
+  }
+}
+
+// ── Home and page heroes: full viewport, tighter contents ──────────────────────────────
+
+.c-hero--home,
+.c-hero--page {
+  width: 100%;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  grid-template-areas: "content image";
+  padding-inline: calc(2 * var(--sem-spacing-xxl)); // aligns with sections
+  gap: clamp(2rem, 4vw, 4rem);
+
+  .c-hero__title {
+    font-size: clamp(2.25rem, 4.5vw, 4rem);
+    line-height: 1.05;
+    letter-spacing: 0;
+    text-wrap: balance;
+  }
+}
+
+@media (max-width: 48rem) {
+  .c-hero--home,
+  .c-hero--page {
+    grid-template-columns: 1fr;
+    grid-template-areas: "content" "image";
+    padding-inline: 1.25rem;
+    gap: var(--sem-spacing-md);
   }
 }

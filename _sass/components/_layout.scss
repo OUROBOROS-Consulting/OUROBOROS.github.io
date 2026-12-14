@@ -6,3 +6,45 @@
  * for styling and spacing, not redefine them based on its position (e.g., :first-child).
  * This block is removed to fix token leakage. 
  */
+
+/* Content sections: capped width, one spacing rhythm. Hero stays full width. */
+.c-section > .c-container:not(:has(> .c-hero)) {
+  width: var(--site-content-width);
+  margin-inline: auto;
+  padding-block: 4rem;
+
+  .c-stack:not(.c-card) {
+    padding: 0;
+  }
+
+  > .c-grid {
+    margin: var(--sem-spacing-xl) 0 0;
+    padding: 0;
+  }
+
+  .c-stack > .rc-tag-chip {
+    margin: 0 0 var(--sem-spacing-sm);
+  }
+
+  h2.text-s {
+    margin: 0;
+    font-size: clamp(2rem, 4.5vw, 4rem);
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+}
+
+/* One content width, narrower than the CTA box */
+:root {
+  --site-content-width: calc(100% - 4 * var(--sem-spacing-xxl));
+}
+
+@media (max-width: 48rem) {
+  :root {
+    --site-content-width: calc(100% - 2rem);
+  }
+}
+
+.c-card__title {
+  overflow-wrap: anywhere;
+}

@@ -2,7 +2,7 @@
 layout: default
 title: Case Studies
 description: "Client and in-house work in private technology, AI-assisted development, and brand and web design."
-permalink: /case-studies/
+permalink: /work/case-studies/
 ---
 
 {% include hero.html

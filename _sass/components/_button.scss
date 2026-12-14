@@ -92,3 +92,8 @@
     background-color: var(--sem-color-primary-container);
   }
 }
+
+/* Label text and icons follow the button color */
+.c-btn :is(span, i) {
+  color: inherit;
+}

@@ -1,12 +1,10 @@
---- .intake-wrapper {
+.intake-wrapper {
   box-sizing: border-box;
-  width: calc(100% + var(--rail-total, 0px));
-  margin-left: calc(var(--rail-total, 0px) * -1);
-  padding: clamp(1.5rem, 4vw, 3.5rem) max(var(--gutter),
-      calc((100% + var(--rail-total, 0px) - var(--measure-page)) / 2));
+  width: min(52rem, 100% - 2rem);
+  margin-inline: auto;
+  padding: 9rem 0 var(--sem-spacing-xl);
   color: var(--sem-color-on-background);
   position: relative;
-  z-index: 200;
 }
 
 /* Fix for fixed navbar: add margin to .c-container for intake page */
@@ -22,11 +20,11 @@
 
 .intake-masthead {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(15rem, 0.55fr);
+  grid-template-columns: minmax(0, 1fr);
   align-items: end;
-  gap: var(--sem-spacing-xl);
+  gap: var(--sem-spacing-md);
   margin-top: var(--sem-spacing-xxl);
-  padding: clamp(1rem, 2vw, 1.5rem) var(--gutter);
+  padding: 0 0 var(--sem-spacing-lg);
   border-bottom: var(--site-border-width) solid var(--sem-color-outline);
 }
 
@@ -36,7 +34,7 @@
 
 .intake-eyebrow,
 .intake-response-label {
-  margin: 0 0 var(--sem-spacing-sm);
+  margin: 0;
   color: var(--sem-color-primary);
 }
 
@@ -44,7 +42,7 @@
   margin: 0;
   color: var(--sem-color-text-primary);
   font-family: var(--font-serif);
-  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-size: clamp(2rem, 4vw, 3rem);
   font-weight: var(--md-sys-typeface-weight-regular);
   line-height: 1.02;
   letter-spacing: -0.025em;
@@ -52,16 +50,19 @@
 
 .intake-lede {
   max-width: 58ch;
-  margin: var(--sem-spacing-md) 0 0;
+  margin: var(--sem-spacing-sm) 0 0;
   color: var(--sem-color-text-secondary);
-  font-size: clamp(1rem, 1.35vw, 1.2rem);
+  font-size: 1rem;
   line-height: 1.6;
 }
 
 .intake-masthead-meta {
-  justify-self: end;
-  max-width: 26rem;
-  border-left: var(--site-border-width-emphasis) solid var(--sem-color-primary);
+  justify-self: start;
+  max-width: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--sem-spacing-sm) var(--sem-spacing-md);
 }
 
 .intake-response-label {
@@ -76,7 +77,7 @@
 
 .intake-email {
   display: inline-block;
-  margin-top: var(--sem-spacing-sm);
+  margin-top: 0;
   color: var(--sem-color-primary);
   overflow-wrap: anywhere;
   text-decoration-thickness: 1px;
@@ -84,7 +85,7 @@
 }
 
 .intake-hours {
-  margin: var(--sem-spacing-md) 0 var(--sem-spacing-xl);
+  margin: 0 0 var(--sem-spacing-md);
 }
 
 .intake-hours summary {
@@ -113,8 +114,7 @@
 }
 
 .intake-privacy {
-  padding: var(--sem-spacing-lg) clamp(1rem, 3vw, 2.5rem);
-  border-bottom: var(--site-border-width) solid var(--sem-color-outline);
+  padding: var(--sem-spacing-md);
   border-left: var(--site-border-width-emphasis) solid var(--sem-color-primary);
   background-color: var(--sem-color-surface-variant);
   color: var(--sem-color-on-surface-variant);
@@ -142,7 +142,7 @@
 .intake-section {
   min-width: 0;
   margin: 0;
-  padding: clamp(1.25rem, 3vw, 2.5rem);
+  padding: var(--sem-spacing-lg) 0;
   border: 0;
   border-bottom: var(--site-border-width) solid var(--sem-color-outline);
 }
@@ -155,7 +155,7 @@
   display: flex;
   align-items: baseline;
   gap: var(--sem-spacing-md);
-  margin-bottom: var(--sem-spacing-lg);
+  margin-bottom: var(--sem-spacing-md);
 }
 
 .intake-section-number {
@@ -168,7 +168,7 @@
   margin: 0;
   color: var(--sem-color-text-primary);
   font-family: var(--font-serif);
-  font-size: clamp(1.4rem, 2.2vw, 1.8rem);
+  font-size: 1.25rem;
   font-weight: var(--md-sys-typeface-weight-regular);
   line-height: 1.2;
 }
@@ -200,14 +200,15 @@
 }
 
 .service-fieldset > legend.intake-hint {
+  font-size: var(--sem-typescale-body-small-size);
   margin-bottom: var(--sem-spacing-md);
   font-weight: var(--md-sys-typeface-weight-regular);
 }
 
 .service-cards {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--sem-spacing-md);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sem-spacing-sm);
 }
 
 .service-card {
@@ -230,8 +231,8 @@
   flex-direction: column;
   gap: var(--sem-spacing-sm);
   height: 100%;
-  min-height: 10rem;
-  padding: var(--sem-spacing-lg);
+  min-height: 0;
+  padding: var(--sem-spacing-md);
   border: var(--site-border-width) solid var(--sem-color-outline);
   border-radius: var(--site-card-radius);
   background-color: var(--sem-color-surface);
@@ -267,15 +268,15 @@
 
 .service-card-desc {
   color: var(--sem-color-on-surface-variant);
-  font-size: 1rem;
-  line-height: 1.6;
+  font-size: var(--sem-typescale-body-small-size);
+  line-height: 1.5;
 }
 
 .field-row {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: var(--sem-spacing-lg);
-  margin-top: var(--sem-spacing-lg);
+  gap: var(--sem-spacing-md);
+  margin-top: var(--sem-spacing-md);
 }
 
 .field-row--two {
@@ -314,7 +315,7 @@
 .intake-body textarea {
   box-sizing: border-box;
   width: 100%;
-  min-height: var(--site-safety-target-min-height);
+  min-height: 5rem;
   padding: var(--sem-spacing-sm) var(--sem-spacing-md);
   border: var(--site-border-width) solid var(--sem-color-outline);
   border-radius: var(--p-radius-0);
@@ -397,9 +398,10 @@
 
 .intake-submit {
   display: grid;
-  gap: var(--sem-spacing-lg);
-  padding: clamp(1.25rem, 3vw, 2.5rem);
+  gap: var(--sem-spacing-md);
+  padding: var(--sem-spacing-md);
   background-color: var(--sem-color-surface-variant);
+  margin-top: var(--sem-spacing-lg);
 }
 
 .intake-ack {
@@ -437,10 +439,6 @@
 }
 
 @media (max-width: 48rem) {
-  .intake-wrapper {
-    padding-block: var(--sem-spacing-lg);
-  }
-
   .intake-masthead {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--sem-spacing-lg);
@@ -453,10 +451,6 @@
 }
 
 @media (max-width: 38rem) {
-  .intake-wrapper {
-    padding-block: var(--sem-spacing-lg);
-  }
-
   .intake-masthead-title {
     font-size: clamp(2.25rem, 11vw, 3.25rem);
   }

@@ -2,7 +2,7 @@
 layout: default
 title: PSAs
 description: "Free printable public-service announcements on technology, safety, records, and digital self-defense."
-permalink: /resources/psas/
+permalink: /resources/psa/
 hide_cta: true
 ---
 

@@ -72,3 +72,67 @@
   padding: 0;
   margin: 0;
 }
+
+/* ── Inner pages: match the homepage rhythm ─────────────────────────────── */
+.page-body,
+.c-article__body,
+.psa-embed-wrap {
+  width: var(--site-content-width);
+  margin: 0 auto;
+  padding: 4rem 0;
+}
+
+/* Nested wrappers must not add a second layer of spacing */
+:is(.page-body, .c-article__body) :is(.page-body, .c-article__body),
+.page-body > :is(.page-section, .collection-section),
+.page-body > :is(.page-section, .collection-section):last-of-type {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.c-article__body section.section,
+.c-article__body section.section:first-of-type,
+.page-body > :is(.page-section, .collection-section):not(:first-child) {
+  padding-block: 0 4rem;
+}
+
+:is(.page-body, .c-article__body) h2 {
+  margin: 0 0 var(--sem-spacing-md);
+  font-size: clamp(2rem, 4.5vw, 4rem);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+
+/* Same inner spacing as the homepage: no stacked padding squeezing content */
+:is(.page-body, .c-article__body) {
+  .c-stack:not(.c-card),
+  .c-container {
+    width: 100%;
+    margin-inline: 0;
+    padding: 0;
+  }
+
+  .c-grid {
+    margin: var(--sem-spacing-xl) 0 0;
+    padding: 0;
+  }
+
+  section.c-stack {
+    margin-bottom: 4rem !important; /* overrides inline style */
+  }
+}
+
+.page-body .page-section-label h2 {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.page-body .page-section-content {
+  gap: var(--sem-spacing-lg);
+}
+
+.page-body > .collection-section + .collection-section {
+  padding-top: 4rem;
+  border-top: var(--site-border-width) solid var(--sem-color-outline);
+}

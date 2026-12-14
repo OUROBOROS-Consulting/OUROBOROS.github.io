@@ -9,7 +9,7 @@
 :root {
   --font-sans: 'Syne', 'Inter', 'DejaVu Sans', system-ui, sans-serif;
   --font-mono: 'Kode Mono', monospace;
-  --font-serif: 'Spectral', Georgia, serif;
+  --font-serif: var(--font-mono);
   --body: var(--font-sans);
 }
 

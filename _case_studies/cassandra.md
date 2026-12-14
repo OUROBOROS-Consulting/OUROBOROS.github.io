@@ -3,7 +3,7 @@ title: Cassandra's Advisory Practice
 description: "Design  and digital presence for a solo advisory practice."
 layout: sections
 section_layout: stacked
-back_url: /case-studies/
+back_url: /work/case-studies/
 category: Solopreneur
 work_type: Client engagement
 featured: true
