@@ -13,13 +13,13 @@ tagline_1: >
 tagline_2: >
   Locally hosted AI, agentic workflows, and data audits for organizations that handle confidential information.
 
-cta_label: Why switch to local AI?
+cta_label: Take the free AI Hazards Assessment
 cta_icon: ph ph-fill ph-arrow-fat-line-right
-cta_url: /services/technology/#build
+cta_url: https://stamenos.gumroad.com/l/ai-hazards?wanted=true
 
 # Sign up for our newsletter
-cta2_label: Download free AI Hazards Check
-cta2_url: https://stamenos.gumroad.com/l/ai-hazards?wanted=true
+cta2_label: Why switch to local AI?
+cta2_url: /services/technology/#build
 
 about_heading: Proof in the numbers
 

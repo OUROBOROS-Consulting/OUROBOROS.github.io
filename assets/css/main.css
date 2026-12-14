@@ -4140,3 +4140,9 @@ a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__ac
   height: 2.75rem;
   font-size: 1.5rem;
 }
+
+.c-hero__content > .c-hero__back {
+  align-self: flex-start;
+  width: fit-content;
+  margin-bottom: var(--sem-spacing-md);
+}

@@ -272,3 +272,9 @@
     aspect-ratio: 768 / 710;
   }
 }
+
+.c-hero__content > .c-hero__back {
+  align-self: flex-start;
+  width: fit-content;
+  margin-bottom: var(--sem-spacing-md);
+}

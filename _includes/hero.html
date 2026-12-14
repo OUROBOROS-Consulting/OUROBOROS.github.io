@@ -36,10 +36,23 @@
   <div class="c-container">
     <div class="c-hero c-hero--{{ v }}">
       <div class="c-hero__content">
-        {% if back_url %}
-        <a href="{{ back_url | relative_url }}" class="label-medium c-hero__back">
+        {% assign back = include.back_url | default: page.back_url %}
+        {% if v != 'home' and back %}
+        {% assign back_text = page.back_label | default: include.back_label %}
+        {% if back_text == nil or back_text == 'Back' %}
+        {% case back %}
+        {% when '/' %}{% assign back_text = 'Home' %}
+        {% when '/services/' %}{% assign back_text = 'Services' %}
+        {% when '/work/' %}{% assign back_text = 'Work' %}
+        {% when '/resources/' %}{% assign back_text = 'Resources' %}
+        {% when '/resources/tutorials/' %}{% assign back_text = 'Guides' %}
+        {% when '/about/' %}{% assign back_text = 'About' %}
+        {% else %}{% assign back_text = 'Back' %}
+        {% endcase %}
+        {% endif %}
+        <a href="{{ back | relative_url }}" class="c-btn c-btn--primary c-hero__back">
           <i class="ph ph-arrow-left" aria-hidden="true"></i>
-          {{ page.back_label | default: include.back_label | default: 'Back' | escape }}
+          {{ back_text | escape }}
         </a>
         {% endif %}
 
@@ -69,6 +82,9 @@
           {% if page.date %}<p class="label-small c-hero__price">{{ page.date | date: "%B %Y" }}</p>{% endif %}
           {% elsif include.cta_text or page.cta_text %}
           <p class="body-small">{{ include.cta_text | default: page.cta_text }}</p>
+          {% endif %}
+          {% if v != 'home' %}
+          <a href="{{ site.hazards_url }}" class="c-btn c-btn--secondary">Free AI Hazards Assessment</a>
           {% endif %}
         </div>
       </div>
