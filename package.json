@@ -4,7 +4,11 @@
   "description": "OUROBOROS Consulting website",
   "scripts": {
     "predev": "lsof -ti:35729 | xargs kill -9 2>/dev/null",
-    "dev": "bundle exec jekyll serve --livereload",
-    "build": "bundle exec jekyll build"
+    "sass:build": "sass --load-path=_sass --no-source-map src/scss/main.scss assets/css/main.css",
+    "dev": "npm run sass:build && bundle exec jekyll serve --livereload",
+    "build": "npm run sass:build && bundle exec jekyll build"
+  },
+  "devDependencies": {
+    "sass": "1.89.2"
   }
 }
