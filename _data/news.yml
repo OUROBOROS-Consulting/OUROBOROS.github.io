@@ -2,7 +2,7 @@
 # the news workflow overwrites this file on every run.
 #
 # Edit _data/news_sources.yml to change what appears here.
-generated: 2026-12-13
+generated: 2026-12-14
 sections:
   - id: ai
     title: "Artificial intelligence"
@@ -170,31 +170,6 @@ sections:
     title: "Privacy and surveillance"
     blurb: "Data brokers, monitoring, and the law that does or does not restrain them."
     items:
-      - title: "Massachusetts Legislature Passes Social Media Legislation That Combats Manipulative Design. Now, It Should Pass a Strong Data Privacy Law."
-        url: "https://epic.org/massachusetts-legislature-passes-social-media-legislation-that-combats-manipulative-design-now-it-should-pass-a-strong-data-privacy-law/"
-        source: "EPIC"
-        date: 2026-12-11
-        summary: "The bill's passage is an overall win for social media users in the state, who are now poised to receive important protections from the tech industry’s manipulative design practices. EPIC urges the Legislature to..."
-      - title: "EPIC, Coalition Call on Congress to Oppose Including FISA Section 702 Reauthorization In NDAA"
-        url: "https://epic.org/epic-coalition-call-on-congress-to-oppose-including-fisa-section-702-reauthorization-in-ndaa/"
-        source: "EPIC"
-        date: 2026-12-10
-        summary: "EPIC, Demand Progress, and a coalition of civil society are urging Congressional leaders and Congress to oppose the inclusion of FISA Section 702 reauthorization in the National Defense Authorization Act (NDAA) or any..."
-      - title: "Supreme Court Unanimously Agrees with EPIC, Upholds Video Privacy Protection Act in Major Win for Consumer Privacy"
-        url: "https://epic.org/supreme-court-unanimously-agrees-with-epic-upholds-video-privacy-protection-act-in-major-win-for-consumer-privacy/"
-        source: "EPIC"
-        date: 2026-12-09
-        summary: "In Salazar v. Paramount Global, the United States Supreme Court issued an opinion securing the rights of consumers in the privacy of their video streaming records."
-      - title: "A Privacy-Lover’s Gift Guide"
-        url: "https://epic.org/a-privacy-lovers-gift-guide/"
-        source: "EPIC"
-        date: 2026-12-09
-        summary: "EPIC is here to provide you with a totally serious* privacy gift list for the people in your life who side-eye appliances that beep out of turn. *Disclaimer: this list is for humorous effect and is in no way intended to..."
-      - title: "EPIC Urges FTC to Protect Consumers from Impersonation Scams with New Recommendations"
-        url: "https://epic.org/epic-urges-ftc-to-protect-consumers-from-impersonation-scams-with-new-recommendations/"
-        source: "EPIC"
-        date: 2026-12-08
-        summary: "EPIC encouraged the FTC to enact a rule focused on the design of social media platforms’ advertising systems, including the information they collect on advertisers, how advertising systems are designed to use consumers’..."
       - title: "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless"
         url: "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable"
         source: "EFF Deeplinks"
@@ -205,6 +180,26 @@ sections:
         source: "EPIC"
         date: 2026-12-04
         summary: "“The Legal Council for Health Justice raised a separate concern about health data. ‘Per the Electronic Privacy Information Center (EPIC)’s report, widespread data extraction, profiling, and misuse of sensitive health..."
+      - title: "PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code"
+        url: "https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code-2/"
+        source: "EPIC"
+        date: 2026-12-03
+        summary: "WASHINGTON, D.C. – Today, the Electronic Privacy Information Center (EPIC) and Design It For Us released the 2027 Model Age-Appropriate Design Code (AADC), an updated version of the model kids online safety bill EPIC..."
+      - title: "Democracy Docket: Trump administration still pursuing federal voter lists for 2028 election, legal filing suggests"
+        url: "https://epic.org/democracy-docket-trump-administration-still-pursuing-federal-voter-lists-for-2028-election-legal-filing-suggests/"
+        source: "EPIC"
+        date: 2026-12-03
+        summary: "“In September, the Electronic Privacy Information Center (EPIC) challenged the lists’ creation as violating the U.S. Constitution by usurping states’ power to administer elections and determine voter eligibility. The..."
+      - title: "PBS News Horizons: How much privacy is left in an age of surveillance?"
+        url: "https://epic.org/pbs-news-horizons-how-much-privacy-is-left-in-an-age-of-surveillance/"
+        source: "EPIC"
+        date: 2026-12-03
+        summary: "“We are all being watched in ways we never imagined, including vehicle tracking, facial recognition technology and data mining. What does all this digital surveillance mean for the right to privacy? And as a backlash..."
+      - title: "Watching the Watchers: ALPRs Under Fire from House Judiciary Committee"
+        url: "https://epic.org/watching-the-watchers-alprs-under-fire-from-house-judiciary-committee/"
+        source: "EPIC"
+        date: 2026-12-02
+        summary: "Regardless of which approach policymakers take to regulate this mass surveillance technology, it is clear that Congress is ready to act on ALPRs. EPIC has long opposed the unchecked expansion of ALPRs and recently filed..."
       - title: "Lawmakers Probe Data Security at ID Verification Firms"
         url: "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
         source: "Krebs on Security"
@@ -230,3 +225,8 @@ sections:
         source: "EFF Deeplinks"
         date: 2026-11-18
         summary: "Do automated license plate readers (ALPRs) have any place in our communities? That question has been a hot topic in city council meetings , community conversations , and news coverage around the country for months. This..."
+      - title: "Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy"
+        url: "https://www.eff.org/deeplinks/2026/11/amazon-rings-new-indoor-surveillance-drone-not-compatible-privacy"
+        source: "EFF Deeplinks"
+        date: 2026-11-16
+        summary: "Amazon Ring has finally announced their long-dreaded indoor drone , a small flying surveillance device connected to their security suite of products that can fly around your house filming and recording things. The..."
