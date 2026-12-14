@@ -1,15 +1,14 @@
 // Color Primitives (Hex/RGBA)
-// Raw color values for semantic token layers.
-// Do not use directly in components.
+// Semantic tokens defined here, referencing raw values in other sources if necessary.
 
 :root {
   /* ── Surfaces ─────────────────────────────────────────────────────── */
   --p-color-white: #FFFFFF;
   --p-color-black: #000000;
-  --p-color-charcoal: #121212;
+  --p-color-charcoal: #191B1C;
 
   --p-color-surface-dark-1: #000000;
-  --p-color-surface-dark-2: #1A1A1A;
+  --p-color-surface-dark-2: #191B1C;
   --p-color-surface-dark-3: #242424;
   --p-color-surface-dark-4: #303030;
   --p-color-surface-dark-5: #424242;
@@ -29,9 +28,9 @@
 
   /* ── Error Colors ─────────────────────────────────────────────────── */
   --p-color-error-light: #AF1F24;
-  --p-color-error-dark: #F2B8B5;
+  --p-color-error-dark: #E5646E;
   --p-color-on-error-light: #FFFFFF;
-  --p-color-on-error-dark: #601410;
+  --p-color-on-error-dark: #000000;
 
   /* ── Void Palette (UI) ────────────────────────────────────────────── */
   --p-void-900: #000000;
@@ -64,4 +63,19 @@
   --p-ember-gold-300: #F2E5CC;
   --p-ember-gold-200: #FFF4E6;
   --p-ember-gold-100: #F6F0E5;
+
+  /* ── Design system v2 (use these) ─────────────────────────────────── */
+  --color-primary: #191B1C;
+  --color-secondary: #E8E6E3;
+  --color-accent: #DDCBA3;
+  --color-background: #000000;
+  --color-heading: #FFFFFF;
+  --color-accent-muted: #A68E6B;
+  --color-on-accent: #000000;
+  --color-success: #7FB685;
+  --color-warning: #F2994A;
+  --color-error: #E5646E;
+
+  --gradient-metal: linear-gradient(135deg, #FFFFFF, #DDCBA3, #000000);
+  --gradient-depth: linear-gradient(135deg, #191B1C, #000000);
 }

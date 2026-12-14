@@ -2,11 +2,11 @@
 // @use "type-levels" as *;
 
 // ── Font family choices (single source of truth) ─────────────────────────────
-$font-serif: 'Spectral', Georgia, serif;
-$font-sans: 'Syne', 'Inter', 'DejaVu Sans', system-ui, sans-serif;
-$font-syne: 'Syne', sans-serif;
-$font-heading: $font-serif;
 $font-mono: 'Kode Mono', monospace;
+$font-sans: 'Syne', system-ui, sans-serif;
+$font-syne: $font-sans;
+$font-heading: $font-mono;
+$font-serif: $font-heading; // legacy alias; Spectral retired
 
 /*
  Copyright 2016 Google Inc. All rights reserved.
@@ -24,335 +24,334 @@ $font-mono: 'Kode Mono', monospace;
  limitations under the License.
 */
 
-/* This file is generated */
-
-/* DO NOT EDIT */
+// Updated by hand to OUROBOROS design system v2. Regenerating overwrites this.
+// Sizes are fluid: mobile minimum, design-system maximum.
 
 :root {
   /* Label Small */
-  --sem-typescale-label-small-text-transform: unset;
+  --sem-typescale-label-small-text-transform: none;
   --sem-typescale-label-small-axis-value: unset;
-  --sem-typescale-label-small-font-style: unset;
+  --sem-typescale-label-small-font-style: normal;
   --sem-typescale-label-small-text-decoration: unset;
   /* Label Small line height */
-  --sem-typescale-label-small-line-height-value: 16px;
+  --sem-typescale-label-small-line-height-value: 1.4;
   --sem-typescale-label-small-line-height-unit: 2px;
-  --sem-typescale-label-small-line-height: 16px;
+  --sem-typescale-label-small-line-height: 1.4;
   /* Label Small font tracking */
-  --sem-typescale-label-small-tracking-value: 0.5px;
+  --sem-typescale-label-small-tracking-value: 0;
   --sem-typescale-label-small-tracking-unit: 2px;
-  --sem-typescale-label-small-tracking: 0.5px;
+  --sem-typescale-label-small-tracking: 0;
   /* Label Small font size */
-  --sem-typescale-label-small-size-value: 11px;
+  --sem-typescale-label-small-size-value: 1rem;
   --sem-typescale-label-small-size-unit: 2px;
-  --sem-typescale-label-small-size: 14px;
+  --sem-typescale-label-small-size: 1rem;
   /* Label Small font weight */
   --sem-typescale-label-small-weight: var(--md-sys-typeface-weight-medium);
   /* Label Small font name */
   --sem-typescale-label-small-font: var(--md-sys-typeface-plain);
   /* Label Medium */
   --sem-typescale-label-medium-axis-value: unset;
-  --sem-typescale-label-medium-font-style: unset;
+  --sem-typescale-label-medium-font-style: normal;
   --sem-typescale-label-medium-text-decoration: unset;
   /* Label Medium text transform */
-  --sem-typescale-label-medium-text-transform: 1;
+  --sem-typescale-label-medium-text-transform: none;
   /* Label Medium line height */
-  --sem-typescale-label-medium-line-height-value: 16px;
+  --sem-typescale-label-medium-line-height-value: 1.4;
   --sem-typescale-label-medium-line-height-unit: 2px;
-  --sem-typescale-label-medium-line-height: 16px;
+  --sem-typescale-label-medium-line-height: 1.4;
   /* Label Medium font tracking */
-  --sem-typescale-label-medium-tracking-value: 0.5px;
+  --sem-typescale-label-medium-tracking-value: 0;
   --sem-typescale-label-medium-tracking-unit: 2px;
-  --sem-typescale-label-medium-tracking: 0.5px;
+  --sem-typescale-label-medium-tracking: 0;
   /* Label Medium font size */
-  --sem-typescale-label-medium-size-value: 12px;
+  --sem-typescale-label-medium-size-value: 1rem;
   --sem-typescale-label-medium-size-unit: 2px;
-  --sem-typescale-label-medium-size: 16px;
+  --sem-typescale-label-medium-size: 1rem;
   /* Label Medium font weight */
   --sem-typescale-label-medium-weight: var(--md-sys-typeface-weight-medium);
   /* Label Medium font name */
   --sem-typescale-label-medium-font: var(--md-sys-typeface-plain);
   /* Label Large */
-  --sem-typescale-label-large-text-transform: unset;
+  --sem-typescale-label-large-text-transform: none;
   --sem-typescale-label-large-axis-value: unset;
-  --sem-typescale-label-large-font-style: unset;
+  --sem-typescale-label-large-font-style: normal;
   --sem-typescale-label-large-text-decoration: unset;
   /* Label Large line height */
-  --sem-typescale-label-large-line-height-value: 20px;
+  --sem-typescale-label-large-line-height-value: 1.1;
   --sem-typescale-label-large-line-height-unit: 2px;
-  --sem-typescale-label-large-line-height: 20px;
+  --sem-typescale-label-large-line-height: 1.1;
   /* Label Large font tracking */
-  --sem-typescale-label-large-tracking-value: 0.10000000149011612px;
+  --sem-typescale-label-large-tracking-value: 0;
   --sem-typescale-label-large-tracking-unit: 2px;
-  --sem-typescale-label-large-tracking: 0.10000000149011612px;
+  --sem-typescale-label-large-tracking: 0;
   /* Label Large font size */
-  --sem-typescale-label-large-size-value: 14px;
+  --sem-typescale-label-large-size-value: clamp(1rem, 2vw, 1.5rem);
   --sem-typescale-label-large-size-unit: 2px;
-  --sem-typescale-label-large-size: 16px;
+  --sem-typescale-label-large-size: clamp(1rem, 2vw, 1.5rem);
   /* Label Large font weight */
-  --sem-typescale-label-large-weight: var(--md-sys-typeface-weight-medium);
+  --sem-typescale-label-large-weight: var(--md-sys-typeface-weight-bold);
   /* Label Large font name */
-  --sem-typescale-label-large-font: var(--md-sys-typeface-plain);
+  --sem-typescale-label-large-font: var(--md-sys-typeface-brand);
   /* Body Small */
-  --sem-typescale-body-small-text-transform: unset;
+  --sem-typescale-body-small-text-transform: none;
   --sem-typescale-body-small-axis-value: unset;
-  --sem-typescale-body-small-font-style: unset;
+  --sem-typescale-body-small-font-style: normal;
   --sem-typescale-body-small-text-decoration: unset;
   /* Body Small line height */
-  --sem-typescale-body-small-line-height-value: 16px;
+  --sem-typescale-body-small-line-height-value: 1.4;
   --sem-typescale-body-small-line-height-unit: 2px;
-  --sem-typescale-body-small-line-height: 16px;
+  --sem-typescale-body-small-line-height: 1.4;
   /* Body Small font tracking */
-  --sem-typescale-body-small-tracking-value: 0.4000000059604645px;
+  --sem-typescale-body-small-tracking-value: 0;
   --sem-typescale-body-small-tracking-unit: 2px;
-  --sem-typescale-body-small-tracking: 0.4000000059604645px;
+  --sem-typescale-body-small-tracking: 0;
   /* Body Small font size */
-  --sem-typescale-body-small-size-value: 12px;
+  --sem-typescale-body-small-size-value: 1rem;
   --sem-typescale-body-small-size-unit: 2px;
-  --sem-typescale-body-small-size: 12px;
+  --sem-typescale-body-small-size: 1rem;
   /* Body Small font weight */
-  --sem-typescale-body-small-weight: var(--md-sys-typeface-weight-regular);
+  --sem-typescale-body-small-weight: var(--md-sys-typeface-weight-medium);
   /* Body Small font name */
   --sem-typescale-body-small-font: var(--md-sys-typeface-plain);
   /* Body Medium */
-  --sem-typescale-body-medium-text-transform: unset;
+  --sem-typescale-body-medium-text-transform: none;
   --sem-typescale-body-medium-axis-value: unset;
-  --sem-typescale-body-medium-font-style: unset;
+  --sem-typescale-body-medium-font-style: normal;
   --sem-typescale-body-medium-text-decoration: unset;
   /* Body Medium line height */
-  --sem-typescale-body-medium-line-height-value: 20px;
+  --sem-typescale-body-medium-line-height-value: 1.4;
   --sem-typescale-body-medium-line-height-unit: 2px;
-  --sem-typescale-body-medium-line-height: 20px;
+  --sem-typescale-body-medium-line-height: 1.4;
   /* Body Medium font tracking */
-  --sem-typescale-body-medium-tracking-value: 0.25px;
+  --sem-typescale-body-medium-tracking-value: 0;
   --sem-typescale-body-medium-tracking-unit: 2px;
-  --sem-typescale-body-medium-tracking: 0.25px;
+  --sem-typescale-body-medium-tracking: 0;
   /* Body Medium font size */
-  --sem-typescale-body-medium-size-value: 14px;
+  --sem-typescale-body-medium-size-value: clamp(1rem, 2vw, 1.5rem);
   --sem-typescale-body-medium-size-unit: 2px;
-  --sem-typescale-body-medium-size: 14px;
+  --sem-typescale-body-medium-size: clamp(1rem, 2vw, 1.5rem);
   /* Body Medium font weight */
-  --sem-typescale-body-medium-weight: var(--md-sys-typeface-weight-regular);
+  --sem-typescale-body-medium-weight: var(--md-sys-typeface-weight-medium);
   /* Body Medium font name */
   --sem-typescale-body-medium-font: var(--md-sys-typeface-plain);
   /* Body Large */
-  --sem-typescale-body-large-text-transform: unset;
+  --sem-typescale-body-large-text-transform: none;
   --sem-typescale-body-large-axis-value: unset;
-  --sem-typescale-body-large-font-style: unset;
+  --sem-typescale-body-large-font-style: normal;
   --sem-typescale-body-large-text-decoration: unset;
   /* Body Large line height */
-  --sem-typescale-body-large-line-height-value: 24px;
+  --sem-typescale-body-large-line-height-value: 1.4;
   --sem-typescale-body-large-line-height-unit: 2px;
-  --sem-typescale-body-large-line-height: 24px;
+  --sem-typescale-body-large-line-height: 1.4;
   /* Body Large font tracking */
-  --sem-typescale-body-large-tracking-value: 0.5px;
+  --sem-typescale-body-large-tracking-value: 0;
   --sem-typescale-body-large-tracking-unit: 2px;
-  --sem-typescale-body-large-tracking: 0.5px;
+  --sem-typescale-body-large-tracking: 0;
   /* Body Large font size */
-  --sem-typescale-body-large-size-value: 16px;
+  --sem-typescale-body-large-size-value: clamp(1.25rem, 2.5vw, 2rem);
   --sem-typescale-body-large-size-unit: 2px;
-  --sem-typescale-body-large-size: 16px;
+  --sem-typescale-body-large-size: clamp(1.25rem, 2.5vw, 2rem);
   /* Body Large font weight */
-  --sem-typescale-body-large-weight: var(--md-sys-typeface-weight-regular);
+  --sem-typescale-body-large-weight: var(--md-sys-typeface-weight-medium);
   /* Body Large font name */
   --sem-typescale-body-large-font: var(--md-sys-typeface-plain);
   /* Title Small */
-  --sem-typescale-title-small-text-transform: unset;
+  --sem-typescale-title-small-text-transform: none;
   --sem-typescale-title-small-axis-value: unset;
-  --sem-typescale-title-small-font-style: unset;
+  --sem-typescale-title-small-font-style: normal;
   --sem-typescale-title-small-text-decoration: unset;
   /* Title Small line height */
-  --sem-typescale-title-small-line-height-value: 20px;
+  --sem-typescale-title-small-line-height-value: 1.4;
   --sem-typescale-title-small-line-height-unit: 2px;
-  --sem-typescale-title-small-line-height: 20px;
+  --sem-typescale-title-small-line-height: 1.4;
   /* Title Small font tracking */
-  --sem-typescale-title-small-tracking-value: 0.10000000149011612px;
+  --sem-typescale-title-small-tracking-value: 0;
   --sem-typescale-title-small-tracking-unit: 2px;
-  --sem-typescale-title-small-tracking: 0.10000000149011612px;
+  --sem-typescale-title-small-tracking: 0;
   /* Title Small font size */
-  --sem-typescale-title-small-size-value: 14px;
+  --sem-typescale-title-small-size-value: 1rem;
   --sem-typescale-title-small-size-unit: 2px;
-  --sem-typescale-title-small-size: 14px;
+  --sem-typescale-title-small-size: 1rem;
   /* Title Small font weight */
   --sem-typescale-title-small-weight: var(--md-sys-typeface-weight-medium);
   /* Title Small font name */
   --sem-typescale-title-small-font: var(--md-sys-typeface-plain);
   /* Title Medium */
-  --sem-typescale-title-medium-text-transform: unset;
+  --sem-typescale-title-medium-text-transform: none;
   --sem-typescale-title-medium-axis-value: unset;
-  --sem-typescale-title-medium-font-style: unset;
+  --sem-typescale-title-medium-font-style: normal;
   --sem-typescale-title-medium-text-decoration: unset;
   /* Title Medium line height */
-  --sem-typescale-title-medium-line-height-value: 24px;
+  --sem-typescale-title-medium-line-height-value: 1.4;
   --sem-typescale-title-medium-line-height-unit: 2px;
-  --sem-typescale-title-medium-line-height: 24px;
+  --sem-typescale-title-medium-line-height: 1.4;
   /* Title Medium font tracking */
-  --sem-typescale-title-medium-tracking-value: 0.15000000596046448px;
+  --sem-typescale-title-medium-tracking-value: 0;
   --sem-typescale-title-medium-tracking-unit: 2px;
-  --sem-typescale-title-medium-tracking: 0.15000000596046448px;
+  --sem-typescale-title-medium-tracking: 0;
   /* Title Medium font size */
-  --sem-typescale-title-medium-size-value: 16px;
+  --sem-typescale-title-medium-size-value: 1rem;
   --sem-typescale-title-medium-size-unit: 2px;
-  --sem-typescale-title-medium-size: 16px;
+  --sem-typescale-title-medium-size: 1rem;
   /* Title Medium font weight */
   --sem-typescale-title-medium-weight: var(--md-sys-typeface-weight-medium);
   /* Title Medium font name */
   --sem-typescale-title-medium-font: var(--md-sys-typeface-plain);
   /* Title Large */
-  --sem-typescale-title-large-text-transform: unset;
+  --sem-typescale-title-large-text-transform: none;
   --sem-typescale-title-large-axis-value: unset;
-  --sem-typescale-title-large-font-style: unset;
+  --sem-typescale-title-large-font-style: normal;
   --sem-typescale-title-large-text-decoration: unset;
   /* Title Large line height */
-  --sem-typescale-title-large-line-height-value: 28px;
+  --sem-typescale-title-large-line-height-value: 1.1;
   --sem-typescale-title-large-line-height-unit: 2px;
-  --sem-typescale-title-large-line-height: 28px;
+  --sem-typescale-title-large-line-height: 1.1;
   /* Title Large font tracking */
-  --sem-typescale-title-large-tracking-value: 0px;
+  --sem-typescale-title-large-tracking-value: 0;
   --sem-typescale-title-large-tracking-unit: 2px;
-  --sem-typescale-title-large-tracking: 0px;
+  --sem-typescale-title-large-tracking: 0;
   /* Title Large font size */
-  --sem-typescale-title-large-size-value: 22px;
+  --sem-typescale-title-large-size-value: clamp(1rem, 2vw, 1.5rem);
   --sem-typescale-title-large-size-unit: 2px;
-  --sem-typescale-title-large-size: 22px;
+  --sem-typescale-title-large-size: clamp(1rem, 2vw, 1.5rem);
   /* Title Large font weight */
-  --sem-typescale-title-large-weight: var(--md-sys-typeface-weight-regular);
+  --sem-typescale-title-large-weight: var(--md-sys-typeface-weight-bold);
   /* Title Large font name */
   --sem-typescale-title-large-font: var(--md-sys-typeface-brand);
   /* Headline Small */
-  --sem-typescale-headline-small-text-transform: unset;
+  --sem-typescale-headline-small-text-transform: none;
   --sem-typescale-headline-small-axis-value: unset;
-  --sem-typescale-headline-small-font-style: unset;
+  --sem-typescale-headline-small-font-style: normal;
   --sem-typescale-headline-small-text-decoration: unset;
   /* Headline Small line height */
-  --sem-typescale-headline-small-line-height-value: 32px;
+  --sem-typescale-headline-small-line-height-value: 1.1;
   --sem-typescale-headline-small-line-height-unit: 2px;
-  --sem-typescale-headline-small-line-height: 32px;
+  --sem-typescale-headline-small-line-height: 1.1;
   /* Headline Small font tracking */
-  --sem-typescale-headline-small-tracking-value: 0px;
+  --sem-typescale-headline-small-tracking-value: 0;
   --sem-typescale-headline-small-tracking-unit: 2px;
-  --sem-typescale-headline-small-tracking: 0px;
+  --sem-typescale-headline-small-tracking: 0;
   /* Headline Small font size */
-  --sem-typescale-headline-small-size-value: 24px;
+  --sem-typescale-headline-small-size-value: clamp(1rem, 2vw, 1.5rem);
   --sem-typescale-headline-small-size-unit: 2px;
-  --sem-typescale-headline-small-size: 24px;
+  --sem-typescale-headline-small-size: clamp(1rem, 2vw, 1.5rem);
   /* Headline Small font weight */
-  --sem-typescale-headline-small-weight: var(--md-sys-typeface-weight-regular);
+  --sem-typescale-headline-small-weight: var(--md-sys-typeface-weight-bold);
   /* Headline Small font name */
   --sem-typescale-headline-small-font: var(--md-sys-typeface-brand);
   /* Headline Medium */
-  --sem-typescale-headline-medium-text-transform: unset;
+  --sem-typescale-headline-medium-text-transform: none;
   --sem-typescale-headline-medium-axis-value: unset;
-  --sem-typescale-headline-medium-font-style: unset;
+  --sem-typescale-headline-medium-font-style: normal;
   --sem-typescale-headline-medium-text-decoration: unset;
   /* Headline Medium line height */
-  --sem-typescale-headline-medium-line-height-value: 36px;
+  --sem-typescale-headline-medium-line-height-value: 1.1;
   --sem-typescale-headline-medium-line-height-unit: 2px;
-  --sem-typescale-headline-medium-line-height: 36px;
+  --sem-typescale-headline-medium-line-height: 1.1;
   /* Headline Medium font tracking */
-  --sem-typescale-headline-medium-tracking-value: 0px;
+  --sem-typescale-headline-medium-tracking-value: 0;
   --sem-typescale-headline-medium-tracking-unit: 2px;
-  --sem-typescale-headline-medium-tracking: 0px;
+  --sem-typescale-headline-medium-tracking: 0;
   /* Headline Medium font size */
-  --sem-typescale-headline-medium-size-value: 28px;
+  --sem-typescale-headline-medium-size-value: clamp(1.75rem, 3vw, 2.5rem);
   --sem-typescale-headline-medium-size-unit: 2px;
-  --sem-typescale-headline-medium-size: 28px;
+  --sem-typescale-headline-medium-size: clamp(1.75rem, 3vw, 2.5rem);
   /* Headline Medium font weight */
-  --sem-typescale-headline-medium-weight: var(--md-sys-typeface-weight-regular);
+  --sem-typescale-headline-medium-weight: var(--md-sys-typeface-weight-bold);
   /* Headline Medium font name */
   --sem-typescale-headline-medium-font: var(--md-sys-typeface-brand);
   /* Headline Large */
-  --sem-typescale-headline-large-text-transform: unset;
+  --sem-typescale-headline-large-text-transform: none;
   --sem-typescale-headline-large-axis-value: unset;
-  --sem-typescale-headline-large-font-style: var(--font-serif);
+  --sem-typescale-headline-large-font-style: normal;
   --sem-typescale-headline-large-text-decoration: unset;
   /* Headline Large line height */
-  --sem-typescale-headline-large-line-height-value: 40px;
+  --sem-typescale-headline-large-line-height-value: 1.1;
   --sem-typescale-headline-large-line-height-unit: 2px;
-  --sem-typescale-headline-large-line-height: 40px;
+  --sem-typescale-headline-large-line-height: 1.1;
   /* Headline Large font tracking */
-  --sem-typescale-headline-large-tracking-value: 0px;
+  --sem-typescale-headline-large-tracking-value: 0;
   --sem-typescale-headline-large-tracking-unit: 2px;
-  --sem-typescale-headline-large-tracking: 0px;
+  --sem-typescale-headline-large-tracking: 0;
   /* Headline Large font size */
-  --sem-typescale-headline-large-size-value: 32px;
+  --sem-typescale-headline-large-size-value: clamp(1.75rem, 3vw, 2.5rem);
   --sem-typescale-headline-large-size-unit: 2px;
-  --sem-typescale-headline-large-size: 32px;
+  --sem-typescale-headline-large-size: clamp(1.75rem, 3vw, 2.5rem);
   /* Headline Large font name */
   --sem-typescale-headline-large-font: var(--md-sys-typeface-brand);
   /* Headline Large font weight */
-  --sem-typescale-headline-large-weight: var(--md-sys-typeface-weight-regular);
+  --sem-typescale-headline-large-weight: var(--md-sys-typeface-weight-bold);
   /* Display Small */
-  --sem-typescale-display-small-text-transform: unset;
+  --sem-typescale-display-small-text-transform: none;
   --sem-typescale-display-small-axis-value: unset;
-  --sem-typescale-display-small-font-style: unset;
+  --sem-typescale-display-small-font-style: normal;
   --sem-typescale-display-small-text-decoration: unset;
   /* Display Small line height */
-  --sem-typescale-display-small-line-height-value: 44px;
+  --sem-typescale-display-small-line-height-value: 1.1;
   --sem-typescale-display-small-line-height-unit: 2px;
-  --sem-typescale-display-small-line-height: 44px;
+  --sem-typescale-display-small-line-height: 1.1;
   /* Display Small font tracking */
-  --sem-typescale-display-small-tracking-value: 0px;
+  --sem-typescale-display-small-tracking-value: 0;
   --sem-typescale-display-small-tracking-unit: 2px;
-  --sem-typescale-display-small-tracking: 0px;
+  --sem-typescale-display-small-tracking: 0;
   /* Display Small font size */
-  --sem-typescale-display-small-size-value: 36px;
+  --sem-typescale-display-small-size-value: clamp(2rem, 4.5vw, 4rem);
   --sem-typescale-display-small-size-unit: 2px;
-  --sem-typescale-display-small-size: 36px;
+  --sem-typescale-display-small-size: clamp(2rem, 4.5vw, 4rem);
   /* Display Small font weight */
-  --sem-typescale-display-small-weight: var(--md-sys-typeface-weight-regular);
+  --sem-typescale-display-small-weight: var(--md-sys-typeface-weight-bold);
   /* Display Small font name */
   --sem-typescale-display-small-font: var(--md-sys-typeface-brand);
   /* Display Medium */
-  --sem-typescale-display-medium-text-transform: unset;
+  --sem-typescale-display-medium-text-transform: uppercase;
   --sem-typescale-display-medium-axis-value: unset;
-  --sem-typescale-display-medium-font-style: unset;
+  --sem-typescale-display-medium-font-style: normal;
   --sem-typescale-display-medium-text-decoration: unset;
   /* Display Medium line height */
-  --sem-typescale-display-medium-line-height-value: 52px;
+  --sem-typescale-display-medium-line-height-value: 1.1;
   --sem-typescale-display-medium-line-height-unit: 2px;
-  --sem-typescale-display-medium-line-height: 52px;
+  --sem-typescale-display-medium-line-height: 1.1;
   /* Display Medium font tracking */
-  --sem-typescale-display-medium-tracking-value: 0px;
+  --sem-typescale-display-medium-tracking-value: 0;
   --sem-typescale-display-medium-tracking-unit: 2px;
-  --sem-typescale-display-medium-tracking: 0px;
+  --sem-typescale-display-medium-tracking: 0;
   /* Display Medium font size */
-  --sem-typescale-display-medium-size-value: 45px;
+  --sem-typescale-display-medium-size-value: clamp(2.5rem, 6vw, 6rem);
   --sem-typescale-display-medium-size-unit: 2px;
-  --sem-typescale-display-medium-size: 45px;
+  --sem-typescale-display-medium-size: clamp(2.5rem, 6vw, 6rem);
   /* Display Medium font weight */
-  --sem-typescale-display-medium-weight: var(--md-sys-typeface-weight-regular);
+  --sem-typescale-display-medium-weight: var(--md-sys-typeface-weight-bold);
   /* Display Medium font name */
   --sem-typescale-display-medium-font: var(--md-sys-typeface-brand);
   /* Display Large */
-  --sem-typescale-display-large-text-transform: unset;
+  --sem-typescale-display-large-text-transform: none;
   --sem-typescale-display-large-axis-value: unset;
-  --sem-typescale-display-large-font-style: unset;
+  --sem-typescale-display-large-font-style: normal;
   --sem-typescale-display-large-text-decoration: unset;
   /* Display Large line height */
-  --sem-typescale-display-large-line-height-value: 64px;
+  --sem-typescale-display-large-line-height-value: 1.1;
   --sem-typescale-display-large-line-height-unit: 2px;
-  --sem-typescale-display-large-line-height: 64px;
+  --sem-typescale-display-large-line-height: 1.1;
   /* Display Large font tracking */
-  --sem-typescale-display-large-tracking-value: -0.25px;
+  --sem-typescale-display-large-tracking-value: 0;
   --sem-typescale-display-large-tracking-unit: 2px;
-  --sem-typescale-display-large-tracking: -0.25px;
+  --sem-typescale-display-large-tracking: 0;
   /* Display Large font size */
-  --sem-typescale-display-large-size-value: 100px;
+  --sem-typescale-display-large-size-value: clamp(3rem, 8vw, 8rem);
   --sem-typescale-display-large-size-unit: 2px;
-  --sem-typescale-display-large-size: 100px;
+  --sem-typescale-display-large-size: clamp(3rem, 8vw, 8rem);
   /* Display Large font weight */
-  --sem-typescale-display-large-weight: var(--md-sys-typeface-weight-regular);
+  --sem-typescale-display-large-weight: var(--md-sys-typeface-weight-bold);
   /* Display Large font name */
   --sem-typescale-display-large-font: var(--md-sys-typeface-brand);
   /* Plain typeface */
-  --md-sys-typeface-plain: Roboto;
+  --md-sys-typeface-plain: #{$font-sans};
   /* Brand typeface */
-  --md-sys-typeface-brand: Roboto;
+  --md-sys-typeface-brand: #{$font-heading};
   /* Bold weight */
   --md-sys-typeface-weight-bold: 700;
   /* Medium weight */
-  --md-sys-typeface-weight-medium: 500;
+  --md-sys-typeface-weight-medium: 600;
   /* Regular weight */
   --md-sys-typeface-weight-regular: 400;
 }
