@@ -60,3 +60,9 @@
   title: Algorithmic Decision Systems — Detecting and Challenging Automated Decisions
   description: How automated systems make consequential decisions about housing, credit, employment, and criminal justice — and the legal tools available to challenge them.
   link: /resources/tutorial-ai-algorithmic-decisions/
+
+- section: AI Threats
+  tag: Local AI
+  title: How a Local AI Assistant Works
+  description: The three pieces of a local AI assistant, what stays on your computer, and what leaves.
+  link: /resources/tutorial-local-ai-assistant/

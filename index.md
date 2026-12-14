@@ -15,7 +15,7 @@ tagline_2: >
 
 cta_label: Why switch to local AI?
 cta_icon: ph ph-fill ph-arrow-fat-line-right
-cta_url: /services/technology/#automation
+cta_url: /services/technology/#build
 
 # Sign up for our newsletter
 cta2_label: Download free AI Hazards Check
