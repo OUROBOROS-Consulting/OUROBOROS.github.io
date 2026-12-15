@@ -30,7 +30,7 @@ sections:
     body_paragraphs:
       - "Custom AI and data checks for your environment."
       - "<span id=\"custom-tools\"></span>**Custom AI:** Local models, agentic workflows, and focused tools with limited access and human review."
-      - "<span id=\"data-quality\"></span>**Data checks:** Flag missing or impossible values before they reach a report."
+      - "<span id=\"data-quality\"></span>**Data checks:** Flag missing or impossible values before they reach a report. [See Data Science](/services/data/)."
       - "**Price:** $200–$350 per hour. Data-quality audits and maintenance are quoted."
 
   - id: training
