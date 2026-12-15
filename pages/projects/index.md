@@ -22,7 +22,7 @@ description: "Selected work in private AI, data quality, and federal public-heal
 <div class="page-body c-container">
   <div class="c-grid c-grid--2">
 
-    <a href="{{ '/case-studies/' | relative_url }}" class="c-card c-stack">
+    <a href="{{ '/work/case-studies/' | relative_url }}" class="c-card c-stack">
       <p class="rc-tag-chip">Client Work</p>
       <h2 class="c-card__title">Case Studies</h2>
       <p class="text-s">Selected work includes forecasting and anomaly-detection models used to flag impossible data across 6,000+ hospitals.</p>

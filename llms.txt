@@ -32,7 +32,7 @@ Work is built and handed over with documentation. The firm does not practice law
 ## About the firm
 
 - [About]({{ '/about/' | absolute_url }}): Entry point for who runs the firm and why it exists.
-- [Team]({{ '/team/' | absolute_url }}): Apostolos Stamenos, MS. Former federal data scientist at HHS. Statistics and machine learning background.
+- [Team]({{ '/about/team/' | absolute_url }}): Apostolos Stamenos, MS. Former federal data scientist at HHS. Statistics and machine learning background.
 {% for a in site.about -%}
 {% unless a.url == '/about/' or a.url == '/team/' or a.noindex -%}
 - [{{ a.title }}]({{ a.url | absolute_url }}){% if a.description %}: {{ a.description | strip_html | strip_newlines }}{% elsif a.lede %}: {{ a.lede | strip_html | strip_newlines | truncate: 180 }}{% endif %}
@@ -40,7 +40,7 @@ Work is built and handed over with documentation. The firm does not practice law
 {% endfor %}
 ## Answers and policies
 
-- [Frequently Asked Questions]({{ '/consulting-faq/' | absolute_url }}): Rates, the line between teaching and doing, what the firm turns down, and why. The most useful single page on the site.
+- [Frequently Asked Questions]({{ '/about/faq/' | absolute_url }}): Rates, the line between teaching and doing, what the firm turns down, and why. The most useful single page on the site.
 - [Disclaimer]({{ '/disclaimer/' | absolute_url }}): What this firm is not. No legal advice, no therapy, no licensed investigation.
 - [Privacy]({{ '/privacy/' | absolute_url }}): No third-party requests, no analytics, no trackers, no cookies set by this site.
 - [Accessibility]({{ '/accessibility/' | absolute_url }}): WCAG conformance statement and the remediation record.
@@ -49,8 +49,8 @@ Work is built and handed over with documentation. The firm does not practice law
 
 - [Resources]({{ '/resources/' | absolute_url }}): Index of guides, public service announcements, and reading.
 - [Public Service Announcements]({{ '/resources/psa/' | absolute_url }}): Short printable PDFs on technology, safety, and records.
-- [Tutorials]({{ '/tutorials/' | absolute_url }}): Step-by-step technical walkthroughs.
-- [News]({{ '/news/' | absolute_url }}): Curated headlines, fetched at build time so no reader request leaves this domain.
+- [Tutorials]({{ '/resources/tutorials/' | absolute_url }}): Step-by-step technical walkthroughs.
+- [News]({{ '/resources/news/' | absolute_url }}): Curated headlines, fetched at build time so no reader request leaves this domain.
 
 ## Contact
 
