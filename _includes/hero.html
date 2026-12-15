@@ -69,7 +69,7 @@
         <div class="c-hero__actions">
           {% if v == 'home' %}
           <a href="{{ page.cta_url }}" class="c-btn c-btn--primary">{{ page.cta_label }}</a>
-          <a href="{{ page.cta2_url }}" class="c-btn c-btn--secondary">{{ page.cta2_label }}</a>
+          <a href="{{ page.cta2_url }}" class="c-btn c-btn--outline">{{ page.cta2_label }}</a>
           {% elsif include.cta_mode == 'service' %}
           <a href="{{ page.cta_url | default: '/intake' | relative_url }}" class="c-btn c-btn--primary">
             <span>{{ include.cta_label | default: page.cta_label | default: 'Get in Touch' }}
@@ -84,7 +84,7 @@
           <p class="body-small">{{ include.cta_text | default: page.cta_text }}</p>
           {% endif %}
           {% if v != 'home' %}
-          <a href="{{ site.hazards_url }}" class="c-btn c-btn--secondary">Free AI Hazards Assessment</a>
+          <a href="{{ site.hazards_url }}" class="c-btn c-btn--outline">Free AI Hazards Assessment</a>
           {% endif %}
         </div>
       </div>

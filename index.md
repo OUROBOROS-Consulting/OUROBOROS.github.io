@@ -5,20 +5,20 @@ title: null
 description: "Private AI engineer and AI privacy consultant. Local LLMs, AI governance, and data audits for organizations that cannot afford a leak."
 
 # Hero
-name_line1: Do you know what your AI system is doing with your data right now?
+name_line1: Where does your data go in AI?
 name_line2:
-eyebrow: PRIVACY BY DESIGN | CHANGE WITHOUT DISRUPTION
+eyebrow: PRIVATE AI FOR CONFIDENTIAL DATA
 tagline_1: >
-  Most teams don't know where their data goes once it hits AI. I build private AI that keeps it inside your walls, so you get AI's speed without the leak.
+  I help teams that handle patient, client, research, or financial data use AI quickly while lowering the risk of a leak.
 tagline_2: >
   Locally hosted AI, agentic workflows, and data audits for organizations that handle confidential information.
 
-cta_label: Take the free AI Hazards Assessment
+cta_label: Free AI Hazards Assessment
 cta_icon: ph ph-fill ph-arrow-fat-line-right
 cta_url: https://stamenos.gumroad.com/l/ai-hazards?wanted=true
 
 # Sign up for our newsletter
-cta2_label: Why switch to local AI?
+cta2_label: See private AI options
 cta2_url: /services/technology/#build
 
 about_heading: Proof in the numbers
