@@ -34,8 +34,8 @@ description: "Private AI engineering, AI privacy consulting, data audits, and cu
       <p>Private AI and data integrity are the firm's priority. Web and graphic design are also available as separate services.</p>
       <ul>
         <li><a href="/services/design/">Explore web and graphic design services</a></li>
-        <li><a href="/design-portfolio/">View the design portfolio</a></li>
-        <li><a href="/services/identity/#training">Explore AI privacy training</a></li>
+        <li><a href="/work/design-portfolio/">View the design portfolio</a></li>
+        <li><a href="/services/technology/#training">Explore AI privacy training</a></li>
       </ul>
     </div>
   </section>

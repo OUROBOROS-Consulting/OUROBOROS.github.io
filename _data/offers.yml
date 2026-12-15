@@ -9,7 +9,7 @@
   category: Technology
   lede: A wrong number can reach the public before anyone knows it is wrong.
   description: Audit data quality and add checks that flag impossible or unexpected values before they reach a report or decision.
-  url: /services/technology/#data-quality
+  url: /services/data/
   link_label: Explore data audits
 
 - title: Custom Tools for Sensitive Data

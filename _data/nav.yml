@@ -3,6 +3,8 @@
   children:
     - title: Technology Services
       url: /services/technology/
+    - title: Data Science
+      url: /services/data/
     - title: Web & Graphic Design
       url: /services/design/
 
