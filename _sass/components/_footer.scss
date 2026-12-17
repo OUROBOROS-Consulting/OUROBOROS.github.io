@@ -13,14 +13,16 @@
   border-top: 0.125rem solid var(--p-color-white);
 }
 
+// Decorative hexagon art. Absolutely positioned and pointer-transparent, so it
+// never takes part in layout. Bright at the top, fading out toward the content.
 .c-footer__bg {
   position: absolute;
   inset: 0;
   z-index: -2;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
   pointer-events: none;
+  background: url("../images/footer-hex.webp") center top / cover no-repeat;
+  opacity: 0.8;
+  mask-image: linear-gradient(to bottom, #000 0%, #000 25%, transparent 72%);
 }
 
 .c-footer__scrim {
@@ -223,6 +225,12 @@
 }
 
 @media (max-width: 42rem) {
+  .c-footer__bg {
+    background-size: auto 55%;
+    // Keeps white text at 4.5:1 or better where it sits over the brightest hexagons
+    opacity: 0.55;
+  }
+
   .c-footer {
     padding: var(--sem-spacing-xl) var(--sem-spacing-md);
   }
