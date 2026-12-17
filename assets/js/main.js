@@ -278,9 +278,7 @@ if (document.readyState === 'loading') {
 }
 
 // ── Nav search — reveal the field only after explicit activation ──────────────
-(function initNavSearch() {
-  const wrap  = document.getElementById('nav-search-wrap');
-  if (!wrap) return;
+document.querySelectorAll('.c-nav__search-wrap').forEach(function initNavSearch(wrap) {
   const input = wrap.querySelector('.c-nav__search-input');
   const toggle = wrap.querySelector('.c-nav__search-toggle');
   const submit = wrap.querySelector('.c-nav__search-submit');
@@ -313,7 +311,7 @@ if (document.readyState === 'loading') {
       setOpen(false);
     }
   });
-})();
+});
 
 // ── Mobile nav accordion — chevron toggles a dropdown's children in place ─────
 // Desktop reveals children on hover/focus-within (CSS only); this only fires

@@ -84,6 +84,18 @@ a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__ac
   color: var(--sem-color-primary);
 }
 
+// Hidden until focused. Kept out of inline styles so the :focus rule below can override it.
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  padding: 1rem 1.5rem;
+  background: #111;
+  color: #fff;
+  z-index: 9999;
+  text-decoration: none;
+}
+
 a.skip-link:focus,
 a.skip-link:hover {
   position: absolute;

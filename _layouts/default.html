@@ -36,12 +36,12 @@
     <meta property="og:url" content="{{ page.url | absolute_url }}" />
     <meta property="og:title" content="{{ _title }}" />
     <meta property="og:description" content="{{ _desc }}" />
-    <meta property="og:image" content="{{ '/assets/images/Social-Preview.jpg' | absolute_url }}" />
+    <meta property="og:image" content="{{ page.image | default: '/assets/images/Social-Preview.jpg' | absolute_url }}" />
     <meta property="og:image:alt" content="ouroborOS Consulting" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="{{ _title }}" />
     <meta name="twitter:description" content="{{ _desc }}" />
-    <meta name="twitter:image" content="{{ '/assets/images/Social-Preview.jpg' | absolute_url }}" />
+    <meta name="twitter:image" content="{{ page.image | default: '/assets/images/Social-Preview.jpg' | absolute_url }}" />
     {% feed_meta %}
 
     {% unless page.noindex %}{% include schema.html %}{% endunless %}
@@ -87,17 +87,17 @@
 
   <body {% if page.hide_cta %} class="intake-margin" {% endif %}>
     <!-- Skip Link for Accessibility (WCAG 2.4.1) -->
-    <a href="#main" class="skip-link"
-      style="position:absolute;left:-9999px;top:auto;width:auto;height:auto;margin:auto;padding:1rem 1.5rem;background:#111;color:#fff;z-index:9999;text-decoration:none;border-radius:0 0 8px 0;">Skip
-      to main content</a>
+    <a href="#main" class="skip-link">Skip to main content</a>
     <div class="nav-shell" aria-hidden="true"></div>
     {% include nav.html %}
-    {% if page.layout == 'home' %}
-    <!-- ── Hero ──────────────────────────────────────────────────────────────── -->
-     {% include hero.html variant="home"%}
-    {% endif %}
-    <main id="main" class="c-container">
-      {{ content }}
+    <main id="main">
+      {% if page.layout == 'home' %}
+      <!-- ── Hero ──────────────────────────────────────────────────────────────── -->
+      {% include hero.html variant="home" %}
+      {% endif %}
+      <div class="c-container">
+        {{ content }}
+      </div>
     </main>
 
     <!-- Closing CTA — suppressed via hide_cta front matter (e.g. intake) -->

@@ -46,10 +46,14 @@
           aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo" aria-hidden="true"></i></a>
         <a href="{{ site.instagram_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
           aria-label="Instagram"><i class="ph-fill ph-instagram-logo" aria-hidden="true"></i></a>
+        {% if site.threads_url %}
         <a href="{{ site.threads_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
           aria-label="Threads"><i class="ph-fill ph-threads-logo" aria-hidden="true"></i></a>
+        {% endif %}
+        {% if site.x_url %}
         <a href="{{ site.x_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
           aria-label="X"><i class="ph-fill ph-x-logo" aria-hidden="true"></i></a>
+        {% endif %}
         <a href="{{ site.substack_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
           aria-label="ouroborOS on Substack"><i class="ph-fill ph-bookmark" aria-hidden="true"></i></a>
         <a href="{{ '/intake' | relative_url }}" class="c-footer__social-link" aria-label="Contact"><i

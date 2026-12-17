@@ -12,7 +12,7 @@
   {% elsif summary %}
   <p class="text-s">{{ summary }}</p>
   {% endif %}
-  <a href="{{ item.url | relative_url }}" class="rc-tag-chip c-card__action">{{ include.link_label | default: "Read More" }} &rarr;</a>
+  <a href="{{ item.url | relative_url }}" class="rc-tag-chip c-card__action" aria-label="{{ include.link_label | default: 'Read More' }}: {{ item.title | escape }}">{{ include.link_label | default: "Read More" }} &rarr;</a>
 </div>
 {% else %}
 <article class="c-card {{ include.card_class | default: 'c-card--framed' }}">
@@ -31,6 +31,6 @@
     {% for tag in item.tags %}<span class="rc-tag-chip">{{ tag }}</span>{% endfor %}
   </p>
   {% endif %}
-  <a href="{{ item.url | relative_url }}" class="c-card__link--framed">{{ include.link_label | default: "Read more" }} &rarr;</a>
+  <a href="{{ item.url | relative_url }}" class="c-card__link--framed" aria-label="{{ include.link_label | default: 'Read more' }}: {{ item.title | escape }}">{{ include.link_label | default: "Read more" }} &rarr;</a>
 </article>
 {% endif %}
