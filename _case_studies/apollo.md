@@ -48,6 +48,15 @@ sections:
         design, and education follow the same rule. Any profile with web or terminal access uses
         a standard model, not an experimental one.
       - >
+        | Profile | Job | Web | Terminal |
+        |---|---|---|---|
+        | `default` | Operations | Off | [[FILL: on/off]] |
+        | `cmo` | Market research | [[FILL: on/off]] | Off |
+        | `jobs`, `clients` | Applications, acquisition | [[FILL]] | [[FILL]] |
+        | `osint`, `designer`, `educator`, `experimental` | [[FILL: one line each]] | [[FILL]] | [[FILL]] |
+      - >
+        [[FILL: how a profile is enforced (config file, tool allowlist, separate directory), in one or two sentences.]]
+      - >
         The result is an agent whose permissions I can list and audit, rather than a general
         assistant whose behavior I have to trust.
 
@@ -64,6 +73,70 @@ sections:
         The rules were explicit: potential clients in regulated industries stay, students go,
         and senior people and anyone at a company I would want to work for are never deleted. I
         reviewed every batch before anything changed.
+      - >
+        Result: [[FILL: final count]] connections kept, [[FILL: n]] marked Unsure for manual
+        review, and [[FILL: n]] errors caught when I checked the agent's marks against the rules.
+
+  - id: hardware
+    heading: What It Runs On
+    body_paragraphs:
+      - >
+        A local agent is limited by memory before anything else. The model has to fit in RAM (or
+        unified memory on a Mac) with room left for the context window, the operating system, and
+        everything else you have open. If it does not fit, it swaps to disk and becomes unusable.
+      - >
+        My setup: [[FILL: machine, chip, and RAM]]. The model is [[FILL: name, parameter count,
+        quantization]], served through [[FILL: Ollama or other runtime]]. A batch of 50 rows took
+        about [[FILL: minutes]], at roughly [[FILL: tokens per second]].
+      - >
+        As a rule of thumb, a quantized model needs roughly its file size in free memory, plus
+        headroom for context. A 9B-class model is about 5 GB on disk (see the
+        [local AI assistant tutorial](/resources/tutorials/tutorial-local-ai-assistant/)). Larger
+        models need more memory, and they run slower on the same chip.
+      - >
+        The practical minimum for this kind of work: [[FILL: minimum RAM and storage you would
+        recommend to a client]]. A dedicated machine is better than your daily laptop, because
+        the agent competes with your own work for memory.
+
+  - id: strengths
+    heading: What Local Does Well
+    body_paragraphs:
+      - >
+        **Privacy.** Documents, contact lists, and client material stay on the machine. Nothing is
+        sent to a vendor, retained in logs I do not control, or used for training. See my
+        [LLM disclosure](/llm-disclosure/) for how I sort material.
+      - >
+        **Cost.** Inference is free after the hardware. There is no meter, so rerunning a batch
+        costs nothing but time.
+      - >
+        **Control.** I pick the model, the version, and the permissions. Nothing changes under me
+        because a provider updated an endpoint.
+      - >
+        **Offline use.** Profiles with web access off do not need a connection at all.
+
+  - id: limits
+    heading: Where It Falls Short
+    body_paragraphs:
+      - >
+        **Reasoning and instruction-following.** Models small enough to run locally are weaker
+        than frontier models. They miss edge cases, drift from long instructions, and handle
+        multi-step tool use less reliably. In my testing: [[FILL: two or three specific failures
+        and what you changed]].
+      - >
+        **Speed.** A batch that a hosted model finishes in seconds takes minutes. Long contexts
+        slow it further.
+      - >
+        **Local is not safe by default.** A local model can be prompt-injected exactly like a
+        hosted one. Privacy comes from where the data lives. Safety comes from the profile rules.
+        That is why any profile with web or terminal access uses a standard model, and why no
+        profile gets both.
+      - >
+        **You are the administrator.** Updates, model selection, storage, backups, and
+        troubleshooting are yours. For a client without IT support, that is a real cost.
+      - >
+        **Some tasks should go elsewhere.** If the work needs frontier reasoning and the material
+        is not sensitive, a hosted model is the better tool. The decision is per task, not per
+        philosophy.
 
   - id: reflection
     heading: What This Demonstrates
