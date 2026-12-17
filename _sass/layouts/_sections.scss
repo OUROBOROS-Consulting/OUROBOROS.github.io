@@ -34,32 +34,8 @@
   padding-top: 0;
 }
 
-/* Layout helpers */
-.c-article__body .section-label + .section-content {
-  padding-inline-start: var(--sem-spacing-xl);
-}
-
-.c-article__body .about-section .section-label + .section-content {
-  padding-inline-start: var(--sem-spacing-xl);
-}
-
-.c-article__body .pull-quote-section {
-  padding: var(--sem-spacing-xl) 0;
-}
-
 .c-article__body .links-section {
   padding: var(--sem-spacing-xl) 0;
-}
-
-/* Keep label left-aligned, content full-width */
-.section-label {
-  padding: 0;
-  margin: 0 0 var(--sem-spacing-sm) 0;
-}
-
-.section-content {
-  padding: 0;
-  margin: 0;
 }
 
 /* Keep label left-aligned, content full-width */
@@ -148,6 +124,47 @@
 .page-body > h2.text-s {
   color: var(--sem-color-text-primary);
   font-size: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+/* ── Case-study / sections layout ─────────────────────────────────────── */
+.sections-container .pull-quote {
+  margin: 0 0 4rem;
+  padding-inline-start: var(--sem-spacing-lg);
+  border-inline-start: 0.25rem solid var(--sem-color-primary);
+}
+
+.sections-container .pull-quote blockquote {
+  margin: 0;
+  max-width: 28ch;
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  line-height: 1.25;
+  color: var(--sem-color-text-primary);
+  text-wrap: balance;
+}
+
+/* Stacked: plain prose, one column, hairline between sections */
+.sections-container--stacked {
+  .c-card {
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+
+  section.section > :not(h2),
+  .about-section .section-content {
+    max-width: 68ch;
+  }
+
+  .c-card p {
+    margin: 0 0 var(--sem-spacing-md);
+  }
+
+  section.section + section.section,
+  .pull-quote + section.section {
+    padding-top: 4rem;
+    border-top: var(--site-border-width) solid var(--sem-color-outline);
+  }
 }
 
 /* ── 404 ── */
