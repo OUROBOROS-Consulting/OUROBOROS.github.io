@@ -75,23 +75,40 @@
   border-radius: var(--site-card-radius);
 }
 
+// The button is a 24px touch target; the visible dot is its ::before.
 .carousel-dot {
-  width: var(--site-carousel-dot-size);
-  height: var(--site-carousel-dot-size);
+  width: 1.5rem;
+  height: 1.5rem;
   padding: 0;
+  border: 0;
   border-radius: 50%;
-}
+  background: transparent;
 
-.carousel-dot.active {
-  border-color: var(--sem-color-on-surface);
-  background: var(--sem-color-primary);
+  &::before {
+    content: "";
+    box-sizing: border-box;
+    width: var(--site-carousel-dot-size);
+    height: var(--site-carousel-dot-size);
+    border: var(--site-border-width) solid var(--sem-color-outline);
+    border-radius: 50%;
+    background-color: var(--sem-color-surface);
+  }
+
+  &:hover::before,
+  &.active::before {
+    border-color: var(--sem-color-on-surface);
+  }
+
+  &.active::before {
+    background: var(--sem-color-primary);
+  }
 }
 
 .carousel-dots {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: var(--sem-spacing-sm);
+  gap: 0; // each dot's 24px button already spaces them
   margin: var(--sem-spacing-md);
 }
 

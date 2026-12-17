@@ -84,6 +84,13 @@ a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__ac
   color: var(--sem-color-primary);
 }
 
+// Links inside running text are underlined, so color is not the only cue (WCAG 1.4.1).
+:where(p, li, dd, blockquote) a:not(:where(.c-btn, .rc-tag-chip, .c-card__action, .c-card__link--framed, .skip-link, .c-nav *)):where(:link, :visited) {
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
 // Hidden until focused. Kept out of inline styles so the :focus rule below can override it.
 .skip-link {
   position: absolute;
