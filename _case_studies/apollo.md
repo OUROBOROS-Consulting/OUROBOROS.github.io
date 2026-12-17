@@ -47,7 +47,7 @@ sections:
         research with no terminal. Profiles for job applications, client acquisition, OSINT,
         design, and education follow the same rule. Any profile with web or terminal access uses
         a standard model, not an experimental one.
-      - >
+      - |
         | Profile | Job | Web | Terminal |
         |---|---|---|---|
         | `default` | Operations | Off | [[FILL: on/off]] |
