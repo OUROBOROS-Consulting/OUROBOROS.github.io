@@ -11,7 +11,7 @@ colors:
   secondary: "var(--md-sys-color-secondary)"
 typography:
   display:
-    fontFamily: "var(--font-serif)"
+    fontFamily: "var(--font-mono)"
   body:
     fontFamily: "var(--font-sans)"
   technical:
@@ -53,8 +53,21 @@ Keep decoration structural and restrained. Avoid flicker and non-essential
 animation; honor `prefers-reduced-motion`. Decorative effects must not obscure
 content or controls.
 
-Card titles use the shared Spectral title style, descriptions use Syne, and
-category labels, metadata, and card actions use Kode Mono.
+Headers, card titles, category labels, metadata, and buttons use Kode Mono.
+Body copy and card descriptions use Syne. Spectral is retired. Do not use a
+serif face. `--font-serif` remains only as a legacy alias for Kode Mono.
+
+Palette (canonical values in `_sass/primitives/_colors.scss`):
+canvas `#000000`, card and surface `#191B1C`, text `#E8E6E3`, headings
+`#FFFFFF`, secondary text `#8E8E8E`. Gold `#DDCBA3` is the only accent, with
+black text (`#000000`) on it. Muted gold is `#A68E6B`. Use one gold element per
+layout. The only gradient is the depth gradient, `#191B1C` to `#000000` at 135
+degrees.
+
+Spacing uses an 8px base unit. Radius steps are 1, 2, 4, 6, and 8px; use the
+full radius only for pills. Brightness rises toward the priority element.
+
+Do not use emoji or dingbats. Do not use glassmorphism or stock gradients.
 
 Filled buttons and every banner variant use the fixed gold action surface
 (`--site-action-surface`, `#DDCBA3`) with black text (`--site-action-text`) in
