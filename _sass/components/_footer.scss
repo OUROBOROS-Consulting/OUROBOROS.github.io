@@ -227,6 +227,8 @@
 @media (max-width: 42rem) {
   .c-footer__bg {
     background-size: auto 55%;
+    // Keeps white text at 4.5:1 or better where it sits over the brightest hexagons
+    opacity: 0.55;
   }
 
   .c-footer {
