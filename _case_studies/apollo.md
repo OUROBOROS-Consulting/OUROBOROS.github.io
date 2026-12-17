@@ -9,7 +9,7 @@ work_type: In-house project
 hero_icon: ph-robot
 lede: "An agent that reads untrusted content must never also run commands."
 date: 2026-12-17
-tags: [Agentic AI, Security]
+tags: [Local Models, Security]
 
 about:
   heading: Project Overview

@@ -23,7 +23,7 @@ permalink: /work/case-studies/
     plural_label="case studies"
     card_class="c-card--framed"
     link_label="Read case study"
-    show_tags="true"
+    hide_category="true"
   %}
   {% else %}
   <div class="c-card">

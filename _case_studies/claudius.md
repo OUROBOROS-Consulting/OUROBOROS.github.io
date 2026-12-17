@@ -4,12 +4,12 @@ description: Months of AI-assisted development, a full rebuild, and what it show
 layout: sections
 section_layout: stacked
 back_url: /work/case-studies/
-category: AI-Assisted Development
+category: Agentic AI
 work_type: In-house project
 hero_icon: ph-code
 lede: A working website is not a sound one. Months of vibe coding showed me the difference.
 date: 2026-12-17
-tags: [Experiment, What Broke, Rebuild, Questions]
+tags: [AI-Assisted Development, Security, Accessibility]
 
 about:
   heading: Engagement Overview
