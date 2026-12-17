@@ -5,7 +5,7 @@
 }
 
 .c-subscribe__tagline {
-  margin: 0 0 var(--md-sys-spacing-lg);
+  margin: 0 0 var(--sem-spacing-lg); // was an undefined token, so the margin was dropped
   font-family: var(--font-mono);
   font-size: clamp(1.25rem, 2.6vw, 1.75rem);
   font-weight: 500;
