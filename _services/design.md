@@ -96,14 +96,12 @@ sections:
         components, and editorial typography. The system includes templates for services, case studies, 
         portfolio pieces, and resource pages.
       - >
-        **Cassandra's Advisory Practice:** Digital presence development for a solo professional services 
-        firm. This work included business tool setup, website design, and digital safety consultation. 
-        The focus was on creating a professional online presence that reflected the quality and character 
-        of the advisory work.
+        **Vibe Coding My Own Website:** Months of AI-assisted development, followed by a full
+        rebuild. The case study documents what the generated code got wrong (bloat, security,
+        accessibility) and why a defined design system came first the second time.
       - >
-        **Website Development with Claude Code:** A case study documenting the use of agentic AI as a 
-        development collaborator. This project demonstrated how AI can accelerate technical work while 
-        maintaining quality standards through human judgment and oversight.
+        **Building a Team of Local AI Agents:** A local agent setup with constrained profiles.
+        The governing rule: an agent that reads untrusted content never also runs commands.
   
   - id: engagement
     heading: "Hourly Rates"
