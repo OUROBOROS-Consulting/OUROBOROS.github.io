@@ -317,3 +317,31 @@
 .c-price-note p {
   max-width: 68ch;
 }
+
+/* ── Tables: full grid (vertical and horizontal lines) ────────────────── */
+:is(.page-body, .c-article__body, .post-body) table {
+  display: block;
+  max-width: 100%;
+  margin-block: var(--sem-spacing-lg);
+  overflow-x: auto;
+  border-collapse: collapse;
+  border: var(--site-border-width) solid var(--sem-color-outline);
+  font-size: 1rem;
+  line-height: 1.5;
+
+  th,
+  td {
+    padding: var(--sem-spacing-sm) var(--sem-spacing-md);
+    border: var(--site-border-width) solid var(--sem-color-outline);
+    text-align: start;
+    vertical-align: top;
+  }
+
+  th {
+    background-color: var(--sem-color-surface);
+    font-family: var(--font-mono);
+    font-size: var(--sem-typescale-label-small-size);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+}
