@@ -1,195 +1,115 @@
 ---
-title: Website Development with Claude by Anthropic
-description: An honest account of using AI as a development collaborator — what it changed, what it didn't, and what it revealed about how good software gets made.
+title: Vibe Coding My Own Website
+description: Months of AI-assisted development, a full rebuild, and what it showed me about the difference between software that works and software that is sound.
 layout: sections
 section_layout: stacked
 back_url: /work/case-studies/
-category: Startup Operations
+category: Agentic AI
 work_type: In-house project
 hero_icon: ph-code
-lede: When the consultant becomes the client — how Claude Code was used to design and build this very site, with a lot of human input.
-date: 2026-04-01
-tags: [Context, Approach, Technical, What Changed, Lessons]
+lede: A working website is not a sound one. Months of vibe coding showed me the difference.
+date: 2026-12-17
+tags: [AI-Assisted Development, Security, Accessibility]
 
-# ── Overview blurb ──────────────────────────────────────────────────
 about:
   heading: Engagement Overview
   body: >
-    This is an unusual case study: I'm both the practitioner and the client. I built this
-    website using Claude Code as a primary development collaborator—and I was watching
-    the whole time. I set the direction, made the judgment calls, and held the standards.
-    Claude executed with tireless context-holding and coherence. What began as a practical
-    experiment in AI-assisted development became a proof of concept for a new consulting
-    model: how to use agentic AI as a force multiplier for startups and small firms who
-    need high-quality technical work but can't sustain a full engineering team. This is
-    what I actually saw, and what I'm now offering to clients.
+    I spent months vibe coding to see what non-technical founders are up against. My concern is
+    not that the AI output is bad. It lacks the foundation and architecture that real-world use
+    requires. I supervised closely, and I still deployed code that was functionally correct and
+    architecturally bloated. I rebuilt most of this website by hand.
 
-# ── Pull quote ───────────────────────────────────────────────────────
 pull_quote: >
-  "The world of the future will be an ever more demanding struggle against the
-  limitations of our own intelligence, not a comfortable hammock in which we can
-  lie down to be waited upon by our robot slaves." — Norbert Wiener
+  "The prompt did it" is not an acceptable post-mortem.
 
-# ── Deep-dive sections ───────────────────────────────────────────────
 sections:
-  - id: context
-    heading: The Starting Point
+  - id: experiment
+    heading: The Experiment
     body_paragraphs:
       - >
-        I spent two years at HHS (2021–2023) building and deploying FedRAMP-compliant ML systems,
-        leading agency-wide transitions of mission-critical public health infrastructure, and designing
-        custom automation tooling. I led a technical team, published peer-reviewed work in biostatistics,
-        and learned to translate vague policy requirements into production systems that actually work.
-        I'm now building a consulting practice: helping early-stage startups think clearly about product
-        operations, infrastructure, and tooling without needing a full engineering team on staff.
-        This case study documents what happened when I used Claude Code as a collaborator—not to replace
-        judgment, but to compress delivery timelines while maintaining the coherence and polish that
-        clients expect. It's a proof of concept for a new kind of technical consulting.
+        I built this site with Claude Code as a development collaborator, and I treated the
+        project as research. Non-technical founders are shipping agent-built software to clients
+        right now. I wanted to see what that process produces when someone who can read the code
+        is watching.
       - >
-        Building a credible professional website from scratch involves an uncomfortable
-        number of overlapping domains: visual design, front-end architecture, content
-        strategy, performance, and accessibility. A solo practitioner with deep expertise
-        in one area is rarely expert in all of them simultaneously. Most professional sites fail because of this: technically functional but visually undistinguished, or visually ambitious but brittle and inaccessible.
-      - >
-        I had a clear sense of what this firm should feel like: precise, serious, quietly
-        distinguished. A set of technical requirements followed from that — a dark palette
-        with gold accents, custom animations that didn't feel gratuitous, a content
-        architecture that could scale, and accessibility standards that actually held up
-        under scrutiny. The question was how to get there without the overhead of a
-        dedicated engineering team.
+        Claude and I deployed a site that looked finished. The syntax was clean (the model was
+        trained on experienced developers). The visuals were polished. It passed the only test
+        most founders apply: does it work?
 
-  - id: approach
-    heading: How We Worked with Claude
+  - id: what-broke
+    heading: What Broke
     body_paragraphs:
       - >
-        The core of my workflow was Claude Code — Anthropic's agentic CLI — used iteratively
-        across the full development lifecycle. I was explicit about my role: I set the architectural
-        direction, made the judgment calls, and held the standards. I scoped the work. I decided
-        what was worth building, in what order, and to what standard. Claude executed the decisions.
-        This was closer to pair programming than delegation — I asked open-ended questions, pushed
-        back when reasoning didn't hold up, and paid attention to how it reasoned, not just what it produced.
+        Working is a low bar. The code was bloated, redundant, and hard to reason about. Design
+        tokens were duplicated. Interface patterns followed no standardized design system.
+        Page templates multiplied. Each decision was reasonable on its own. In aggregate, they
+        produced dysfunction.
       - >
-        I came to this with prior Jekyll experience — at HHS I managed the full deployment lifecycle
-        of Healthdata.gov and other public systems using Federalist. I knew the constraints and
-        possibilities. I coded most of this site myself: wrote the templates, built the Sass architecture,
-        implemented the JavaScript. I also hit blockers — design patterns I wanted to scale properly,
-        animation mechanics that weren't behaving as intended, architectural questions that needed
-        pressure-testing. That's when Claude became essential. I'd identify the specific problem,
-        ask a focused question, get the response, and keep building. It was genuine collaboration,
-        not delegation.
+        Then there were the comments. Nobody writes that many comments in a CSS file for a human
+        reader. They were notes from Claude, for Claude. I have since seen the same pattern on
+        sites that people present to clients.
       - >
-        Early phases were architectural. I needed to decide how to structure content so it could scale
-        without database overhead. I worked with Claude on data file organization and the Sass design
-        system — not as a reviewer of Claude's work, but as someone building the actual implementation
-        and wanting feedback on the approach. I chose the strategy; Claude helped me think through
-        edge cases and scaling concerns. I then built it.
+        The security problems were worse. In my development branches, I found hardcoded
+        credentials and personally identifiable information (PII) of vulnerable individuals in
+        generated code. AI also suggests deprecated libraries and patterns prone to injection
+        attacks. Extra lines of code are extra attack surface, and they cost performance. A
+        founder who cannot read the output may be automating their own attack surface.
       - >
-        Middle phases were implementation. Most of the code is mine. But when I got stuck on the carousel
-        animation mechanics — I knew what I wanted (swipe support, ARIA live regions, pause-on-hover),
-        but the implementation was tricky — Claude became the sounding board. When I needed to understand
-        how to implement momentum physics on the cursor animation while respecting prefers-reduced-motion,
-        Claude provided the technical depth. I took that knowledge and built it. Some features I built
-        entirely alone; others were collaborative problem-solving that happened over multiple turns.
-      - >
-        Late in the project, I brought Claude in specifically for a systematic accessibility audit.
-        I know accessibility patterns — I've implemented ARIA regions, semantic HTML, keyboard
-        navigation — but a fresh, rigorous pass catches what fades into your own blind spots. Claude
-        surfaced 28 issues: broken HTML structure, missing ARIA attributes, navigation links returning
-        404s, styling inconsistencies. I reviewed each one, prioritized what was critical, and
-        implemented the fixes myself. That's where Claude became irreplaceable — not as the person
-        doing the work, but as the mechanism for forcing a comprehensive review that I would have
-        deferred indefinitely without explicit pressure. The audit was the collaboration; the remediation
-        was mine.
+        The accessibility problems were structural. The generated markup lacked the ARIA
+        landmarks and semantic structure that assistive technology depends on. A vibe-designed
+        interface can create exposure under ADA and WCAG. If the interface is not structurally
+        sound, it can actively harm the people using it. (This is not legal advice.)
 
-  - id: technical
-    heading: What Was Built
+  - id: my-part
+    heading: My Part
     body_paragraphs:
       - >
-        The site is a Jekyll-based static site hosted on GitHub Pages. Its visible
-        complexity — the dark theme, the gold accents, the animated hero, the responsive
-        carousels — is built on top of a deliberately minimal technical foundation. No
-        JavaScript frameworks. No build pipelines beyond Jekyll's native compilation.
-        No external UI libraries. The design system lives in a handful of Sass files and
-        is expressed through a small set of reusable CSS classes.
+        I was the developer who allowed this. I accepted each change, and I let the pile grow.
+        I also did not have a rigorously defined design system when I started. That was the root
+        error, and the model did not correct it.
       - >
-        The moon in the hero section is pure CSS — a circle with layered box-shadows and a
-        five-second glow keyframe animation, with crater details rendered through pseudo-elements.
-        It required thinking carefully about what the effect was supposed to communicate and
-        what the minimal implementation would be.
-      - >
-        The carousel system — used for both the values section and the testimonials — is
-        a single reusable initialization function that handles two distinct modes: manual
-        navigation with dot indicators, and auto-advancing with pause-on-hover. Swipe
-        gestures work. ARIA live regions update on slide change. The implementation is
-        around 150 lines. It does one thing well.
-      - >
-        Content architecture separates data from presentation throughout. Testimonials,
-        navigation structure, core values, and reading recommendations all live in YAML
-        files under _data/. Layouts consume them. Adding a new testimonial or service link
-        is a one-line edit in a data file, not a search-and-replace through HTML templates.
-        That distinction compounds over time.
+        I can critique the implementation because I know how to program. I caught my own
+        mistakes, slowed down, and used my own skills to do it properly. That is the point of
+        the case study. It took two of us to produce the mess, and only one of us could see it.
 
-  - id: what-changed
-    heading: What the Collaboration Actually Changed
+  - id: rebuild
+    heading: The Rebuild
     body_paragraphs:
       - >
-        Measurably: the time I spent on specific problems. When I needed to design the ARIA carousel
-        system (swipe support, live regions, pause-on-hover) or think through the data architecture
-        for scaling testimonials and navigation without duplication, or needed a comprehensive
-        accessibility audit—those moments that would normally mean days of research and iteration were
-        compressed into focused conversations. That compression is real. It shifted what became possible
-        in the available calendar time.
+        I stepped back and defined a coherent design system first. Then I recoded the majority of
+        the site by hand to the cybersecurity and accessibility standards I internalized in
+        Federal IT.
       - >
-        What's less obvious is the quality benefit. Claude was useful not because it wrote code faster,
-        but because it held context consistently. It remembered the design system rules when implementing
-        new components. It caught cases where a layout change would break mobile navigation. It questioned
-        architectural choices—sometimes correctly, sometimes requiring me to push back. That kind of
-        sustained coherence across a multi-week project is genuinely hard to maintain alone. Most solo
-        practitioners slip on this; I didn't have to, because the system was holding the pattern.
+        The first version looks more tasteful than the typical vibe-coded site, but I could not
+        maintain it. The second is less flashy and more elegant. Every decision has a reason,
+        and I can maintain all of it alone.
       - >
-        The tradeoff is clear: Claude's output required review. Some implementations were technically
-        correct but aesthetically wrong—carousels that functioned perfectly but felt stiff, animations
-        that were mathematically accurate but didn't match the visual intent. The reasoning itself was
-        occasionally off—plausible-sounding suggestions that didn't hold up under scrutiny. The feedback
-        loop was where the actual work happened. Claude generated candidates; I evaluated, directed,
-        and sometimes rejected. Neither half is optional. Anyone treating AI output as ready-to-ship
-        without judgment will pay for that assumption.
-      - >
-        This is the model I'm demonstrating to clients. You get a consultant who knows how to set
-        direction, hold standards, and use AI as a force multiplier rather than a replacement for
-        judgment. The result is a site that took weeks, not months, to deliver to a professional standard.
-        That economics shift what small firms and solo practitioners can do.
+        I still used a coding agent for bounded tasks, such as finding redundant page templates.
+        The agent finds candidates. I decide what stays.
 
-  - id: lessons
-    heading: What This Reveals About Technical Consulting in the Age of Agentic AI
+  - id: questions
+    heading: Questions for Founders
     body_paragraphs:
       - >
-        The central lesson is not about AI—it's about judgment. AI collaboration doesn't reduce the need
-        for judgment; it surfaces it more quickly. When Claude can implement a feature in an hour, the
-        bottleneck shifts to knowing what to build, in what order, and to what standard. Those are human
-        decisions. The faster the implementation, the more consequential the direction. This is the
-        consulting work I do for clients: helping them think clearly about what they actually need,
-        why they need it, and to what standard.
+        If you built something with substantial AI assistance, can you defend the implementation?
+        Can you fix it without the AI? You have not defined what functional software is. Without
+        that definition, you cannot tell a working product from a time bomb.
       - >
-        For early-stage startups and solo practitioners, this shift is favorable. The parts that are
-        hardest to delegate—taste, intent, understanding what the product is actually trying to do—stay
-        with the human. The parts that slip under fatigue, inconsistency, and time pressure—thoroughness,
-        coherence across a large codebase, systematic review—are where AI assistance multiplies value most.
-        I provide the direction and judgment; Claude provides the tireless execution and context-holding.
-        The result is work that would normally require a team, delivered faster and more coherently.
-      - >
-        This project gave me a clean, firsthand understanding of what that collaboration looks like in
-        practice for clients: what to trust, what to verify, where to push back. I've taken it from theory
-        to lived experience, running the full cycle myself. The result is the site you're reading now. I
-        think it's good work—not despite the AI collaboration, but because I was clear about what I brought
-        to it: judgment, taste, accessibility expertise, the ability to catch architectural slop before it
-        compounds. Claude brought tireless execution and coherence across thousands of lines.
-      - >
-        If you're a startup that needs solid technical infrastructure, a clear design system, and a coherent
-        product but can't afford a three-person engineering team, that's a conversation I'm having. You get
-        someone who knows how to set direction, hold standards, and leverage agentic AI as a multiplier. No
-        prompt-and-paste. No treating AI output as ready-to-ship. Just clear thinking, high standards, and
-        delivery that reflects them.
+        LLM-generated code is not inherently bad. It is not inherently secure either, and it is
+        rarely easy to maintain. Unconstrained output can look perfect and personalized on the
+        surface, and still be built on sand. There is far more to reliable software than whether
+        it runs.
 
-        [See the Technology & AI Consulting service](/services/technology/) if you want to explore this model further.
+  - id: regulated
+    heading: Regulated Industries
+    body_paragraphs:
+      - >
+        If you cannot explain why a system made a decision, you cannot trust it in production.
+        AI-generated workflows often lack the deterministic guardrails that regulated industries
+        require. When the system fails, "the prompt did it" is not an answer. You may have to
+        give a better one in front of regulators.
+      - >
+        I review AI-built software for founders and small firms: security, accessibility,
+        architecture, and whether the owner can maintain it. See the
+        [Technology & AI Consulting service](/services/technology/).
 ---

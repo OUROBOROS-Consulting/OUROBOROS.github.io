@@ -40,18 +40,45 @@ sections:
   
   - id: packages
     heading: "Profile Packages"
-    body_paragraphs:
-      - "**One look, everywhere you publish.** Packages for LinkedIn, Substack, and YouTube. Prices are per platform."
-      - "**Starter, $75:** Banner and headshot. Send your photo and I edit it to match your banner."
-      - "**Plus, $125:** Starter, and three extra images. LinkedIn: Featured section. Substack: welcome page, About page, and email header. YouTube: playlist covers."
-      - "**Complete, $275:** Plus, and reusable templates. LinkedIn: article and post covers. Substack: post covers and Notes (short posts). YouTube: thumbnails (video preview images) and end screens."
-      - "Templates are editable designs in Figma, a design app. Change the words and photos yourself, or connect an AI assistant like Claude to fill them in (your own subscriptions may apply)."
-
-  - id: bundles
-    heading: "Bundle and Save"
-    body_paragraphs:
-      - "**Two platforms:** Starter $135, Plus $225, Complete $495."
-      - "**All three:** Starter $190, Plus $320, Complete $700."
+    intro: "**One look, everywhere you publish.** Packages for LinkedIn, Substack, and YouTube. Prices are per platform."
+    cta_url: /intake/
+    cta_label: "Ask about this package"
+    price_cards:
+      - name: Starter
+        price: "$75"
+        unit: per platform
+        summary: Banner and headshot.
+        features:
+          - "Banner"
+          - "Headshot: send your photo and I edit it to match your banner"
+        bundles:
+          - { label: Two platforms, price: "$135" }
+          - { label: All three, price: "$190" }
+      - name: Plus
+        price: "$125"
+        unit: per platform
+        summary: Starter, and three extra images.
+        features:
+          - "Everything in Starter"
+          - "LinkedIn: Featured section"
+          - "Substack: welcome page, About page, email header"
+          - "YouTube: playlist covers"
+        bundles:
+          - { label: Two platforms, price: "$225" }
+          - { label: All three, price: "$320" }
+      - name: Complete
+        price: "$275"
+        unit: per platform
+        summary: Plus, and reusable templates.
+        features:
+          - "Everything in Plus"
+          - "LinkedIn: article and post covers"
+          - "Substack: post covers and Notes (short posts)"
+          - "YouTube: thumbnails (video preview images) and end screens"
+        bundles:
+          - { label: Two platforms, price: "$495" }
+          - { label: All three, price: "$700" }
+    note: "Templates are editable designs in Figma, a design app. Change the words and photos yourself, or connect an AI assistant like Claude to fill them in (your own subscriptions may apply). Bundle prices apply when you buy the same package on more than one platform."
 
   - id: extras
     heading: "Logos and Extras"
@@ -96,14 +123,12 @@ sections:
         components, and editorial typography. The system includes templates for services, case studies, 
         portfolio pieces, and resource pages.
       - >
-        **Cassandra's Advisory Practice:** Digital presence development for a solo professional services 
-        firm. This work included business tool setup, website design, and digital safety consultation. 
-        The focus was on creating a professional online presence that reflected the quality and character 
-        of the advisory work.
+        **Vibe Coding My Own Website:** Months of AI-assisted development, followed by a full
+        rebuild. The case study documents what the generated code got wrong (bloat, security,
+        accessibility) and why a defined design system came first the second time.
       - >
-        **Website Development with Claude Code:** A case study documenting the use of agentic AI as a 
-        development collaborator. This project demonstrated how AI can accelerate technical work while 
-        maintaining quality standards through human judgment and oversight.
+        **Building a Team of Local AI Agents:** A local agent setup with constrained profiles.
+        The governing rule: an agent that reads untrusted content does not also run commands, unless it has blocked tools and a narrow job.
   
   - id: engagement
     heading: "Hourly Rates"

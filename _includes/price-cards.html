@@ -1,0 +1,30 @@
+{%- comment -%}
+  Price cards: a row of up to three offers, side by side on wide screens.
+  Params:  tiers  (list)  each with: name, price, unit, summary, features[], bundles[], featured (bool)
+           cta_url, cta_label (optional, same for every card)
+{%- endcomment -%}
+<div class="c-price-grid" role="list">
+  {% for tier in include.tiers %}
+  <article class="c-card c-price{% if tier.featured %} c-price--featured{% endif %}" role="listitem" aria-labelledby="price-{{ tier.name | slugify }}">
+    {% if tier.featured %}<p class="c-price__badge">{{ tier.badge | default: "Most popular" }}</p>{% endif %}
+    <h3 class="c-price__name" id="price-{{ tier.name | slugify }}">{{ tier.name }}</h3>
+    <p class="c-price__amount">{{ tier.price }}{% if tier.unit %} <span class="c-price__unit">{{ tier.unit }}</span>{% endif %}</p>
+    {% if tier.summary %}<p class="c-price__summary">{{ tier.summary }}</p>{% endif %}
+    {% if tier.features %}
+    <ul class="c-price__features">
+      {% for feature in tier.features %}<li>{{ feature | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    {% if tier.bundles %}
+    <dl class="c-price__bundles">
+      {% for b in tier.bundles %}
+      <div><dt>{{ b.label }}</dt><dd>{{ b.price }}</dd></div>
+      {% endfor %}
+    </dl>
+    {% endif %}
+    {% if include.cta_url %}
+    <a class="c-card__link--framed" href="{{ include.cta_url | relative_url }}" aria-label="{{ include.cta_label | default: 'Get started' }}: {{ tier.name }}">{{ include.cta_label | default: "Get started" }} &rarr;</a>
+    {% endif %}
+  </article>
+  {% endfor %}
+</div>

@@ -24,53 +24,23 @@ layout: default
          heading: "Who this is for"
          body:    "One or two sentences of context."
      ══════════════════════════════════════════════════════════════════════ -->
+{% if page.sections or page.about or page.pull_quote %}
+<div class="c-article__body sections-container{% if page.section_layout == 'stacked' %} sections-container--stacked{% endif %}">
+
 {% if page.about %}
-<div class="c-article__body about-section">
-  <section class="section">
-    <div class="section-label">
-      <p>{{ page.about.heading }}</p>
-    </div>
+  <section id="overview" class="c-article__body section about-section">
+    <h2 class="text-s">{{ page.about.heading }}</h2>
     <div class="section-content">
       <p>{{ page.about.body }}</p>
     </div>
   </section>
-</div>
 {% endif %}
 
-<!-- ══════════════════════════════════════════════════════════════════════
-     PULL QUOTE  (optional)
-     A visually prominent blockquote, full-width, between blurb and sections.
-     Set in front matter as:
-       pull_quote: "Whatever you want to emphasise."
-     ══════════════════════════════════════════════════════════════════════ -->
 {% if page.pull_quote %}
-<div class="c-article__body pull-quote-section">
   <aside class="pull-quote">
     <blockquote>{{ page.pull_quote }}</blockquote>
   </aside>
-</div>
 {% endif %}
-
-<!-- ══════════════════════════════════════════════════════════════════════
-     CONTENT SECTIONS LOOP
-     Iterates over `page.sections` (a YAML list).  Each item is a dict
-     with at least `id` and `heading`, plus exactly one content key.
-     The if/elsif chain below picks the right rendering strategy.
-
-     Common section keys:
-       id:      string  — used as the HTML id attribute (anchor target)
-       heading: string  — shown in the left-column label
-
-     Content keys (pick one per section):
-       playlist_carousel: true   — see PLAYLIST CAROUSEL block below
-       data_source: "filename"   — see DATA SOURCE GRID block below
-       bibtex_src:  "path.bib"   — see BIBTEX block below
-       html: "<raw html>"        — see RAW HTML block below
-       body_paragraphs: [...]    — see CARD BODY block below
-       body: "text"              — see CARD BODY block below
-     ══════════════════════════════════════════════════════════════════════ -->
-{% if page.sections %}
-<div class="c-article__body sections-container">
 {% for section in page.sections %}
 
   {%- comment -%}
@@ -120,6 +90,15 @@ layout: default
       <div class="c-testimonials-grid" data-bibtex-src="{{ section.bibtex_src }}">
         <p class="c-card__desc--framed">Loading references…</p>
       </div>
+
+      {% elsif section.price_cards %}
+      <!-- ── PRICE CARDS ────────────────────────────────────────────────
+           Triggered by:  price_cards: [ {name, price, unit, features, bundles} ]
+           Optional:      intro, note (Markdown), cta_url, cta_label
+      ─────────────────────────────────────────────────────────────────── -->
+      {% if section.intro %}<div class="c-price-intro">{{ section.intro | markdownify }}</div>{% endif %}
+      {% include price-cards.html tiers=section.price_cards cta_url=section.cta_url cta_label=section.cta_label %}
+      {% if section.note %}<div class="c-price-note">{{ section.note | markdownify }}</div>{% endif %}
 
       {% elsif section.html %}
       <!-- ── RAW HTML ───────────────────────────────────────────────────

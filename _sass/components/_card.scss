@@ -207,6 +207,51 @@
   font-family: var(--font-mono);
 }
 
+/* Card meta line: type and date on one row */
+.rc-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--sem-spacing-xs) var(--sem-spacing-md);
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--sem-typescale-label-small-size);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--sem-color-on-surface-variant);
+}
+
+.c-card__price {
+  margin: 0;
+  color: var(--sem-color-primary);
+  font-family: var(--font-mono);
+  font-size: var(--sem-typescale-label-small-size);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.rc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sem-spacing-xs);
+  margin: 0;
+}
+
+.rc-tags .rc-tag-chip {
+  padding: var(--sem-spacing-xxs, 0.125rem) var(--sem-spacing-sm);
+  border: var(--site-border-width) solid var(--sem-color-outline);
+  font-size: var(--sem-typescale-label-small-size);
+}
+
+.c-card--framed:has(.rc-meta) {
+  gap: var(--sem-spacing-md);
+
+  > p,
+  > h3 {
+    margin: 0;
+  }
+}
+
 .rc-date {
   margin: 0;
   color: var(--sem-color-on-surface-variant);
