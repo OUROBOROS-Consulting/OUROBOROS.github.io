@@ -19,11 +19,22 @@ sections:
 
   - id: setup
     heading: "Setup"
-    body_paragraphs:
-      - "A local AI assistant on your computer."
-      - "**You get:** Model, engine, and assistant configured, documentation, and a 30-minute review. Usually 2–4 hours."
-      - "**Price:** $997 fixed. Added features $150 each. Ongoing support $75 per hour."
-      - "Web search, hosted models, and chat apps send data out. They stay off unless you ask. [How local AI works](/resources/tutorial-local-ai-assistant/)."
+    intro: "A local AI assistant on your computer."
+    cta_url: /intake/
+    cta_label: "Book setup"
+    price_cards:
+      - name: Local AI setup
+        price: "$997"
+        unit: fixed
+        summary: Usually 2–4 hours.
+        features:
+          - "Model, engine, and assistant configured"
+          - "Documentation"
+          - "30-minute review"
+        bundles:
+          - { label: Added features, price: "$150 each" }
+          - { label: Ongoing support, price: "$75 per hour" }
+    note: "Web search, hosted models, and chat apps send data out. They stay off unless you ask. [How local AI works](/resources/tutorial-local-ai-assistant/)."
 
   - id: build
     heading: "Build"
@@ -35,9 +46,21 @@ sections:
 
   - id: training
     heading: "Training"
-    body_paragraphs:
-      - "**Coaching:** $150 for 90 minutes."
-      - "**Workshops:** $1,200 half day, $2,000 full day."
+    cta_url: /intake/
+    cta_label: "Book training"
+    price_cards:
+      - name: Coaching
+        price: "$150"
+        unit: 90 minutes
+        summary: One-on-one, for individuals.
+      - name: Half-day workshop
+        price: "$1,200"
+        unit: per workshop
+        summary: For teams and organizations.
+      - name: Full-day workshop
+        price: "$2,000"
+        unit: per workshop
+        summary: For teams and organizations.
 
   - id: policies
     heading: "Policies"

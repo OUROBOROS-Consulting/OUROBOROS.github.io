@@ -91,7 +91,7 @@ sections:
       - >
         As a rule of thumb, a quantized model needs roughly its file size in free memory, plus
         headroom for context. A 9B-class model is about 5 GB on disk (see the
-        [local AI assistant tutorial](/resources/tutorials/tutorial-local-ai-assistant/)). Larger
+        [local AI assistant tutorial](/resources/tutorial-local-ai-assistant/)). Larger
         models need more memory, and they run slower on the same chip.
       - >
         The practical minimum for this kind of work: [[FILL: minimum RAM and storage you would

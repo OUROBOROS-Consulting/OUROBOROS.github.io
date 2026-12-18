@@ -10,9 +10,11 @@
     <h3 class="c-price__name" id="price-{{ tier.name | slugify }}">{{ tier.name }}</h3>
     <p class="c-price__amount">{{ tier.price }}{% if tier.unit %} <span class="c-price__unit">{{ tier.unit }}</span>{% endif %}</p>
     {% if tier.summary %}<p class="c-price__summary">{{ tier.summary }}</p>{% endif %}
+    {% if tier.features %}
     <ul class="c-price__features">
       {% for feature in tier.features %}<li>{{ feature | markdownify | remove: '<p>' | remove: '</p>' }}</li>{% endfor %}
     </ul>
+    {% endif %}
     {% if tier.bundles %}
     <dl class="c-price__bundles">
       {% for b in tier.bundles %}
