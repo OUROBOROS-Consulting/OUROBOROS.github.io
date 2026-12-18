@@ -50,10 +50,14 @@ sections:
       - |
         | Profile | Job | Web | Terminal |
         |---|---|---|---|
-        | `default` | Operations | Off | [[FILL: on/off]] |
-        | `cmo` | Market research | [[FILL: on/off]] | Off |
-        | `jobs`, `clients` | Applications, acquisition | [[FILL]] | [[FILL]] |
-        | `osint`, `designer`, `educator`, `experimental` | [[FILL: one line each]] | [[FILL]] | [[FILL]] |
+        | `default` | Operations | Off | On, with tools blocked |
+        | `cmo` | Market research | On | Off |
+        | `clients` | Acquisition | On | Off |
+        | `jobs` | Applications | On | Off |
+        | `experimental` | Testing | Off | Off |
+        | `osint` | [[FILL: one line]] | [[FILL]] | [[FILL]] |
+        | `designer` | [[FILL: one line]] | [[FILL]] | [[FILL]] |
+        | `educator` | [[FILL: one line]] | [[FILL]] | [[FILL]] |
       - >
         Each profile lives in its own directory with its own configuration, so one profile cannot
         see another's settings or files. Profiles with terminal access also have specific tools
