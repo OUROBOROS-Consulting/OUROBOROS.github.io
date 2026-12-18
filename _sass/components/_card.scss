@@ -221,6 +221,15 @@
   color: var(--sem-color-on-surface-variant);
 }
 
+.c-card__price {
+  margin: 0;
+  color: var(--sem-color-primary);
+  font-family: var(--font-mono);
+  font-size: var(--sem-typescale-label-small-size);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
 .rc-tags {
   display: flex;
   flex-wrap: wrap;

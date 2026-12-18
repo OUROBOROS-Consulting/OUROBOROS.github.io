@@ -107,7 +107,7 @@ sections:
         unified memory on a Mac) with room left for the context window, the operating system, and
         everything else you have open. If it does not fit, it swaps to disk and becomes unusable.
       - >
-        My setup: [[FILL: machine, chip, and RAM]]. I run several models through Ollama and pick
+        My machine is a MacBook Pro with an Apple M3 Max and 48 GB of unified memory, running macOS 27.2. I run several models through Ollama and pick
         one per profile: Gemma 4 (a 26B version, and a 64k-context version), Qwen 3.5 9B, and
         Qwen3 30B-A3B (a mixture-of-experts model that activates only part of its weights per
         token). A batch of 50 rows took about [[FILL: minutes]], at roughly
@@ -118,9 +118,25 @@ sections:
         [local AI assistant tutorial](/resources/tutorial-local-ai-assistant/)). Larger
         models need more memory, and they run slower on the same chip.
       - >
-        The practical minimum for this kind of work: [[FILL: minimum RAM and storage you would
-        recommend to a client]]. A dedicated machine is better than your daily laptop, because
-        the agent competes with your own work for memory.
+        Rough guidance for other setups follows. These are rules of thumb, not benchmarks, and
+        they assume 4-bit quantized models.
+      - |
+        | Memory | Comfortable model size | Good for |
+        |---|---|---|
+        | 16 GB | Up to about 9B | File moves, sorting, short summaries. Close other apps. |
+        | 32 GB | Up to about 14B to 20B | Daily assistant work with moderate context. |
+        | 48 GB (mine) | Up to about 30B, with long context | Several profiles, 64k-context runs, other apps open. |
+        | 64 GB or more | Larger models, or two resident at once | Heavier reasoning, a dedicated agent machine. |
+      - >
+        Three notes. First, on a Mac the model shares unified memory with everything else, so
+        leave a third free. Second, on a PC the limit is the graphics card's memory (VRAM), not
+        system RAM. A card with 12 to 16 GB of VRAM fits roughly a 9B to 14B model. Third, long
+        context costs extra memory, so a 64k-context run needs more room than the same model at
+        a short context.
+      - >
+        Storage is the quiet cost. Each model is roughly 5 to 20 GB, and I keep several. Plan on
+        512 GB at minimum and 1 TB if you want to switch models freely. A dedicated machine is
+        better than your daily laptop, because the agent competes with your own work for memory.
 
   - id: strengths
     heading: What Local Does Well

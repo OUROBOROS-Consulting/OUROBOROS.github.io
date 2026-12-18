@@ -1,20 +1,23 @@
-- title: Technology Services
+- title: AI Privacy Review
   category: Technology
-  lede: Private AI, data systems, and governance for confidential information.
-  description: Review, setup, and build services that keep your data inside your environment.
-  url: /services/technology/
-  link_label: Explore technology services
+  lede: See where your data goes.
+  description: A data-flow map, tool recommendation, and rules your team can follow. No software build.
+  price: From $200 per hour
+  url: /services/technology/#review
+  link_label: Explore the review
 
-- title: Data Audits & Anomaly Detection
+- title: Private AI Setup
   category: Technology
+  lede: A local AI assistant on your computer.
+  description: Model, engine, and assistant configured, with documentation and a 30-minute review. Your data stays on your machine.
+  price: $997 fixed
+  url: /services/technology/#setup
+  link_label: Explore setup
+
+- title: Data Audits
+  category: Data Science
   lede: A wrong number can reach the public before anyone knows it is wrong.
-  description: Audit data quality and add checks that flag impossible or unexpected values before they reach a report or decision.
+  description: Find missing or impossible values, and add checks that flag them before they reach a report or decision.
+  price: Quoted after a free call
   url: /services/data/
   link_label: Explore data audits
-
-- title: Custom Tools for Sensitive Data
-  category: Technology
-  lede: Complex information is hard to use when the tools around it do not fit the work.
-  description: Build focused tools that make important information easier to understand and use, without handing it to an outside AI service.
-  url: /services/technology/#custom-tools
-  link_label: Explore custom tools

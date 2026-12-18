@@ -24,6 +24,7 @@
   </p>
   {% endif %}
   <h3 class="c-card__title">{{ item.title }}</h3>
+  {% if item.price %}<p class="c-card__price">{{ item.price }}</p>{% endif %}
   {% if include.card_type == "offer" %}
   <p class="text-s">{{ item.lede }}</p>
   <p class="text-s">{{ item.description }}</p>
