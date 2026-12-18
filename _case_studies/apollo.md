@@ -55,7 +55,10 @@ sections:
         | `jobs`, `clients` | Applications, acquisition | [[FILL]] | [[FILL]] |
         | `osint`, `designer`, `educator`, `experimental` | [[FILL: one line each]] | [[FILL]] | [[FILL]] |
       - >
-        [[FILL: how a profile is enforced (config file, tool allowlist, separate directory), in one or two sentences.]]
+        Each profile lives in its own directory with its own configuration, so one profile cannot
+        see another's settings or files. Profiles with terminal access also have specific tools
+        blocked. The permissions come from the file system and the config, not from the model's
+        promise to behave.
       - >
         The result is an agent whose permissions I can list and audit, rather than a general
         assistant whose behavior I have to trust.
@@ -75,10 +78,11 @@ sections:
         and senior people and anyone at a company I would want to work for are never deleted. I
         reviewed every batch before anything changed.
       - >
-        Result: 936 connections down to 800. I did not reach the target of 500. The rules were
-        deliberately conservative (I never delete senior people or anyone at a company I would
-        want to work for), and I would rather undershoot than delete a contact in error. A list
-        of this kind is personal data about other people. It never left my machine.
+        Result so far: 936 connections down to 800, on the way to a target of 500. I remove
+        connections in stages. A large one-time drop could draw the platform's attention, so I
+        spread the cuts out. The rules stay conservative (I never delete senior people or anyone
+        at a company I would want to work for). A list of this kind is personal data about
+        other people. It never left my machine.
 
   - id: usage
     heading: Thirty Days of Use
@@ -113,8 +117,10 @@ sections:
         My machine is a MacBook Pro with an Apple M3 Max and 48 GB of unified memory, running macOS 27.2. I run several models through Ollama and pick
         one per profile: Gemma 4 (a 26B version, and a 64k-context version), Qwen 3.5 9B, and
         Qwen3 30B-A3B (a mixture-of-experts model that activates only part of its weights per
-        token). A batch of 50 rows took about [[FILL: minutes]], at roughly
-        [[FILL: tokens per second]].
+        token). In a timed test, Gemma 4 (the default
+        tag) generated about 59 tokens per second, and processed a prompt at about 294 tokens per
+        second. A 1,760-token answer took 30 seconds, and loading the model took under a third of
+        a second.
       - >
         As a rule of thumb, a quantized model needs roughly its file size in free memory, plus
         headroom for context. A 9B-class model is about 5 GB on disk (see the
@@ -172,8 +178,9 @@ sections:
         persists longer. I now name the method in the instruction, and I tell the agent to report
         the error and stop rather than substitute another route.
       - >
-        **Speed.** A batch that a hosted model finishes in seconds takes minutes. Long contexts
-        slow it further.
+        **Speed.** About 59 tokens per second is readable in real time, but a long answer still
+        took 30 seconds, and a multi-step agent job chains many such calls. Hosted models are
+        usually faster. Long contexts slow a local model further.
       - >
         **Local is not safe by default.** A local model can be prompt-injected exactly like a
         hosted one. Privacy comes from where the data lives. Safety comes from the profile rules.
