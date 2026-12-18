@@ -91,6 +91,15 @@ layout: default
         <p class="c-card__desc--framed">Loading references…</p>
       </div>
 
+      {% elsif section.price_cards %}
+      <!-- ── PRICE CARDS ────────────────────────────────────────────────
+           Triggered by:  price_cards: [ {name, price, unit, features, bundles} ]
+           Optional:      intro, note (Markdown), cta_url, cta_label
+      ─────────────────────────────────────────────────────────────────── -->
+      {% if section.intro %}<div class="c-price-intro">{{ section.intro | markdownify }}</div>{% endif %}
+      {% include price-cards.html tiers=section.price_cards cta_url=section.cta_url cta_label=section.cta_label %}
+      {% if section.note %}<div class="c-price-note">{{ section.note | markdownify }}</div>{% endif %}
+
       {% elsif section.html %}
       <!-- ── RAW HTML ───────────────────────────────────────────────────
            Triggered by:  html: "<div>…</div>"
