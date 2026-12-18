@@ -77,6 +77,28 @@ sections:
         Result: [[FILL: final count]] connections kept, [[FILL: n]] marked Unsure for manual
         review, and [[FILL: n]] errors caught when I checked the agent's marks against the rules.
 
+  - id: usage
+    heading: Thirty Days of Use
+    body_paragraphs:
+      - >
+        The dashboard covers 18 November to 17 December 2026.
+      - |
+        | Measure | Count |
+        |---|---|
+        | Chats | 90 |
+        | API calls | 3,500 |
+        | Tokens in | 26.9 million |
+        | Tokens out | 1.2 million |
+      - >
+        Input outweighs output about 22 to 1. An agent re-reads its instructions, tool results,
+        and file contents on every step, so most tokens go in. The six most-used models were all
+        local: three Gemma 4 variants, two Qwen 3.5 9B variants, and Qwen3 30B-A3B. That volume
+        cost me time, not per-token fees, and it let me rerun jobs without watching a meter.
+      - >
+        The most-used skill was the agent's own (9 actions). Obsidian, OSINT investigation, and
+        Himalaya (email) followed, with 3 to 4 actions each. The numbers are small because the
+        profiles are narrow.
+
   - id: hardware
     heading: What It Runs On
     body_paragraphs:
@@ -85,9 +107,11 @@ sections:
         unified memory on a Mac) with room left for the context window, the operating system, and
         everything else you have open. If it does not fit, it swaps to disk and becomes unusable.
       - >
-        My setup: [[FILL: machine, chip, and RAM]]. The model is [[FILL: name, parameter count,
-        quantization]], served through [[FILL: Ollama or other runtime]]. A batch of 50 rows took
-        about [[FILL: minutes]], at roughly [[FILL: tokens per second]].
+        My setup: [[FILL: machine, chip, and RAM]]. I run several models through Ollama and pick
+        one per profile: Gemma 4 (a 26B version, and a 64k-context version), Qwen 3.5 9B, and
+        Qwen3 30B-A3B (a mixture-of-experts model that activates only part of its weights per
+        token). A batch of 50 rows took about [[FILL: minutes]], at roughly
+        [[FILL: tokens per second]].
       - >
         As a rule of thumb, a quantized model needs roughly its file size in free memory, plus
         headroom for context. A 9B-class model is about 5 GB on disk (see the
@@ -120,8 +144,10 @@ sections:
       - >
         **Reasoning and instruction-following.** Models small enough to run locally are weaker
         than frontier models. They miss edge cases, drift from long instructions, and handle
-        multi-step tool use less reliably. In my testing: [[FILL: two or three specific failures
-        and what you changed]].
+        multi-step tool use less reliably. My clearest failure was operational. A profile I had
+        defined returned: "The gateway does not serve profile 'clients'." A profile on disk is
+        not a profile in service, so I now check what the gateway is serving before I rely on
+        one. Reasoning failures: [[FILL: one or two, and what you changed]].
       - >
         **Speed.** A batch that a hosted model finishes in seconds takes minutes. Long contexts
         slow it further.
