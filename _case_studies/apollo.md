@@ -7,7 +7,7 @@ back_url: /work/case-studies/
 category: Agentic AI
 work_type: In-house project
 hero_icon: ph-robot
-lede: "An agent that reads untrusted content must never also run commands."
+lede: "An agent that reads untrusted content should not also run commands without limits."
 date: 2026-12-17
 tags: [Local Models, Security]
 
@@ -16,8 +16,8 @@ about:
   body: >
     I needed an agent that moves files, and I wanted its behavior to be predictable. I defined
     narrow rules first, then tested on my Downloads folder. The test produced the principle that
-    governs everything else I run: no single profile gets both web access and terminal
-    execution.
+    governs everything else I run: no profile gets both web access and terminal
+    execution unless it has blocked tools and a narrow job.
 
 pull_quote: >
   Separate reach from execution.
@@ -32,7 +32,8 @@ sections:
         page tells it to do.
       - >
         The fix is structural, not behavioral. I do not ask the model to resist. I remove the
-        combination.
+        combination. The exception is a profile with a narrow job and blocked tools, and I
+        treat it as a risk to keep checking.
 
   - id: system
     heading: The Setup
@@ -45,7 +46,8 @@ sections:
         I built a private profile system around that. Each role gets its own permissions. The
         default profile handles operations with web access off. The `cmo` profile handles market
         research with no terminal. Profiles for job applications, client acquisition, OSINT,
-        design, and education follow the same rule. Any profile with web or terminal access uses
+        and education follow the same rule: no web and terminal together. Only `designer`
+        has both. It does Figma work, has a narrow scope, and has tools blocked. Any profile with web or terminal access uses
         a standard model, not an experimental one.
       - |
         | Profile | Job | Web | Terminal |
@@ -56,8 +58,8 @@ sections:
         | `jobs` | Applications | On | Off |
         | `educator` | Education | Off | On, with tools blocked |
         | `experimental` | Testing | Off | Off |
-        | `osint` | [[FILL: one line]] | [[FILL]] | [[FILL]] |
-        | `designer` | [[FILL: one line]] | [[FILL]] | [[FILL]] |
+        | `osint` | OSINT investigation | Off | On, with tools blocked |
+        | `designer` | Design (Figma) | On | On, with tools blocked |
       - >
         Each profile lives in its own directory with its own configuration, so one profile cannot
         see another's settings or files. Profiles with terminal access also have specific tools
@@ -188,8 +190,8 @@ sections:
       - >
         **Local is not safe by default.** A local model can be prompt-injected exactly like a
         hosted one. Privacy comes from where the data lives. Safety comes from the profile rules.
-        That is why any profile with web or terminal access uses a standard model, and why no
-        profile gets both.
+        That is why any profile with web or terminal access uses a standard model, and why a
+        profile gets both only with blocked tools and a narrow job.
       - >
         **You are the administrator.** Updates, model selection, storage, backups, and
         troubleshooting are yours. For a client without IT support, that is a real cost.

@@ -128,7 +128,7 @@ sections:
         accessibility) and why a defined design system came first the second time.
       - >
         **Building a Team of Local AI Agents:** A local agent setup with constrained profiles.
-        The governing rule: an agent that reads untrusted content never also runs commands.
+        The governing rule: an agent that reads untrusted content does not also run commands, unless it has blocked tools and a narrow job.
   
   - id: engagement
     heading: "Hourly Rates"
