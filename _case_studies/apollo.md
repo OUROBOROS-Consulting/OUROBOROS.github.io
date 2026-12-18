@@ -67,15 +67,18 @@ sections:
         The first test was file movement. I pointed the agent at my Downloads folder with explicit
         rules, then checked every move. It behaved as specified.
       - >
-        The second test was LinkedIn pruning. I had 900 connections and a target of 500. I
+        The second test was LinkedIn pruning. I had 936 connections and a target of 500. I
         exported the connection list to a local CSV, so no web content entered the agent's
-        context. The agent worked in batches of 50 and marked each row Keep, Delete, or Unsure.
+        context. The whole job ran on a private AI setup: a local model on my own machine. No
+        connection data (names, employers, titles) was sent to a cloud-based API. The agent worked in batches of 50 and marked each row Keep, Delete, or Unsure.
         The rules were explicit: potential clients in regulated industries stay, students go,
         and senior people and anyone at a company I would want to work for are never deleted. I
         reviewed every batch before anything changed.
       - >
-        Result: [[FILL: final count]] connections kept, [[FILL: n]] marked Unsure for manual
-        review, and [[FILL: n]] errors caught when I checked the agent's marks against the rules.
+        Result: 936 connections down to 800. I did not reach the target of 500. The rules were
+        deliberately conservative (I never delete senior people or anyone at a company I would
+        want to work for), and I would rather undershoot than delete a contact in error. A list
+        of this kind is personal data about other people. It never left my machine.
 
   - id: usage
     heading: Thirty Days of Use
@@ -163,7 +166,11 @@ sections:
         multi-step tool use less reliably. My clearest failure was operational. A profile I had
         defined returned: "The gateway does not serve profile 'clients'." A profile on disk is
         not a profile in service, so I now check what the gateway is serving before I rely on
-        one. Reasoning failures: [[FILL: one or two, and what you changed]].
+        one. A reasoning failure: when
+        something does not work, Hermes gives up quickly and switches to a different approach,
+        instead of troubleshooting the approach I asked for. A hosted frontier model usually
+        persists longer. I now name the method in the instruction, and I tell the agent to report
+        the error and stop rather than substitute another route.
       - >
         **Speed.** A batch that a hosted model finishes in seconds takes minutes. Long contexts
         slow it further.
@@ -187,6 +194,9 @@ sections:
         The useful question is not "Can AI do this?" It is "Given that I allow only these
         permissions, what result can I guarantee?" A constrained agent gives you a provable
         answer. An unconstrained one gives you a demo.
+      - >
+        The pruning job is the point. It handled a list of real people's names and employers
+        without any of it reaching a cloud service. That is what a private AI setup buys you.
       - >
         This is the setup I help clients build: narrow roles, no combined reach and execution,
         and a human reviewing the output before it matters.
