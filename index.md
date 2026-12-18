@@ -34,4 +34,6 @@ stats:
     - value: "2"
       # icon: "ph ph-fill ph-medal"
       note: "HHS awards from the HHS CIO"
+    - value: "4"
+      note: "Clients"
 ---

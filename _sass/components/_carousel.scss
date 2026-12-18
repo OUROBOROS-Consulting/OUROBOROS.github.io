@@ -49,7 +49,32 @@
 }
 
 /* Carousel controls - consolidated */
-.carousel-btn,
+.carousel-btn {
+    box-sizing: border-box;
+    display: inline-grid;
+    place-items: center;
+    padding: var(--sem-spacing-sm) var(--sem-spacing-sm);
+    border: var(--site-border-width) solid transparent;
+    border-radius: var(--sem-shape-none);
+    background-color: var(--sem-color-surface);
+    border-color: var(--p-color-ink-light);
+    color: var(--p-color-ink-light);
+    font-size: var(--site-nav-icon-size);
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+
+    &:hover {
+      border-color: var(--p-void-900);
+      background-color: var(--p-color-ink-light);
+      color: var(--p-void-900);
+
+      i {
+        color: var(--sem-color-surface);
+      }
+    }
+  }
+
 .carousel-dot {
   display: inline-grid;
   place-items: center;
@@ -67,12 +92,6 @@
     outline: var(--site-focus-ring-width-thin) solid var(--site-focus-ring-color);
     outline-offset: var(--site-focus-ring-offset);
   }
-}
-
-.carousel-btn {
-  width: var(--site-carousel-control-size);
-  height: var(--site-carousel-control-size);
-  border-radius: var(--site-card-radius);
 }
 
 // The button is a 24px touch target; the visible dot is its ::before.
