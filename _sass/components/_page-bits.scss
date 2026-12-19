@@ -1,0 +1,50 @@
+// ── Small page elements that had lost their styles ───────────────────────
+
+// Group heading row on collection pages (grouped-content-list.html)
+.band-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sem-spacing-md);
+  padding-block: var(--sem-spacing-lg) var(--sem-spacing-sm);
+  border-bottom: var(--site-border-width) solid var(--sem-color-outline);
+  margin-block-end: var(--sem-spacing-lg);
+
+  &--compact {
+    padding-block-start: var(--sem-spacing-md);
+  }
+}
+
+.band-heading {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--sem-typescale-headline-small-size);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.band-count {
+  font-family: var(--font-mono);
+  font-size: var(--sem-typescale-label-small-size);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--sem-color-on-surface-variant);
+}
+
+.feed-blurb {
+  max-width: 68ch;
+  color: var(--sem-color-on-surface-variant);
+}
+
+.error-lede {
+  max-width: 60ch;
+  font-size: 1.333rem;
+  line-height: 1.6;
+}
+
+.psa-embed-fallback {
+  padding: var(--sem-spacing-md);
+  border-left: var(--site-border-width-emphasis) solid var(--sem-color-primary);
+  background-color: var(--sem-color-surface-variant);
+  font-size: 1rem;
+}
