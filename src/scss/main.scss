@@ -29,8 +29,12 @@ html {
   }
 }
 
+html {
+  background: var(--p-void-900); // matches body, so margins never show a lighter page color
+}
+
 body {
-  margin: var(--sem-spacing-xl) auto;
+  margin: var(--sem-spacing-xl) auto 0; // no bottom margin: the footer ends the page
   background: var(--p-void-900);
   color: var(--p-color-ink-palantir-light);
   font-family: var(--font-sans);
