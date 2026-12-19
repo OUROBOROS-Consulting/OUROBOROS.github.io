@@ -118,13 +118,13 @@ a.skip-link:hover {
   text-decoration: none;
   font-weight: 600;
   border-radius: 0;
-  box-shadow: 0 0 0 2px var(--sem-focus-ring-color); /* Use semantic focus color */
+  box-shadow: 0 0 0 2px var(--site-focus-ring-color); /* Use semantic focus color */
 }
 
   /* Ensure all interactive elements have a visible focus state */
 a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:hover, :focus-visible) {
   color: var(--sem-color-primary); /* Use semantic color */
-  outline: var(--sem-focus-ring-width-thin) solid var(--sem-focus-ring-color);
+  outline: var(--site-focus-ring-width-thin) solid var(--site-focus-ring-color);
 }
 
 /*

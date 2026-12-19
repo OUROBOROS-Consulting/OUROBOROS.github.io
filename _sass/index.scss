@@ -7,6 +7,7 @@
 @forward "primitives/shadows";
 @forward "primitives/colors";
 @forward "primitives/typography";
+@forward "primitives/motion";
 @forward "semantic-tokens";
 
 @forward "themes/dark";
@@ -24,11 +25,13 @@
 @forward "components/carousel";
 @forward "components/cta";
 @forward "components/footer";
+@forward "components/faq";
 @forward "components/flow";
 @forward "components/hero";
 @forward "components/hours";
 @forward "components/newsletter";
 @forward "components/progress-bar";
+@forward "components/reveal";
 
 @forward "components/layout";
 @forward "components/nav";
