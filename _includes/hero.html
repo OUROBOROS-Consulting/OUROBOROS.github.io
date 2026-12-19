@@ -24,10 +24,19 @@
 {% assign auto = '/assets/images/hero/' | append: key | append: '.jpg' %}
 {% assign auto_file = site.static_files | where: 'path', auto | first %}
 
+{%- comment -%} Parent fallback: a page with no art of its own inherits its section's (via back_url). {%- endcomment -%}
+{% if page.back_url %}
+  {% assign parent_key = page.back_url | split: '/' | join: ' ' | strip | replace: ' ', '-' %}
+  {% assign parent_path = '/assets/images/hero/' | append: parent_key | append: '.jpg' %}
+  {% assign parent_file = site.static_files | where: 'path', parent_path | first %}
+{% endif %}
+
 {% if page.hero_image %}
   {% assign img_src = page.hero_image %}
 {% elsif auto_file %}
   {% assign img_src = auto %}
+{% elsif parent_file %}
+  {% assign img_src = parent_path %}
 {% else %}
   {% assign img_src = art | prepend: '/assets/images/' %}
 {% endif %}
