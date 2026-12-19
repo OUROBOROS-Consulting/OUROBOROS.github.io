@@ -125,10 +125,14 @@ a.skip-link:hover {
   box-shadow: 0 0 0 2px var(--site-focus-ring-color); /* Use semantic focus color */
 }
 
-  /* Ensure all interactive elements have a visible focus state */
+/* Hover changes color only. The focus ring appears for keyboard focus. */
 a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:hover, :focus-visible) {
-  color: var(--sem-color-primary); /* Use semantic color */
+  color: var(--sem-color-primary);
+}
+
+a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):focus-visible {
   outline: var(--site-focus-ring-width-thin) solid var(--site-focus-ring-color);
+  outline-offset: var(--site-focus-ring-offset);
 }
 
 /*

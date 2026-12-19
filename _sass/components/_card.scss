@@ -113,8 +113,8 @@
   display: inline-flex;
   align-items: center;
   gap: var(--sem-spacing-xs);
+  align-self: flex-start;
   margin-top: auto;
-  padding-top: var(--sem-spacing-lg);
   color: var(--sem-color-primary);
   font-family: var(--font-mono);
   font-size: var(--sem-typescale-label-small-size);
