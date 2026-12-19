@@ -1,0 +1,48 @@
+// ── Search results page ──────────────────────────────────────────────────
+// Markup is built by assets/js/search.js.
+
+.search-page-result {
+  display: block;
+  margin-block-end: var(--sem-spacing-md);
+  border: var(--site-border-width) solid var(--sem-color-outline);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color var(--site-motion-interaction-duration) var(--site-motion-easing-standard);
+
+  &:hover,
+  &:focus-visible {
+    border-color: var(--sem-color-primary);
+  }
+}
+
+.search-page-result__interior {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sem-spacing-xs);
+  padding: var(--sem-spacing-md) var(--sem-spacing-lg);
+}
+
+.search-result__type {
+  font-family: var(--font-mono);
+  font-size: var(--sem-typescale-label-small-size);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--sem-color-primary);
+}
+
+.search-result__title {
+  font-size: var(--sem-typescale-headline-small-size);
+  font-weight: 900;
+  color: var(--sem-color-text-primary);
+}
+
+.search-result__desc {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--sem-color-on-surface-variant);
+}
+
+.search-empty {
+  font-family: var(--font-mono);
+  color: var(--sem-color-on-surface-variant);
+}

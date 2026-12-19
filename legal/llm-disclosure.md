@@ -44,15 +44,17 @@ What has never happened, and what I am committing to in writing: **sensitive cli
 
 Local is a word that gets used loosely. Here is the specific arrangement, so you can check it against anything you know about how these systems work.
 
-The local model runs under Ollama, bound to `127.0.0.1` on port `11434`. That address is the loopback interface. It is not a server on my network and it is not reachable from outside this machine. Three models are resident: a general-purpose model for daily work, a larger mixture-of-experts model for anything harder, and a small embedding model.
+The local model runs under Ollama, bound to `127.0.0.1` on port `11434`. That address is the loopback interface. It is not a server on my network and it is not reachable from outside this machine. I keep several models under Ollama and choose one per task: Gemma 4 and Qwen 3.5 for daily work, Qwen3 30B-A3B (a mixture-of-experts model) for anything harder, and a small embedding model. The machine is a MacBook Pro with an Apple M3 Max and 48 GB of unified memory.
 
 That last one matters more than it sounds. Search over my own notes and memory is computed by the embedding model locally, which means the index of what I know is never uploaded to build a search feature. Most tools that offer semantic search over your documents do exactly that.
+
+The agent that drives these models runs under separate profiles, each with its own permissions. No profile gets both web access and terminal execution unless it has blocked tools and a narrow job. The [Apollo case study](/work/apollo/) describes the setup, its measured speed, and where it falls short.
 
 Inference on the local model costs nothing per token and produces no network traffic. Those two facts are connected, and they are why the arrangement holds up under pressure. There is no metered API bill creating a quiet incentive to send the work somewhere cheaper.
 
 ## Where Claude helps, and where it does not {#where-claude-helps}
 
-Anthropic's Claude is a genuine part of how this practice runs. Pretending otherwise while selling AI services would be absurd. It has touched nearly every part of production on this site except the design.
+Anthropic's Claude is a genuine part of how this practice runs. Pretending otherwise while selling AI services would be absurd. An earlier version of this site was built largely with Claude Code. It was bloated, and it did not meet my security and accessibility standards, so I rebuilt most of it by hand around a design system I defined first. Today I use a coding agent for bounded tasks, such as finding redundant templates, and I review everything it produces. The [case study](/work/claudius/) covers what went wrong.
 
 What it does: takes my notes and structures them into something publishable. Holds a long argument together across a document longer than I can hold in my head at once. Finds the places where my own writing drifts from what I actually mean.
 
