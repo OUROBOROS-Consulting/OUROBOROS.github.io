@@ -14,52 +14,53 @@ description: "Answers about ouroborOS Consulting's private AI, data, design, and
 
 ### What happens on the free 20-minute AI privacy call?
 
-I will outline where your team's AI data goes.
-I will identify the main question or risk to investigate.
-I will agree on a useful next step.
-You do not need to share confidential details.
-There is no obligation to hire me.
+- I will outline where your team's AI data goes.
+- I will identify the main question or risk to investigate.
+- I will agree on a useful next step.
+- You do not need to share confidential details.
+- There is no obligation to hire me.
 
 ### What should I send through the inquiry form?
 
-Only a high-level description of the problem.
-A way to reach you.
-Formspree processes the form and forwards it by email.
-Do not send passwords, secrets, client records, or other confidential material.
-The form is not legally privileged.
-It does not create a client relationship.
+- Only a high-level description of the problem.
+- A way to reach you.
+
+Formspree processes the form and forwards it by email. Do not send passwords, secrets, client records, or other confidential material.
+
+The form is not legally privileged. It does not create a client relationship.
 
 ### What if I am not sure what service I need?
 
-Choose the closest option.
-Or select “Other / not sure.”
-The first conversation can help establish whether the work fits and what to do next.
-If it is outside my scope, I will say so.
+Choose the closest option. Or select “Other / not sure.”
+
+The first conversation can help establish whether the work fits and what to do next. If it is outside my scope, I will say so.
 
 ## Scope and limits
 
 ### What does the firm do?
 
-Private AI systems and agentic workflows.
-AI privacy and governance reviews.
-Data-quality audits.
-Custom tools for sensitive information.
-Web and graphic design are also available as separate services.
+- Private AI systems and agentic workflows.
+- AI privacy and governance reviews.
+- Data-quality audits.
+- Custom tools for sensitive information.
+- Web and graphic design are also available as separate services.
+
 [See the design services](/services/design/).
 
 ### Does “private AI” mean zero risk?
 
 No.
-Local hosting can reduce exposure to outside providers.
-But it does not remove risks from access, connected services, configuration, or human decisions.
-I explain the data path and safeguards.
-I do not promise perfect security.
+
+Local hosting can reduce exposure to outside providers. But it does not remove risks from access, connected services, configuration, or human decisions.
+
+I explain the data path and safeguards. I do not promise perfect security.
 
 ### Do you provide cybersecurity audits or legal advice?
 
 No.
-AI privacy and governance work is practical consulting.
-It is not a penetration test, security certification, or legal advice.
+
+AI privacy and governance work is practical consulting. It is not a penetration test, security certification, or legal advice.
+
 I will recommend a qualified specialist when the work calls for one.
 
 ## Pricing
@@ -81,5 +82,5 @@ The scope and cost are agreed before paid work begins.
 ### How do I get started?
 
 <a href="/intake/">Send a project inquiry</a> with a brief, non-confidential outline.
-For the free call, say what AI tools your team uses and what kind of information you need to protect.
-No examples or records needed.
+
+For the free call, say what AI tools your team uses and what kind of information you need to protect. No examples or records needed.
