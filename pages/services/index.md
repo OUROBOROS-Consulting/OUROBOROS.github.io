@@ -30,12 +30,10 @@ description: "Private AI engineering, AI privacy consulting, data audits, and cu
       <p>Additional services</p>
     </div>
     <div class="page-section-content">
-      <h2 class="text-s">Design and education</h2>
-      <p>Private AI and data integrity are the firm's priority. Web and graphic design are also available as separate services.</p>
+      <h2 class="text-s">Builds and education</h2>
+      <p>Private AI and data integrity are the firm's focus.</p>
       <ul>
         <li><a href="/services/technology/#build">Explore custom AI builds and data checks</a></li>
-        <li><a href="/services/design/">Explore web and graphic design services</a></li>
-        <li><a href="/work/design-portfolio/">View the design portfolio</a></li>
         <li><a href="/services/technology/#training">Explore AI privacy training</a></li>
       </ul>
     </div>

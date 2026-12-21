@@ -17,24 +17,34 @@ sections:
       - "**You get:** Data-flow map, tool recommendation, usable rules, and next steps."
       - "**Price:** $200–$300 per hour. No software build."
 
-  - id: setup
-    heading: "Setup"
-    intro: "A local AI assistant on your computer."
+  - id: private-ai-setup
+    heading: "Private AI Setup"
+    intro: "One private AI assistant on your own computer, set up for one named task, with written rules for its use. Prompts, files, and history stay on your machine."
     cta_url: /intake/
-    cta_label: "Book setup"
+    cta_label: "Book a free 20-minute call"
     price_cards:
-      - name: Local AI setup
-        price: "$997"
+      - name: Solo Practice
+        price: "$3,500"
         unit: fixed
-        summary: Usually 2–4 hours.
+        summary: For one-person practices that hold client-confidential data. Two weeks.
         features:
-          - "Model, engine, and assistant configured"
-          - "Documentation"
-          - "30-minute review"
+          - "Scope: name the task, list the files, classify the data"
+          - "Build: local model matched to your hardware, assistant configured"
+          - "Harden: one-folder access, web off by default, approval before any outbound action"
+          - "Test: sample documents only, outbound traffic check, hidden-instruction test"
+          - "Hand over: written rules, runbook, 60-minute training session"
+          - "30 days of email support"
         bundles:
           - { label: Added features, price: "$150 each" }
-          - { label: Ongoing support, price: "$75 per hour" }
-    note: "Web search, hosted models, and chat apps send data out. They stay off unless you ask. [How local AI works](/resources/tutorial-local-ai-assistant/)."
+          - { label: Extra support, price: "Hourly" }
+      - name: Team
+        price: "Quoted"
+        unit: after a free call
+        summary: For firms with more than one user. Scoped to your environment.
+        features:
+          - "Multiple users and shared access rules"
+          - "Scoped after a free 20-minute call"
+    note: "You provide a computer that meets the hardware spec, admin access, non-client sample documents, and about 2 hours of your time. Not included: a compliance certification, a penetration test, legal advice on your professional-responsibility obligations, or a guarantee of zero risk (local hosting does not remove every risk). Looking for a smaller setup for personal use? See [Personal setup](/services/technology/personal/)."
 
   - id: build
     heading: "Build"
