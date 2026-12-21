@@ -1,19 +1,19 @@
 - title: Private AI Setup
   category: Technology
-  lede: A local AI assistant on your computer.
-  description: Model, engine, and assistant configured, with documentation and a 30-minute review. Your data stays on your machine.
-  price: $997 fixed
-  url: /services/technology/#setup
-  link_label: Explore setup
+  lede: A private AI assistant for your practice.
+  description: One assistant on your own computer, set up for one task, hardened and tested, with written rules and a training session. Client data stays on your machine.
+  price: $3,500 fixed
+  url: /services/technology/#private-ai-setup
+  link_label: Explore Private AI Setup
 
-- title: Private AI Setup
+- title: Personal AI Setup
   category: Technology
   lede: A local AI assistant on your computer.
-  description: Model, engine, and assistant configured, with documentation and a 30-minute review. Your data stays on your machine.
-  price: $3500 fixed
-  url: /services/technology/#setup
-  link_label: Explore setup
-  
+  description: Model, engine, and assistant configured, with documentation and a 30-minute review. For personal use.
+  price: $997 fixed
+  url: /services/technology/personal/
+  link_label: Explore personal setup
+
 - title: AI Privacy Review
   category: Technology
   lede: See where your data goes.

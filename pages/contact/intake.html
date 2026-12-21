@@ -70,13 +70,6 @@ hide_cta: true
             </span>
           </label>
           <label class="service-card">
-            <input type="radio" name="service_type" value="design" required>
-            <span class="service-card-inner">
-              <span class="service-card-title">Design</span>
-              <span class="service-card-desc">Profiles, logos, and websites.</span>
-            </span>
-          </label>
-          <label class="service-card">
             <input type="radio" name="service_type" value="not_sure" required>
             <span class="service-card-inner">
               <span class="service-card-title">Not sure</span>
@@ -105,6 +98,26 @@ hide_cta: true
         <div class="field-group">
           <label for="org">Organization <span class="intake-optional">Optional</span></label>
           <input id="org" name="organization" type="text" autocomplete="organization">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field-group">
+          <label for="users">Number of users <span class="intake-optional">Optional</span></label>
+          <input id="users" name="number_of_users" type="number" min="1" inputmode="numeric">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field-group">
+          <label for="data-type">Type of confidential data <span class="intake-optional">Optional</span></label>
+          <input id="data-type" name="confidential_data_type" type="text"
+            placeholder="Category only, such as client files or patient records. No details.">
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field-group">
+          <label for="computer">Computer in use <span class="intake-optional">Optional</span></label>
+          <input id="computer" name="computer_in_use" type="text"
+            placeholder="Make, model, and memory, such as MacBook Pro, 32 GB">
         </div>
       </div>
       <div class="field-row">

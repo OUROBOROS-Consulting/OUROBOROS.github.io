@@ -2,16 +2,16 @@
 layout: home
 show_banner: true
 title: null
-description: "Private AI engineer and AI privacy consultant. Local LLMs, AI governance, and data audits for organizations that cannot afford a leak."
+description: "Private AI for firms and solo practices that hold confidential client data. Local assistants, AI governance, and data audits for professionals who cannot afford a leak."
 
 # Hero
-name_line1: Where does your data go in AI?
+name_line1: Your client data should not leave your office.
 name_line2:
-eyebrow: PRIVATE AI FOR CONFIDENTIAL DATA
+eyebrow: PRIVATE AI FOR FIRMS AND SOLO PRACTICES
 tagline_1: >
-  I help teams that handle patient, client, research, or financial data use AI quickly while lowering the risk of a leak.
+  I set up private AI for firms and solo practices that hold confidential client data (attorneys, CPAs, clinicians, advisors, investigators). You get AI speed while lowering the risk of a leak.
 tagline_2: >
-  Locally hosted AI, agentic workflows, and data audits for organizations that handle confidential information.
+  Start with the free AI Hazards Assessment. Then book a free 20-minute AI privacy call.
 
 cta_label: Free AI Hazards Assessment
 cta_icon: ph ph-fill ph-arrow-fat-line-right
@@ -19,7 +19,7 @@ cta_url: https://stamenos.gumroad.com/l/ai-hazards?wanted=true
 
 # Sign up for our newsletter
 cta2_label: See private AI options
-cta2_url: /services/technology/#build
+cta2_url: /services/technology/#private-ai-setup
 
 about_heading: Proof in the numbers
 
