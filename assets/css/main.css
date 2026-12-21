@@ -72,6 +72,10 @@
   --p-color-error-dark: #E5646E;
   --p-color-on-error-light: #FFFFFF;
   --p-color-on-error-dark: #000000;
+  --p-color-error-container-light: #F9DEDC;
+  --p-color-on-error-container-light: #410E0B;
+  --p-color-error-container-dark: #5C1A1D;
+  --p-color-on-error-container-dark: #F9DEDC;
   /* ── Void Palette (UI) ────────────────────────────────────────────── */
   --p-void-900: #000000;
   --p-void-800: #0B1426;
@@ -460,6 +464,162 @@
   --md-sys-typeface-weight-regular: 400;
 }
 
+/*
+ Copyright 2016 Google Inc. All rights reserved.
+
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+
+     http://www.apache.org/licenses/LICENSE-2.0
+
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+*/
+:root {
+  /* Emphasized decelerate easing (out) */
+  --sem-motion-easing-emphasized-decelerate-x0: 0.05000000074505806;
+  --sem-motion-easing-emphasized-decelerate-y0: 0.699999988079071;
+  --sem-motion-easing-emphasized-decelerate-x1: 0.10000000149011612;
+  --sem-motion-easing-emphasized-decelerate-y1: 1;
+  /* Emphasized accelerate easing (in) */
+  --sem-motion-easing-emphasized-accelerate-x0: 0.30000001192092896;
+  --sem-motion-easing-emphasized-accelerate-y0: 0;
+  --sem-motion-easing-emphasized-accelerate-x1: 0.800000011920929;
+  --sem-motion-easing-emphasized-accelerate-y1: 0.15000000596046448;
+  /* Standard decelerate easing (out) */
+  --sem-motion-easing-standard-decelerate-x0: 0;
+  --sem-motion-easing-standard-decelerate-y0: 0;
+  --sem-motion-easing-standard-decelerate-x1: 0;
+  --sem-motion-easing-standard-decelerate-y1: 1;
+  /* Standard accelerate easing (in) */
+  --sem-motion-easing-standard-accelerate-x0: 0.30000001192092896;
+  --sem-motion-easing-standard-accelerate-y0: 0;
+  --sem-motion-easing-standard-accelerate-x1: 1;
+  --sem-motion-easing-standard-accelerate-y1: 1;
+  /* Duration */
+  --sem-motion-duration-extra-long4: 1000ms;
+  --sem-motion-duration-extra-long3: 900ms;
+  --sem-motion-duration-extra-long2: 800ms;
+  --sem-motion-duration-extra-long1: 700ms;
+  --sem-motion-duration-long4: 600ms;
+  --sem-motion-duration-long3: 550ms;
+  --sem-motion-duration-long2: 500ms;
+  --sem-motion-duration-long1: 450ms;
+  --sem-motion-duration-medium4: 400ms;
+  --sem-motion-duration-medium3: 350ms;
+  --sem-motion-duration-medium2: 300ms;
+  --sem-motion-duration-medium1: 250ms;
+  --sem-motion-duration-short4: 200ms;
+  --sem-motion-duration-short3: 150ms;
+  --sem-motion-duration-short2: 100ms;
+  --sem-motion-duration-short1: 50ms;
+  /* Standard easing (in and out) */
+  --sem-motion-easing-standard-x0: 0.20000000298023224;
+  --sem-motion-easing-standard-y0: 0;
+  --sem-motion-easing-standard-x1: 0;
+  --sem-motion-easing-standard-y1: 1;
+  /* Linear easing */
+  --sem-motion-easing-linear-x0: 0;
+  --sem-motion-easing-linear-y0: 0;
+  --sem-motion-easing-linear-x1: 1;
+  --sem-motion-easing-linear-y1: 1;
+  /* Emphasized */
+  --sem-motion-easing-emphasized-x0: 0.20000000298023224;
+  --sem-motion-easing-emphasized-y0: 0;
+  --sem-motion-easing-emphasized-x1: 0;
+  --sem-motion-easing-emphasized-y1: 1;
+  /* Motion path */
+  --sem-motion-path-standard-path: 1;
+}
+
+.duration-50 {
+  transition-duration: var(--sem-motion-duration-short1);
+}
+
+.duration-100 {
+  transition-duration: var(--sem-motion-duration-short2);
+}
+
+.duration-150 {
+  transition-duration: var(--sem-motion-duration-short3);
+}
+
+.duration-200 {
+  transition-duration: var(--sem-motion-duration-short4);
+}
+
+.duration-250 {
+  transition-duration: var(--sem-motion-duration-medium1);
+}
+
+.duration-300 {
+  transition-duration: var(--sem-motion-duration-medium2);
+}
+
+.duration-350 {
+  transition-duration: var(--sem-motion-duration-medium3);
+}
+
+.duration-400 {
+  transition-duration: var(--sem-motion-duration-medium4);
+}
+
+.duration-450 {
+  transition-duration: var(--sem-motion-duration-long1);
+}
+
+.duration-500 {
+  transition-duration: var(--sem-motion-duration-long2);
+}
+
+.duration-550 {
+  transition-duration: var(--sem-motion-duration-long3);
+}
+
+.duration-600 {
+  transition-duration: var(--sem-motion-duration-long4);
+}
+
+.duration-700 {
+  transition-duration: var(--sem-motion-duration-extra-long1);
+}
+
+.duration-800 {
+  transition-duration: var(--sem-motion-duration-extra-long2);
+}
+
+.duration-900 {
+  transition-duration: var(--sem-motion-duration-extra-long3);
+}
+
+.duration-1000 {
+  transition-duration: var(--sem-motion-duration-extra-long4);
+}
+
+.easing-standard {
+  transition-timing-function: cubic-bezier(var(--sem-motion-easing-standard-x0), var(--sem-motion-easing-standard-y0), var(--sem-motion-easing-standard-x1), var(--sem-motion-easing-standard-y1));
+}
+
+.easing-linear {
+  transition-timing-function: cubic-bezier(var(--sem-motion-easing-linear-x0), var(--sem-motion-easing-linear-y0), var(--sem-motion-easing-linear-x1), var(--sem-motion-easing-linear-y1));
+}
+
+.easing-standard-accelerate {
+  transition-timing-function: cubic-bezier(var(--sem-motion-easing-standard-accelerate-x0), var(--sem-motion-easing-standard-accelerate-y0), var(--sem-motion-easing-standard-accelerate-x1), var(--sem-motion-easing-standard-accelerate-y1));
+}
+
+.easing-standard-decelerate {
+  transition-timing-function: cubic-bezier(var(--sem-motion-easing-standard-decelerate-x0), var(--sem-motion-easing-standard-decelerate-y0), var(--sem-motion-easing-standard-decelerate-x1), var(--sem-motion-easing-standard-decelerate-y1));
+}
+
+.easing-emphasized {
+  transition-timing-function: cubic-bezier(var(--sem-motion-easing-emphasized-x0), var(--sem-motion-easing-emphasized-y0), var(--sem-motion-easing-emphasized-x1), var(--sem-motion-easing-emphasized-y1));
+}
+
 :root {
   /* ── Spacing ───────────────────────────────────────────────────────────── */
   --sem-spacing-xs: var(--p-space-50);
@@ -489,6 +649,8 @@
   --site-card-elevation: var(--sem-shadow-2);
   --site-card-hover-distance: var(--sem-spacing-sm);
   /* ── Focus & Interaction ───────────────────────────────────────────────── */
+  --site-card-icon-size: 2rem;
+  --site-nav-link-hover-color: var(--sem-color-primary);
   --site-focus-ring-width: var(--sem-spacing-sm);
   --site-focus-ring-width-thin: var(--sem-spacing-xs);
   --site-focus-ring-offset: var(--sem-spacing-sm);
@@ -583,23 +745,23 @@
   /* Surface tint color */
   --sem-color-surface-tint-color: var(--sem-color-primary);
   /* On error container */
-  --sem-color-on-error-container: var(--md-sys-palette-error80);
+  --sem-color-on-error-container: var(--p-color-on-error-container-dark);
   /* On error */
-  --sem-color-on-error: var(--md-sys-palette-error20);
+  --sem-color-on-error: var(--p-color-on-error-dark);
   /* Error container */
-  --sem-color-error-container: var(--md-sys-palette-error30);
+  --sem-color-error-container: var(--p-color-error-container-dark);
   /* On tertiary container */
   --sem-color-on-tertiary-container: var(--p-forensic-100);
   /* On tertiary */
   --sem-color-on-tertiary: var(--p-void-900);
   /* Tertiary container */
-  --sem-color-tertiary-container: var(--p-ember-amber-900);
+  --sem-color-tertiary-container: var(--p-ember-gold-900);
   /* Tertiary */
-  --sem-color-tertiary: var(--p-ember-amber-500);
+  --sem-color-tertiary: var(--p-ember-gold-500);
   /* Shadow */
-  --sem-color-shadow: var(--md-sys-palette-neutral0);
+  --sem-color-shadow: var(--p-void-900);
   /* Error */
-  --sem-color-error: var(--md-sys-palette-error80);
+  --sem-color-error: var(--p-color-error-dark);
   /* Outline */
   /* On background */
   --sem-color-on-background: var(--p-forensic-100);
@@ -661,14 +823,14 @@
   --sem-color-surface-tint: var(--sem-color-primary);
   --sem-color-surface-tint-color: var(--sem-color-primary);
   /* Error */
-  --sem-color-error: var(--md-sys-palette-error40);
-  --sem-color-on-error: var(--md-sys-palette-error100);
-  --sem-color-error-container: var(--md-sys-palette-error90);
-  --sem-color-on-error-container: var(--md-sys-palette-error10);
+  --sem-color-error: var(--p-color-error-light);
+  --sem-color-on-error: var(--p-color-on-error-light);
+  --sem-color-error-container: var(--p-color-error-container-light);
+  --sem-color-on-error-container: var(--p-color-on-error-container-light);
   /* Tertiary */
-  --sem-color-tertiary: var(--p-ember-amber-900);
+  --sem-color-tertiary: var(--p-ember-gold-900);
   --sem-color-on-tertiary: var(--p-forensic-100);
-  --sem-color-tertiary-container: var(--p-ember-amber-300);
+  --sem-color-tertiary-container: var(--p-ember-gold-300);
   --sem-color-on-tertiary-container: var(--p-void-900);
   /* Secondary */
   --sem-color-secondary: var(--p-ember-gold-800);
@@ -691,7 +853,7 @@
   --sem-color-inverse-surface: var(--p-forensic-700);
   --sem-color-inverse-on-surface: var(--p-forensic-100);
   /* Outline and shadow */
-  --sem-color-shadow: var(--md-sys-palette-neutral0);
+  --sem-color-shadow: var(--p-void-900);
   /* Text */
   --sem-color-text-primary: var(--p-color-ink-dark);
   --sem-color-text-secondary: var(--p-color-ink-palantir-dark);
@@ -705,14 +867,14 @@
     --sem-color-surface-tint: var(--sem-color-primary);
     --sem-color-surface-tint-color: var(--sem-color-primary);
     /* Error */
-    --sem-color-error: var(--md-sys-palette-error40);
-    --sem-color-on-error: var(--md-sys-palette-error100);
-    --sem-color-error-container: var(--md-sys-palette-error90);
-    --sem-color-on-error-container: var(--md-sys-palette-error10);
+    --sem-color-error: var(--p-color-error-light);
+    --sem-color-on-error: var(--p-color-on-error-light);
+    --sem-color-error-container: var(--p-color-error-container-light);
+    --sem-color-on-error-container: var(--p-color-on-error-container-light);
     /* Tertiary */
-    --sem-color-tertiary: var(--p-ember-amber-900);
+    --sem-color-tertiary: var(--p-ember-gold-900);
     --sem-color-on-tertiary: var(--p-forensic-100);
-    --sem-color-tertiary-container: var(--p-ember-amber-300);
+    --sem-color-tertiary-container: var(--p-ember-gold-300);
     --sem-color-on-tertiary-container: var(--p-void-900);
     /* Secondary */
     --sem-color-secondary: var(--p-ember-gold-800);
@@ -735,7 +897,7 @@
     --sem-color-inverse-surface: var(--p-forensic-700);
     --sem-color-inverse-on-surface: var(--p-forensic-100);
     /* Outline and shadow */
-    --sem-color-shadow: var(--md-sys-palette-neutral0);
+    --sem-color-shadow: var(--p-void-900);
     /* Text */
     --sem-color-text-primary: var(--p-color-ink-dark);
     --sem-color-text-secondary: var(--p-color-ink-palantir-dark);
@@ -1897,8 +2059,8 @@ samp {
   display: inline-flex;
   align-items: center;
   gap: var(--sem-spacing-xs);
+  align-self: flex-start;
   margin-top: auto;
-  padding-top: var(--sem-spacing-lg);
   color: var(--sem-color-primary);
   font-family: var(--font-mono);
   font-size: var(--sem-typescale-label-small-size);
@@ -2722,7 +2884,7 @@ samp {
   align-items: flex-start;
   gap: var(--sem-spacing-xs);
   text-align: left;
-  font-size: var(--sem-typescale-body);
+  font-size: var(--sem-typescale-body-small-size);
 }
 
 .c-footer__copy {
@@ -2781,6 +2943,97 @@ samp {
     row-gap: var(--sem-spacing-lg);
   }
 }
+.c-article__body :is(p, li, dd, blockquote),
+.post-body :is(p, li, dd, blockquote),
+.page-body > :is(p, ul, ol, blockquote) {
+  font-size: 1.333rem;
+  line-height: 1.6;
+}
+
+.c-article__body .faq-list,
+.post-body .faq-list {
+  margin-block: 1.5rem 2rem;
+  border-block: 1px solid var(--sem-color-primary);
+}
+
+.c-article__body .faq-item + .faq-item,
+.post-body .faq-item + .faq-item {
+  border-top: 1px solid var(--sem-color-primary);
+}
+
+.c-article__body .faq-item > summary,
+.post-body .faq-item > summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1rem;
+  list-style: none;
+  cursor: pointer;
+}
+
+.c-article__body .faq-item > summary::-webkit-details-marker,
+.post-body .faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+
+.c-article__body .faq-toggle-icon,
+.post-body .faq-toggle-icon {
+  flex: 0 0 auto;
+  color: var(--sem-color-primary);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.c-article__body .faq-item > summary h3,
+.post-body .faq-item > summary h3 {
+  margin: 0;
+  font-size: var(--sem-typescale-headline-small-size);
+  font-weight: 900;
+}
+
+.c-article__body .faq-item > summary:focus-visible,
+.post-body .faq-item > summary:focus-visible,
+.c-article__body .faq-expand-all:focus-visible,
+.post-body .faq-expand-all:focus-visible {
+  outline: var(--site-focus-ring-width-thin) solid var(--site-focus-ring-color);
+  outline-offset: var(--site-focus-ring-offset);
+}
+
+.c-article__body .faq-answer,
+.post-body .faq-answer {
+  padding: 0 2.5rem 1rem 2.5rem;
+}
+
+.c-article__body .faq-answer > :first-child,
+.post-body .faq-answer > :first-child {
+  margin-top: 0;
+}
+
+.c-article__body .faq-expand-all,
+.post-body .faq-expand-all {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: var(--site-button-min-height);
+  padding: var(--sem-spacing-sm) var(--sem-spacing-lg);
+  border: 1px solid var(--sem-color-primary);
+  border-radius: var(--p-radius-0);
+  background-color: var(--sem-color-surface);
+  color: var(--sem-color-primary);
+  font-family: var(--font-mono);
+  font-weight: var(--md-sys-typeface-weight-medium);
+  font-size: var(--sem-typescale-label-large-size);
+  line-height: var(--sem-typescale-label-large-line-height);
+  cursor: pointer;
+  transition: background-color var(--site-motion-interaction-duration) var(--site-motion-easing-standard);
+}
+.c-article__body .faq-expand-all:hover,
+.post-body .faq-expand-all:hover {
+  background-color: var(--sem-color-primary);
+  color: var(--sem-color-on-primary);
+}
+
 .private-ai-flow {
   margin-block: var(--sem-spacing-xl);
 }
@@ -3275,6 +3528,53 @@ samp {
     padding: var(--sem-spacing-md);
   }
 }
+.band-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sem-spacing-md);
+  padding-block: var(--sem-spacing-lg) var(--sem-spacing-sm);
+  border-bottom: var(--site-border-width) solid var(--sem-color-outline);
+  margin-block-end: var(--sem-spacing-lg);
+}
+.band-header--compact {
+  padding-block-start: var(--sem-spacing-md);
+}
+
+.band-heading {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--sem-typescale-headline-small-size);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.band-count {
+  font-family: var(--font-mono);
+  font-size: var(--sem-typescale-label-small-size);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--sem-color-on-surface-variant);
+}
+
+.feed-blurb {
+  max-width: 68ch;
+  color: var(--sem-color-on-surface-variant);
+}
+
+.error-lede {
+  max-width: 60ch;
+  font-size: 1.333rem;
+  line-height: 1.6;
+}
+
+.psa-embed-fallback {
+  padding: var(--sem-spacing-md);
+  border-left: var(--site-border-width-emphasis) solid var(--sem-color-primary);
+  background-color: var(--sem-color-surface-variant);
+  font-size: 1rem;
+}
+
 .progress-bar-horizontal {
   position: fixed;
   left: 0;
@@ -3323,6 +3623,73 @@ samp {
   right: 0;
   left: auto;
   transform-origin: center top;
+}
+
+html.motion-enhanced .motion-reveal:not(.is-visible) {
+  opacity: 0;
+  translate: 0 0.75rem;
+}
+
+html.motion-enhanced .motion-reveal {
+  transition: opacity 480ms var(--site-motion-easing-standard), translate 480ms var(--site-motion-easing-standard);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+html.motion-enhanced .motion-reveal.is-visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.motion-enhanced .motion-reveal,
+  html.motion-enhanced .motion-reveal:not(.is-visible) {
+    opacity: 1;
+    translate: none;
+    transition: none;
+  }
+}
+.search-page-result {
+  display: block;
+  margin-block-end: var(--sem-spacing-md);
+  border: var(--site-border-width) solid var(--sem-color-outline);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color var(--site-motion-interaction-duration) var(--site-motion-easing-standard);
+}
+.search-page-result:hover, .search-page-result:focus-visible {
+  border-color: var(--sem-color-primary);
+}
+
+.search-page-result__interior {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sem-spacing-xs);
+  padding: var(--sem-spacing-md) var(--sem-spacing-lg);
+}
+
+.search-result__type {
+  font-family: var(--font-mono);
+  font-size: var(--sem-typescale-label-small-size);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--sem-color-primary);
+}
+
+.search-result__title {
+  font-size: var(--sem-typescale-headline-small-size);
+  font-weight: 900;
+  color: var(--sem-color-text-primary);
+}
+
+.search-result__desc {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--sem-color-on-surface-variant);
+}
+
+.search-empty {
+  font-family: var(--font-mono);
+  color: var(--sem-color-on-surface-variant);
 }
 
 /* 
@@ -4247,6 +4614,7 @@ samp {
   --font-sans: "Syne", "Inter", "DejaVu Sans", system-ui, sans-serif;
   --font-mono: "Kode Mono", monospace;
   --font-serif: var(--font-mono);
+  --font-utility: var(--font-mono);
   --body: var(--font-sans);
 }
 
@@ -4266,8 +4634,12 @@ html {
     scroll-behavior: auto;
   }
 }
+html {
+  background: var(--p-void-900);
+}
+
 body {
-  margin: var(--sem-spacing-xl) auto;
+  margin: var(--sem-spacing-xl) auto 0;
   background: var(--p-void-900);
   color: var(--p-color-ink-palantir-light);
   font-family: var(--font-sans);
@@ -4350,13 +4722,17 @@ a.skip-link:hover {
   text-decoration: none;
   font-weight: 600;
   border-radius: 0;
-  box-shadow: 0 0 0 2px var(--sem-focus-ring-color); /* Use semantic focus color */
+  box-shadow: 0 0 0 2px var(--site-focus-ring-color); /* Use semantic focus color */
 }
 
-/* Ensure all interactive elements have a visible focus state */
+/* Hover changes color only. The focus ring appears for keyboard focus. */
 a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):where(:hover, :focus-visible) {
-  color: var(--sem-color-primary); /* Use semantic color */
-  outline: var(--sem-focus-ring-width-thin) solid var(--sem-focus-ring-color);
+  color: var(--sem-color-primary);
+}
+
+a:not(:where(.c-btn, .skip-link, .c-nav__link, .c-nav__dropdown-link, .c-nav__action-item)):focus-visible {
+  outline: var(--site-focus-ring-width-thin) solid var(--site-focus-ring-color);
+  outline-offset: var(--site-focus-ring-offset);
 }
 
 /*

@@ -8,8 +8,7 @@ permalink: /disclaimer/
 back_url: /about/
 lede: >
   What this firm is, and what it is not. The limits below are not fine print.
-  They are how you know where the edges are. A firm that names its edges
-  is one you can trust inside them.
+  A firm that names its boundaries is one you can trust.
 ---
 
 A firm that serves people who have been failed by institutions owes them clarity about its own limits. Here are mine.

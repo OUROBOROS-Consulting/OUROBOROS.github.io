@@ -44,18 +44,32 @@
           aria-label="GitHub"><i class="ph-fill ph-github-logo" aria-hidden="true"></i></a>
         <a href="{{ site.linkedin_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
           aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo" aria-hidden="true"></i></a>
+
+        <!-- Instagram Link -->
+        {% if site.instagram_url %}
         <a href="{{ site.instagram_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
           aria-label="Instagram"><i class="ph-fill ph-instagram-logo" aria-hidden="true"></i></a>
+        {% endif %}
+
+        <!-- Threads Link -->
         {% if site.threads_url %}
         <a href="{{ site.threads_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
           aria-label="Threads"><i class="ph-fill ph-threads-logo" aria-hidden="true"></i></a>
         {% endif %}
+
+        <!-- X Link -->
         {% if site.x_url %}
         <a href="{{ site.x_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
           aria-label="X"><i class="ph-fill ph-x-logo" aria-hidden="true"></i></a>
         {% endif %}
+
+        <!-- Substack Link -->
+        {% if site.substack_url %}
         <a href="{{ site.substack_url }}" target="_blank" rel="noopener noreferrer" class="c-footer__social-link"
           aria-label="ouroborOS on Substack"><i class="ph-fill ph-bookmark" aria-hidden="true"></i></a>
+        {% endif %}
+
+        <!-- Contact Link -->
         <a href="{{ '/intake' | relative_url }}" class="c-footer__social-link" aria-label="Contact"><i
             class="ph-fill ph-envelope" aria-hidden="true"></i></a>
       </nav>

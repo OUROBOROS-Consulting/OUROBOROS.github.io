@@ -36,4 +36,8 @@ stats:
       note: "HHS awards from the HHS CIO"
     - value: "4"
       note: "Clients"
+    - value: "10"
+      note: "Secure AI agents built"
+    - value: "10M+"
+      note: "Tokens saved"
 ---

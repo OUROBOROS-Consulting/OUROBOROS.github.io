@@ -1,6 +1,6 @@
 # Apostolos Stamenos
 
-Founder, OUROBOROS Consulting | AI Engineer, Designer & Consultant | Building tools that hold up under scrutiny | Ex-HHS COVID-19 data, 2 HHS awards
+Founder, ouroborOS Consulting | AI Engineer, Designer & Consultant | Building tools that hold up under scrutiny | Ex-HHS COVID-19 data, 2 HHS awards
 
 > AI can expose confidential data. The firm builds private systems that help keep it inside your walls.
 
@@ -141,4 +141,3 @@ Founder, OUROBOROS Consulting | AI Engineer, Designer & Consultant | Building to
 Research in Bayesian statistics is peer-reviewed. Write about agentic AI and privacy at [Problematic by Design](https://ouroborosconsult.substack.com). Every engagement is confidential, with plain-language reporting.
 
 ## Social
-

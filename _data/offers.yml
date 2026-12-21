@@ -1,11 +1,3 @@
-- title: AI Privacy Review
-  category: Technology
-  lede: See where your data goes.
-  description: A data-flow map, tool recommendation, and rules your team can follow. No software build.
-  price: From $200 per hour
-  url: /services/technology/#review
-  link_label: Explore the review
-
 - title: Private AI Setup
   category: Technology
   lede: A local AI assistant on your computer.
@@ -13,6 +5,22 @@
   price: $997 fixed
   url: /services/technology/#setup
   link_label: Explore setup
+
+- title: Private AI Setup
+  category: Technology
+  lede: A local AI assistant on your computer.
+  description: Model, engine, and assistant configured, with documentation and a 30-minute review. Your data stays on your machine.
+  price: $3500 fixed
+  url: /services/technology/#setup
+  link_label: Explore setup
+  
+- title: AI Privacy Review
+  category: Technology
+  lede: See where your data goes.
+  description: A data-flow map, tool recommendation, and rules your team can follow. No software build.
+  price: From $200 per hour
+  url: /services/technology/#review
+  link_label: Explore the review
 
 - title: Data Audits
   category: Data Science
