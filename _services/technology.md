@@ -36,7 +36,7 @@ sections:
           - "30 days of email support"
         bundles:
           - { label: Added features, price: "$150 each" }
-          - { label: Extra support, price: "Hourly" }
+          - { label: Extra support, price: "$250 per hour" }
       - name: Team
         price: "Quoted"
         unit: after a free call
@@ -44,7 +44,7 @@ sections:
         features:
           - "Multiple users and shared access rules"
           - "Scoped after a free 20-minute call"
-    note: "You provide a computer that meets the hardware spec, admin access, non-client sample documents, and about 2 hours of your time. Not included: a compliance certification, a penetration test, legal advice on your professional-responsibility obligations, or a guarantee of zero risk (local hosting does not remove every risk). Looking for a smaller setup for personal use? See [Personal setup](/services/technology/personal/)."
+    note: "You provide a computer that meets the hardware spec, admin access, non-client sample documents, and about 2 hours of your time. Not included: a compliance certification, a penetration test, legal advice on your professional-responsibility obligations, or a guarantee of zero risk (local hosting does not remove every risk). Want to see the method first? Read [how I build and test my own agents](/work/apollo/). Looking for a smaller setup for personal use? See [Personal setup](/services/technology/personal/)."
 
   - id: build
     heading: "Build"
