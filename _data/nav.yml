@@ -11,8 +11,6 @@
   children:
     - title: Case Studies
       url: /work/case-studies/
-    - title: Design Portfolio
-      url: /work/design-portfolio/
 
 - title: Resources
   url: /resources/
