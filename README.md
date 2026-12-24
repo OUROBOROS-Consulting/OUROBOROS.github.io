@@ -155,7 +155,7 @@ Do not redeclare design tokens in page stylesheets. Add reusable rules to
 - Use the shared `.c-grid` and `.c-stack` layout classes instead of introducing
   unprefixed alternatives such as `.grid` or `.stack`.
 - Keep page-specific names in their page namespace, such as
-  `.design-portfolio__approach`. Semantic typography classes such as
+  `.intake-section`. Semantic typography classes such as
   `.authority` and `.technical` are intentional exceptions.
 - When changing a component class, update its Sass selectors, templates,
   content, and any JavaScript-generated markup together.
