@@ -85,9 +85,6 @@
                 aria-hidden="true"></i></span>
           </a>
           {% if page.price %}<p class="body-small c-hero__price">{{ page.price }}</p>{% endif %}
-          {% elsif include.cta_mode == 'psa' %}
-          <a href="{{ page.pdf | relative_url }}" download class="c-btn c-btn--primary">Download PDF</a>
-          {% if page.date %}<p class="label-small c-hero__price">{{ page.date | date: "%B %Y" }}</p>{% endif %}
           {% elsif include.cta_text or page.cta_text %}
           <p class="body-small">{{ include.cta_text | default: page.cta_text }}</p>
           {% endif %}

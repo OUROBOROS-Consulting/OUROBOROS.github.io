@@ -51,8 +51,7 @@
 
 /* ── Inner pages: match the homepage rhythm ─────────────────────────────── */
 .page-body,
-.c-article__body,
-.psa-embed-wrap {
+.c-article__body {
   width: var(--site-content-width);
   margin: 0 auto;
   padding: 4rem 0;

@@ -48,7 +48,6 @@ Work is built and handed over with documentation. The firm does not practice law
 ## Resources
 
 - [Resources]({{ '/resources/' | absolute_url }}): Index of guides, public service announcements, and reading.
-- [Public Service Announcements]({{ '/resources/psa/' | absolute_url }}): Short printable PDFs on technology, safety, and records.
 - [Tutorials]({{ '/resources/tutorials/' | absolute_url }}): Step-by-step technical walkthroughs.
 - [News]({{ '/resources/news/' | absolute_url }}): Curated headlines, fetched at build time so no reader request leaves this domain.
 
