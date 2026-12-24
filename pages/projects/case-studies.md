@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Case Studies
-description: "Client and in-house work in private technology, AI-assisted development, and brand and web design."
+description: "Client and in-house work in private technology, and AI-assisted development."
 permalink: /work/case-studies/
 ---
 

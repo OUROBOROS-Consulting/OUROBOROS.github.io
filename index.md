@@ -2,7 +2,7 @@
 layout: home
 show_banner: true
 title: null
-description: "Private AI for firms and solo practices that hold confidential client data. Local assistants, AI governance, and data audits for professionals who cannot afford a leak."
+description: "Private AI for firms and solo practices that hold confidential client data. Local assistants and AI governance for professionals who cannot afford a leak."
 
 # Hero
 name_line1: Your client data should not leave your office.

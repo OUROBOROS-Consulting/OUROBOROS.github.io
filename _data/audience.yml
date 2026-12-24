@@ -3,7 +3,7 @@
   description: >
     Most teams cannot say where their data goes after it enters an AI tool. Map the data flow, choose a private setup, and set clear rules before confidential information moves.
 
-- title: Teams Accountable for Reporting
+- title: Solo Practices
   icon:   ph-fill ph-user
   description: >
-    Bad numbers can reach leadership, Congress, or the public before anyone catches them. Audit data and add checks that flag impossible values before they go out.
+    Attorneys, CPAs, clinicians, advisors, and investigators hold client-confidential data with no IT department. Set up one private assistant on your own computer, with written rules for its use.

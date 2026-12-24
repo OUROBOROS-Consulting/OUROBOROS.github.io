@@ -3,8 +3,6 @@
   children:
     - title: Technology Services
       url: /services/technology/
-    - title: Data Science
-      url: /services/data/
 
 - title: Work
   url: /work/
@@ -15,7 +13,6 @@
 - title: Resources
   url: /resources/
   active_paths:
-    - /psas
     - /glossary
     - /tutorials
     - /ai-governance
@@ -23,8 +20,6 @@
   children:
     - title: AI & Data Guides
       url: /resources/tutorials/
-    - title: Tech Safety PSAs
-      url: /resources/psa/
     - title: AI Governance
       url: /resources/ai-governance/
     - title: News & External Reporting

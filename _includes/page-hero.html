@@ -68,13 +68,6 @@
         <p class="body-small c-hero__price">{{ page.price }}</p>
         {% endif %}
       </div>
-      {% elsif include.cta_mode == 'psa' %}
-      <div class="c-hero__actions">
-        <a href="{{ page.pdf | relative_url }}" download class="c-btn c-btn--primary">Download PDF</a>
-        {% if page.date %}
-        <p class="label-small c-hero__price">{{ page.date | date: "%B %Y" }}</p>
-        {% endif %}
-      </div>
       {% elsif include.cta_text or page.cta_text %}
       <div class="c-hero__actions">
         <p class="body-small">{{ include.cta_text | default: page.cta_text }}</p>

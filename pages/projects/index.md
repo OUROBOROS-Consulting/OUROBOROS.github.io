@@ -6,8 +6,7 @@ description: "Selected work in private AI, data quality, and federal public-heal
 ---
 
 {% assign case_count = site.case_studies.size | default: 0 %}
-{% assign psa_count = site.data.psas.size | default: 0 %}
-{% assign total_count = case_count | plus: psa_count %}
+{% assign total_count = case_count %}
 {% assign page.cta_text = total_count | append: " pieces" %}
 
 {% include hero.html
@@ -31,12 +30,6 @@ description: "Selected work in private AI, data quality, and federal public-heal
       <span class="rc-tag-chip" style="margin-top:auto; border-top: 1px solid var(--p-forensic-400); padding-top:10px;">{{ case_count }} case studies →</span>
     </a>
 
-    <a href="{{ '/resources/psa/' | relative_url }}" class="c-card c-stack">
-      <p class="rc-tag-chip">Public Interest</p>
-      <h2 class="c-card__title">PSAs</h2>
-      <p class="text-s">Public-service resources on technology, research, privacy, and other topics.</p>
-      <span class="rc-tag-chip" style="margin-top:auto; border-top: 1px solid var(--p-forensic-400); padding-top:10px;">{{ psa_count }} docs →</span>
-    </a>
 
   </div>
 </div>

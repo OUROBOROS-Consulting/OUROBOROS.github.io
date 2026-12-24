@@ -58,14 +58,14 @@ pages/
   about/                  Firm, team, and resume pages
   contact/                Intake and contact pages
   docs/                   Public design-system and developer pages
-  projects/               Project hub, case studies, and design portfolio
-  resources/              Resource hubs, guides, news, PSAs, and assessment
+  projects/               Project hub and case studies
+  resources/              Resource hubs, guides, news, and assessment
   services/               Services hub and consulting FAQ
 legal/                    Legal, privacy, search, and 404 pages
 _layouts/                 Page shells
 _includes/                Reusable Liquid components
 _data/                    Shared YAML content
-_services/                Technology and design service collection
+_services/                Technology service collection
 _case_studies/            Case-study collection
 _resources/               Resource collection and authored tutorials
 _sass/                    Design-system primitives, themes, layouts, and components
@@ -80,7 +80,6 @@ scripts/                  Repository maintenance tools
 | `home` | Landing page assembled from front matter and Jekyll data |
 | `article` | Linear Markdown prose inside the article hero and body |
 | `sections` | Front-matter-driven page blocks, cards, quotes, data grids, and optional scripts |
-| `psa` | PDF embed layout for public-service announcement documents |
 
 Reusable markup is in `_includes/`, while page-specific and component styles
 are composed through `_sass/` and `assets/css/main.scss`.
@@ -115,7 +114,6 @@ in `_data/`:
 - `_data/audience.yml`, `availability.yml`, `offers.yml` - homepage and service content
 - `_data/team.yml`, `_data/testimonials.yml` - people and social proof
 - `_data/tutorials.yml` - tutorial hub cards
-- `_data/psas.yml` - public-service announcement downloads
 - `_data/news_sources.yml`, `news.yml` - external headline configuration and generated items
 - `_data/resources/` and `_data/survival.yml` - public-interest resources
 
@@ -155,7 +153,7 @@ Do not redeclare design tokens in page stylesheets. Add reusable rules to
 - Use the shared `.c-grid` and `.c-stack` layout classes instead of introducing
   unprefixed alternatives such as `.grid` or `.stack`.
 - Keep page-specific names in their page namespace, such as
-  `.design-portfolio__approach`. Semantic typography classes such as
+  `.intake-section`. Semantic typography classes such as
   `.authority` and `.technical` are intentional exceptions.
 - When changing a component class, update its Sass selectors, templates,
   content, and any JavaScript-generated markup together.

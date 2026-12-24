@@ -1,6 +1,6 @@
 # Apostolos Stamenos
 
-Founder, ouroborOS Consulting | AI Engineer, Designer & Consultant | Building tools that hold up under scrutiny | Ex-HHS COVID-19 data, 2 HHS awards
+Founder, ouroborOS Consulting | AI Engineer & Consultant | Building tools that hold up under scrutiny | Ex-HHS COVID-19 data, 2 HHS awards
 
 > AI can expose confidential data. The firm builds private systems that help keep it inside your walls.
 
@@ -11,12 +11,6 @@ Founder, ouroborOS Consulting | AI Engineer, Designer & Consultant | Building to
 - Locally hosted AI and agentic workflows that keep sensitive information within your environment
 - Data-flow reviews and practical AI governance
 - Audits that catch errors before they reach a report or decision
-
-**Secondary Services: Design & Branding**
-
-- Brand identity and visual systems
-- Web design and UI/UX
-- Graphic design for reports and presentations
 
 ## Experience
 
@@ -33,13 +27,6 @@ Founder, ouroborOS Consulting | AI Engineer, Designer & Consultant | Building to
 - Brain imaging and correlated data, mixed-effects modeling
 - Algorithmic fairness, bias in classification systems, implications for institutionally vulnerable populations
 - Statistical forensics, evidentiary standards, expert-witness methodology
-
-## Design Philosophy
-
-- **Less as a principle, not a constraint.** Good design removes friction and clarifies intent
-- **Accessibility as a design requirement, not an add-on.** WCAG standards from the start
-- **Systems over one-offs.** Build for longevity and scalability
-- **Substance in form.** Visual identity reflects the work it represents
 
 ## Core Values
 
@@ -79,15 +66,11 @@ Founder, ouroborOS Consulting | AI Engineer, Designer & Consultant | Building to
 
 ## Portfolio
 
-**Building the ouroborOS Brand System:** A complete visual identity and website for a consulting practice. The project established a dark-themed design system with gold accents, reusable Sass components, and editorial typography.
-
 **Website Development with Claude Code:** A case study documenting the use of agentic AI as a development collaborator. Demonstrated how AI can accelerate technical work while maintaining quality standards through human judgment and oversight.
 
 ## Philosophy
 
 > Systems are not neutral. Statistical choices embed values. The question is not whether your model has assumptions — it does — but whether you have named them.
-
-> Generative AI optimizes for appearance. Professionals optimize for accountability. Design is about carving a unique psychological space, not just predicting the next most likely pixel.
 
 ## Tech Stack
 
@@ -106,7 +89,6 @@ Founder, ouroborOS Consulting | AI Engineer, Designer & Consultant | Building to
 [![GitHub][badge-gh]][badge-gh]
 [![Instagram][badge-instagram]][badge-instagram]
 [![Substack][badge-substack]][badge-substack]
-[![Figma][badge-figma]][badge-figma]
 
 ---
 
@@ -123,7 +105,6 @@ Founder, ouroborOS Consulting | AI Engineer, Designer & Consultant | Building to
 [badge-gh]: https://img.shields.io/badge/-GitHub-232925?style=for-the-badge&logo=github&logoColor=white "GitHub"
 [badge-instagram]: https://img.shields.io/badge/-Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white "Instagram"
 [badge-substack]: https://img.shields.io/badge/-Substack-FF6320?style=for-the-badge&logo=substack&logoColor=white "Substack"
-[badge-figma]: https://img.shields.io/badge/-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white "Figma"
 [badge-apple]: https://img.shields.io/badge/-Apple-545859?style=for-the-badge&logo=apple&logoColor=white "Apple Ecosystem"
 
 <!-- Profiles -->
@@ -131,7 +112,6 @@ Founder, ouroborOS Consulting | AI Engineer, Designer & Consultant | Building to
 [linkedin]: https://www.linkedin.com/in/astamenos
 [instagram]: https://www.instagram.com/astamenos5/
 [substack]: https://ouroborosconsult.substack.com
-[figma]: https://www.figma.com/@astamenos_094bc
 
 <!-- Firm -->
 [ouroboros]: https://ouroborosconsulting.org

@@ -46,12 +46,6 @@ permalink: /resources/
       <a href="{{ '/resources/ai-governance/' | relative_url }}" class="c-card__link--related">View &rarr;</a>
     </article>
     <article class="c-card c-card--related">
-      <p class="rc-tag">Tech Safety</p>
-      <h3 class="c-card__title">PSAs</h3>
-      <p class="c-card__desc--related">Printable announcements on technology and digital safety.</p>
-      <a href="{{ '/resources/psa/' | relative_url }}" class="c-card__link--related">View &rarr;</a>
-    </article>
-    <article class="c-card c-card--related">
       <p class="rc-tag">Headlines</p>
       <h3 class="c-card__title">News &amp; External Reporting</h3>
       <p class="c-card__desc--related">Daily links on AI and privacy. Links go directly to publishers.</p>
