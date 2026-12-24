@@ -25,15 +25,11 @@ description: "Answers about ouroborOS Consulting's private AI, data, design, and
 - Only a high-level description of the problem.
 - A way to reach you.
 
-Formspree processes the form and forwards it by email. Do not send passwords, secrets, client records, or other confidential material.
-
-The form is not legally privileged. It does not create a client relationship.
+Formspree processes the form and forwards it by email. Do not send passwords, secrets, client records, or other confidential material. The form is not legally privileged. It does not create a client relationship.
 
 ### What if I am not sure what service I need?
 
-Choose the closest option, or select “Not sure.”{% comment %}REVIEW: Claude draft. Replaces: "Or select Other / not sure."{% endcomment %}
-
-On the first call we decide whether the work fits and what happens next.{% comment %}REVIEW: Claude draft. Replaces: "The first conversation can help establish..."{% endcomment %} If it is outside my scope, I will say so.
+Choose the closest option, or select “Not sure.” On the first call we decide whether the work fits and what happens next. If it is outside my scope, I will say so.
 
 ## Scope and limits
 
@@ -48,17 +44,13 @@ On the first call we decide whether the work fits and what happens next.{% comme
 
 No.
 
-Local hosting can reduce exposure to outside providers. But it does not remove risks from access, connected services, configuration, or human decisions.
-
-I explain the data path and safeguards. I do not promise perfect security.
+Local hosting can reduce exposure to outside providers. But it does not remove risks from access, connected services, configuration, or human decisions. I explain the data path and safeguards. I do not promise perfect security. Anyone who does is not someone you should trust.
 
 ### Do you provide cybersecurity audits or legal advice?
 
 No.
 
-This work is consulting. It is not a penetration test{% comment %}REVIEW: Claude draft. Replaces: "...is practical consulting."{% endcomment %}, security certification, or legal advice.
-
-I will recommend a qualified specialist when the work calls for one.
+This work is consulting. It is not a penetration test, security certification, or legal advice. I will recommend a qualified specialist when the work calls for one.
 
 ## Pricing
 
@@ -66,17 +58,15 @@ I will recommend a qualified specialist when the work calls for one.
 
 - Private AI Setup (solo practice): **$3,500 fixed**, about two weeks
 - Personal AI setup: **$997 fixed**
-- Technical workflow advisory: **$150–$250 per hour**{% comment %}REVIEW: Claude draft. Replaces: (added) Private AI Setup and Personal setup prices; list omitted both{% endcomment %}
+- Technical workflow advisory: **$150–$250 per hour**
 - AI privacy and governance review: **$200–$300 per hour**
 - Private AI and custom workflow builds: **$200–$350 per hour**
 - Data-quality audits: **Scoped quote**
 - Individual AI privacy coaching: **$150 per 90-minute session**
 - Organizational AI privacy workshops: **$1,200 for a half day** or **$2,000 for a full day**
 
-The scope and cost are agreed before paid work begins.
+The scope and cost are agreed upon before paid work begins.
 
 ### How do I get started?
 
-<a href="/intake/">Send a project inquiry</a> with a brief, non-confidential outline.
-
-For the free call, say what AI tools your team uses and what kind of information you need to protect. No examples or records needed.
+<a href="/intake/">Send a project inquiry</a> with a brief, non-confidential outline. For the free call, say what AI tools your team uses and what kind of information you need to protect. No examples or records needed.
