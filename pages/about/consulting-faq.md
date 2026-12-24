@@ -31,9 +31,9 @@ The form is not legally privileged. It does not create a client relationship.
 
 ### What if I am not sure what service I need?
 
-Choose the closest option. Or select “Other / not sure.”
+Choose the closest option, or select “Not sure.”{% comment %}REVIEW: Claude draft. Replaces: "Or select Other / not sure."{% endcomment %}
 
-The first conversation can help establish whether the work fits and what to do next. If it is outside my scope, I will say so.
+On the first call we decide whether the work fits and what happens next.{% comment %}REVIEW: Claude draft. Replaces: "The first conversation can help establish..."{% endcomment %} If it is outside my scope, I will say so.
 
 ## Scope and limits
 
@@ -56,7 +56,7 @@ I explain the data path and safeguards. I do not promise perfect security.
 
 No.
 
-AI privacy and governance work is practical consulting. It is not a penetration test, security certification, or legal advice.
+This work is consulting. It is not a penetration test{% comment %}REVIEW: Claude draft. Replaces: "...is practical consulting."{% endcomment %}, security certification, or legal advice.
 
 I will recommend a qualified specialist when the work calls for one.
 
@@ -64,7 +64,9 @@ I will recommend a qualified specialist when the work calls for one.
 
 ### What does the work cost?
 
-- Technical workflow advisory: **$150–$250 per hour**
+- Private AI Setup (solo practice): **$3,500 fixed**, about two weeks
+- Personal AI setup: **$997 fixed**
+- Technical workflow advisory: **$150–$250 per hour**{% comment %}REVIEW: Claude draft. Replaces: (added) Private AI Setup and Personal setup prices; list omitted both{% endcomment %}
 - AI privacy and governance review: **$200–$300 per hour**
 - Private AI and custom workflow builds: **$200–$350 per hour**
 - Data-quality audits: **Scoped quote**
