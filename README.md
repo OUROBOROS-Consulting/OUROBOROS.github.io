@@ -58,14 +58,14 @@ pages/
   about/                  Firm, team, and resume pages
   contact/                Intake and contact pages
   docs/                   Public design-system and developer pages
-  projects/               Project hub, case studies, and design portfolio
+  projects/               Project hub and case studies
   resources/              Resource hubs, guides, news, PSAs, and assessment
   services/               Services hub and consulting FAQ
 legal/                    Legal, privacy, search, and 404 pages
 _layouts/                 Page shells
 _includes/                Reusable Liquid components
 _data/                    Shared YAML content
-_services/                Technology and design service collection
+_services/                Technology service collection
 _case_studies/            Case-study collection
 _resources/               Resource collection and authored tutorials
 _sass/                    Design-system primitives, themes, layouts, and components

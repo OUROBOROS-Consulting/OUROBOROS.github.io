@@ -2,7 +2,7 @@
 layout: default
 title: Services
 permalink: /services/
-description: "Private AI engineering, AI privacy consulting, data audits, and custom tools for organizations handling confidential data."
+description: "Private AI engineering, AI privacy consulting, and custom tools for organizations handling confidential data."
 ---
 
 {% include hero.html
@@ -10,7 +10,7 @@ description: "Private AI engineering, AI privacy consulting, data audits, and cu
   back_label="Home"
   category="Services"
   title="Private AI & Data Privacy"
-  lede="Most teams don't know where their data goes once it hits AI. I build private AI, audit data quality, and help you set rules your team can follow."
+  lede="Most teams don't know where their data goes once it hits AI. I build private AI and help you set rules your team can follow."
   icon="ph ph-fill ph-briefcase"
   cta_mode="service"
   cta_url="/intake"

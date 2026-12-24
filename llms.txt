@@ -18,7 +18,7 @@ sitemap: false
 # ouroborOS Consulting
 
 > Solo tech consultancy in the Minneapolis-Saint Paul area, run by Apostolos
-> Stamenos, MS. Private AI, AI governance, and data audits for
+> Stamenos, MS. Private AI, AI governance, and data checks for
 > organizations that handle confidential data.
 
 Work is built and handed over with documentation. The firm does not practice law.

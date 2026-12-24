@@ -14,7 +14,6 @@
 {% assign eyebrow = page.eyebrow | default: include.category | default: page.category %}
 {% assign lede = page.tagline | default: include.lede | default: page.lede %}
 {% case page.concept %}
-{% when 'design' %}{% assign art = 'ASCII-Design.jpg' %}
 {% when 'community' %}{% assign art = 'Social-Preview.jpg' %}
 {% else %}{% assign art = 'ASCII-Tech.jpg' %}
 {% endcase %}

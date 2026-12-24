@@ -43,9 +43,6 @@ The first conversation can help establish whether the work fits and what to do n
 - AI privacy and governance reviews.
 - Data-quality audits.
 - Custom tools for sensitive information.
-- Web and graphic design are also available as separate services.
-
-[See the design services](/services/design/).
 
 ### Does “private AI” mean zero risk?
 
@@ -73,9 +70,6 @@ I will recommend a qualified specialist when the work calls for one.
 - Data-quality audits: **Scoped quote**
 - Individual AI privacy coaching: **$150 per 90-minute session**
 - Organizational AI privacy workshops: **$1,200 for a half day** or **$2,000 for a full day**
-- Web and graphic design: **$150 minimum** for custom design work
-- Larger design projects are scoped individually
-- Figma templates and design workflows: **Ask about available products and prices**
 
 The scope and cost are agreed before paid work begins.
 
