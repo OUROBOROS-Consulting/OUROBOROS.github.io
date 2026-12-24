@@ -7,17 +7,19 @@ layout: default
   <div class="c-container">
     <div class="c-stack">
       <header class="c-stack">
-        <p class="rc-tag-chip">What We Deliver</p>
-        <h2 class="text-s">Pillars of Excellence</h2>
+        {% comment %}REVIEW: Claude draft. Replaces: "What We Deliver" / "Pillars of Excellence"{% endcomment %}
+<p class="rc-tag-chip">What I Do</p>
+        <h2 class="text-s">Private AI for confidential data</h2>
       </header>
     </div>
 
     <div class="c-grid c-grid--2">
       <article class="c-card c-stack">
         <p class="rc-tag-chip">01 / Systems Engineering</p>
-        <h3 class="authority c-card__title">Automation That Works</h3>
-        <p>Custom workflows, security-first architecture, and deterministic pipelines. We build what
-          runs, not what looks good.</p>
+        {% comment %}REVIEW: Claude draft. Replaces: "Automation That Works" and its body{% endcomment %}
+<h3 class="authority c-card__title">Agents With Limits</h3>
+        <p>I build local agents and workflows with narrow access, blocked tools, and a person approving
+          every outbound action.</p>
         <a href="{{ '/services/technology/' | relative_url }}" class="c-btn c-btn--outline">Explore</a>
       </article>
 
@@ -44,19 +46,22 @@ layout: default
     <div class="c-grid c-grid--3">
       <article class="c-card c-stack">
         <p class="rc-tag-chip">01 / Understand</p>
-        <h3 class="authority c-card__title">Start with the real problem</h3>
-        <p>We clarify what is getting in the way, what success would look like, and what constraints
-          matter before choosing tools or scope.</p>
+        {% comment %}REVIEW: Claude draft. Replaces: "Start with the real problem" and its body{% endcomment %}
+<h3 class="authority c-card__title">Name the task</h3>
+        <p>You pick one task and list the files it touches. I classify the data before I choose a model
+          or a tool.</p>
       </article>
       <article class="c-card c-stack">
         <p class="rc-tag-chip">02 / Choose</p>
-        <h3 class="authority c-card__title">Keep secrets inside your walls</h3>
+        {% comment %}REVIEW: Claude draft. Replaces: "Keep secrets inside your walls"{% endcomment %}
+<h3 class="authority c-card__title">Keep the data on your machine</h3>
         <p>Choose where data is processed, limit what AI can access, and keep people responsible for the
           decisions.</p>
       </article>
       <article class="c-card c-stack">
         <p class="rc-tag-chip">03 / Hand off</p>
-        <h3 class="authority c-card__title">Leave you more capable</h3>
+        {% comment %}REVIEW: Claude draft. Replaces: "Leave you more capable"{% endcomment %}
+<h3 class="authority c-card__title">Hand over written rules</h3>
         <p>Agreed deliverables include the context and documentation needed to understand, use, and
           maintain the work.</p>
       </article>
@@ -70,7 +75,8 @@ layout: default
 
     <div class="c-stack">
       <p class="rc-tag-chip">Who This Is For</p>
-      <h2 class="text-s">If any of this sounds like you, you're in the right place.</h2>
+      {% comment %}REVIEW: Claude draft. Replaces: "If any of this sounds like you, you're in the right place."{% endcomment %}
+<h2 class="text-s">Firms and practices that hold confidential client data.</h2>
     </div>
 
     <div class="c-grid c-grid--3">
@@ -151,7 +157,8 @@ layout: default
   <div class="c-container">
     <div class="c-stack">
       <p class="rc-tag-chip">Why This Work</p>
-      <h2 class="text-s">Leaks and bad numbers start with choices. Make the choices visible.</h2>
+      {% comment %}REVIEW: Claude draft. Replaces: "Leaks and bad numbers start with choices. Make the choices visible."{% endcomment %}
+<h2 class="text-s">Impossible numbers were headed to Congress. I flagged them first.</h2>
     </div>
 
     <div class="c-grid c-grid--2">
@@ -163,8 +170,10 @@ layout: default
           under six months, with zero disruption. The HHS CIO recognized my work with two separate HHS awards.</p>
       </article>
       <article class="c-card c-stack">
-        <p>Today, I build locally hosted AI and agentic workflows that keep confidential data inside your
-          walls. I audit data so reported numbers hold up, and build tools that make complex information usable.</p>
+        {% comment %}REVIEW: Claude draft. Replaces: "Today, I build ... inside your walls. I audit data so reported numbers hold up..."{% endcomment %}
+<p>Today, I build locally hosted AI and agentic workflows that keep confidential data on your own
+          machines. An agent acts on its inputs without a person reviewing each step, so a wrong value
+          becomes a wrong action. I check the inputs before the agent runs.</p>
         <p>My research in Bayesian statistics is peer-reviewed. I write about agentic AI and privacy at
           <a href="{{ site.substack_url }}">Problematic by Design</a>. Every engagement is confidential, with
           plain-language reporting.
